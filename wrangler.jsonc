@@ -5,6 +5,7 @@
   "main": "vinext/server/fetch-handler",
   "compatibility_flags": ["nodejs_compat"],
   "observability": { "enabled": true },
+  "previews": {},
   "assets": {
     "directory": "dist/client",
     "html_handling": "none",
