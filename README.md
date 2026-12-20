@@ -31,7 +31,7 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/Marlodevfs/logoloom.git
+git clone https://github.com/Marlodevfs/margecv.git
 cd margecv
 
 # Install dependencies
@@ -71,7 +71,7 @@ npm test
 
 MargeCV is fully optimized for deployment on **Vercel**:
 
-1. Push your repository to GitHub (`https://github.com/Marlodevfs/logoloom`).
+1. Push your repository to GitHub (`https://github.com/Marlodevfs/margecv`).
 2. Go to [Vercel](https://vercel.com) and import your repository.
 3. Configure your custom domain in **Project Settings > Domains**:
    - Set `margecv.com` as the **Primary Domain**.

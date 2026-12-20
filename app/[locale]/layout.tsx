@@ -105,7 +105,7 @@ export default async function LocaleLayout({
         <CookieConsent lang={lang} />
         {/* GoatCounter privacy-friendly analytics */}
         <Script
-          data-goatcounter="https://logoloom.goatcounter.com/count"
+          data-goatcounter="https://margecv.goatcounter.com/count"
           async
           src="https://gc.zgo.at/count.js"
           strategy="afterInteractive"

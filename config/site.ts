@@ -9,7 +9,7 @@ export const siteConfig = {
   tagline: 'Free CV Maker – No Account, No Subscription',
   defaultTitle: 'MargeCV – Free CV Maker, PDF Without Subscription',
   social: {
-    github: 'https://github.com/Marlodevfs/logoloom',
+    github: 'https://github.com/Marlodevfs/margecv',
   },
   contact: {
     email: 'support@margecv.com',
