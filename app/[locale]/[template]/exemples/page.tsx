@@ -5,9 +5,9 @@ import { ChevronRight } from 'lucide-react';
 import { siteConfig } from '@/config/site';
 import { HomeHeader } from '@/components/HomeHeader';
 import { SiteFooter } from '@/components/SiteFooter';
-import { CvSheet } from '@/components/home/LiveCvHero';
+import { LetterLinks } from '@/components/LetterLinks';
+import { CvThumb } from '@/components/CvThumb';
 import { CV_EXAMPLES_FR, exampleH1, exampleLabel } from '@/lib/cv-examples/fr';
-import { cvKit } from '@/lib/cv-examples/kit';
 
 interface Props {
   params: Promise<{ locale: string; template: string }>;
@@ -78,7 +78,7 @@ export default async function CvExamplesHub({ params }: Props) {
             <li key={e.slug}>
               <Link href={`/fr/cv/exemples/${e.slug}`} className="group block">
                 <span className="block bg-white shadow-[0_1px_2px_rgba(27,29,33,0.08),0_10px_24px_-14px_rgba(27,29,33,0.3)] transition-transform group-hover:-translate-y-0.5">
-                  <CvSheet kit={cvKit(e.cv, e.color)} />
+                  <CvThumb cv={e.cv} color={e.color} />
                 </span>
                 <span className="mt-3 block font-bold text-slate-900 dark:text-white group-hover:text-ink-700 dark:group-hover:text-ink-300">
                   {exampleLabel(e)}
@@ -87,6 +87,10 @@ export default async function CvExamplesHub({ params }: Props) {
             </li>
           ))}
         </ul>
+
+        <div className="mt-20">
+          <LetterLinks />
+        </div>
 
         <p className="mt-16 text-slate-600 dark:text-slate-300">
           Votre métier n’est pas dans la liste ?{' '}

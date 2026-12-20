@@ -28,6 +28,11 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
   const isA4 = brandKit.paperSize !== 'letter';
   const sidebar = cv.layout !== 'classic';
   const SIDEBAR_W = 178;
+  // In illustrations (home, previews) the sheet is a picture: no landmark or sectioning tags, so the page keeps one <Main>.
+  const Aside: React.ElementType = decorative ? 'div' : 'aside';
+  const Main: React.ElementType = decorative ? 'div' : 'main';
+  const Header: React.ElementType = decorative ? 'div' : 'header';
+  const Section: React.ElementType = decorative ? 'div' : 'section';
 
   const contactParts = [cv.email, cv.phone, cv.city, cv.link].filter((x) => x && x.trim());
   const experiences = cv.experiences.filter((e) => e.role || e.company);
@@ -64,15 +69,15 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
   );
 
   const summaryBlock = cv.summary?.trim() ? (
-    <section>
+    <Section>
       <div style={sectionTitle}>{t.profile}</div>
       <p style={{ fontSize: '9.8pt', color: MUTED, margin: 0 }}>{cv.summary.trim()}</p>
-    </section>
+    </Section>
   ) : null;
 
   const experienceBlock =
     experiences.length > 0 ? (
-      <section>
+      <Section>
         <div style={sectionTitle}>{t.experience}</div>
         {experiences.map((e, i) => (
           <div key={i} style={{ marginBottom: '9pt' }}>
@@ -90,12 +95,12 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
             ))}
           </div>
         ))}
-      </section>
+      </Section>
     ) : null;
 
   const educationBlock =
     education.length > 0 ? (
-      <section>
+      <Section>
         <div style={sectionTitle}>{t.education}</div>
         {education.map((e, i) => (
           <div key={i} style={{ marginBottom: '9pt' }}>
@@ -104,7 +109,7 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
             {e.details && <div style={{ fontSize: '9.2pt', color: INK, marginTop: '1pt' }}>{e.details}</div>}
           </div>
         ))}
-      </section>
+      </Section>
     ) : null;
 
   const page: React.CSSProperties = {
@@ -133,7 +138,7 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
   if (sidebar) {
     return (
       <div id={decorative ? undefined : 'margecv-pdf-target'} className={decorative ? undefined : 'mx-auto shadow-2xl'} style={page}>
-        <aside
+        <Aside
           style={{
             position: 'absolute',
             top: 0,
@@ -181,22 +186,22 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
               <div>{cv.interests.trim()}</div>
             </div>
           )}
-        </aside>
+        </Aside>
 
-        <main>
+        <Main>
           <div style={{ fontSize: '24pt', fontWeight: 700, lineHeight: 1.1 }}>{cv.fullName}</div>
           {cv.jobTitle && <div style={{ fontSize: '12.5pt', color: accent, marginTop: '4pt', fontWeight: 500 }}>{cv.jobTitle}</div>}
           {summaryBlock}
           {experienceBlock}
           {educationBlock}
-        </main>
+        </Main>
       </div>
     );
   }
 
   return (
     <div id={decorative ? undefined : 'margecv-pdf-target'} className={decorative ? undefined : 'mx-auto shadow-2xl'} style={page}>
-      <header
+      <Header
         style={{
           display: 'flex',
           justifyContent: 'space-between',
@@ -213,14 +218,14 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
           )}
         </div>
         {photo(72)}
-      </header>
+      </Header>
       {summaryBlock}
       {experienceBlock}
       {educationBlock}
       {(cv.skills.length > 0 || languages.length > 0) && (
         <div style={{ display: 'flex', gap: '24pt' }}>
           {cv.skills.length > 0 && (
-            <section style={{ flex: 1 }}>
+            <Section style={{ flex: 1 }}>
               <div style={sectionTitle}>{t.skills}</div>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: '4pt' }}>
                 {cv.skills.map((sk, i) => (
@@ -229,10 +234,10 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
                   </span>
                 ))}
               </div>
-            </section>
+            </Section>
           )}
           {languages.length > 0 && (
-            <section style={{ flex: 1 }}>
+            <Section style={{ flex: 1 }}>
               <div style={sectionTitle}>{t.languages}</div>
               {languages.map((lg, i) => (
                 <div key={i}>
@@ -240,15 +245,15 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
                   {lg.level && <span style={{ color: MUTED }}> — {lg.level}</span>}
                 </div>
               ))}
-            </section>
+            </Section>
           )}
         </div>
       )}
       {cv.interests?.trim() && (
-        <section>
+        <Section>
           <div style={sectionTitle}>{t.interests}</div>
           <div>{cv.interests.trim()}</div>
-        </section>
+        </Section>
       )}
     </div>
   );

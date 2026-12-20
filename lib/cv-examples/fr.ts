@@ -814,6 +814,10 @@ const BASE: CvExample[] = [
       { title: 'Expliquez vos diplômes', body: 'Un recruteur suisse ne connaît pas forcément le BTS ou le bac pro. Ajoutez l’équivalent suisse quand vous le connaissez (CFC, ES, HES).' },
       { title: 'Préparez vos certificats de travail', body: 'En Suisse, on joint souvent au CV les certificats de travail et les diplômes. Gardez-les prêts en PDF, avec une lettre de motivation.' },
       { title: 'La photo est courante', body: 'Elle reste habituelle sur un CV suisse. Choisissez une photo sobre et professionnelle, ajoutée à l’étape « Vous ».' },
+      { title: 'Une à deux pages, pas plus', body: 'Un CV suisse tient en général sur une ou deux pages A4. Mettez l’expérience la plus récente en premier, avec les dates en année, et gardez les détails pour les postes qui comptent.' },
+      { title: 'Adaptez-vous à la région linguistique', body: 'En Suisse romande, rédigez en français. Pour un poste en Suisse alémanique, lisez l’annonce : elle précise souvent si le CV doit être en allemand ou en anglais, et le niveau d’allemand attendu.' },
+      { title: 'Précisez le pays de chaque employeur', body: 'Indiquez (F) ou (GE), (VD), (BS) à côté de la ville. Le recruteur voit d’un coup d’œil que vous connaissez le marché suisse et que vous venez de France.' },
+      { title: 'Références : sur demande ou nommées', body: 'Les employeurs suisses contactent volontiers d’anciens responsables. Écrivez « références sur demande » ou donnez un nom et un numéro, avec l’accord de la personne.' },
     ],
     keywords: ['Permis G', 'Frontalier', 'Disponibilité', 'Préavis', 'Langues (niveau CECR)', 'Certificats de travail', 'CFC / ES / HES', 'Fiabilité', 'Précision', 'Mobilité'],
     summaries: [
@@ -823,7 +827,12 @@ const BASE: CvExample[] = [
     faq: [
       { q: 'Faut-il déjà avoir le permis G pour postuler ?', a: 'Non. Le permis G se demande en général une fois le contrat signé, souvent avec l’aide de l’employeur. Écrivez simplement « permis G à demander » pour être clair.' },
       { q: 'Doit-on indiquer sa date de naissance et sa nationalité ?', a: 'C’est encore fréquent sur les CV suisses, mais ce n’est pas obligatoire. Si vous les ajoutez, mettez-les dans le titre ou le profil, en une ligne.' },
-      { q: 'Faut-il écrire son salaire souhaité sur le CV ?', a: 'Non, gardez-le pour la lettre de motivation si l’annonce le demande, ou pour l’entretien.' },
+      { q: 'Faut-il écrire son salaire souhaité sur le CV ?', a: 'Non, gardez-le pour la lettre de motivation si l’annonce le demande, ou pour l’entretien. Les salaires suisses s’expriment en francs suisses (CHF), le plus souvent en montant annuel brut.' },
+      { q: 'Quelle différence entre un CV français et un CV suisse ?', a: 'Le fond est le même : parcours, compétences, langues. En Suisse, on attend plus souvent une photo, un statut clair (permis, lieu de résidence), des langues avec un niveau, et un dossier complet qui comprend les certificats de travail et les diplômes.' },
+      { q: 'Faut-il joindre les certificats de travail ?', a: 'Oui, c’est l’usage en Suisse. Joignez-les en PDF avec vos diplômes, dans l’ordre du plus récent au plus ancien. Si un employeur ne vous a pas remis de certificat, vous pouvez le demander à tout moment : le droit suisse le prévoit.' },
+      { q: 'Qu’est-ce qu’un frontalier, concrètement ?', a: 'Un frontalier habite en France et travaille en Suisse. Il rentre à son domicile en France, au moins une fois par semaine, et détient un permis G délivré par le canton où il travaille.' },
+      { q: 'Combien de temps faut-il pour obtenir le permis G ?', a: 'Cela dépend du canton et de la période. Une fois le contrat signé, la demande est en général déposée par l’employeur auprès de l’office cantonal : comptez quelques semaines et ne planifiez pas votre début de contrat sans lui poser la question.' },
+      { q: 'Le CV doit-il être en français ?', a: 'Pour un poste en Suisse romande, oui. Pour un poste en Suisse alémanique ou dans une entreprise internationale, suivez la langue de l’annonce : l’anglais est souvent accepté, l’allemand est parfois demandé.' },
     ],
   },
   {

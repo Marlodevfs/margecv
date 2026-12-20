@@ -53,33 +53,44 @@ export function generateStaticParams() {
   return siteConfig.locales.map((locale) => ({ locale }));
 }
 
-// Site-wide identity. The WebApplication schema lives on the home page only
-// (it was duplicated there before).
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebSite',
-      '@id': `${siteConfig.url}/#website`,
-      name: siteConfig.name,
-      alternateName: 'MargeCV CV Maker',
-      url: siteConfig.url,
-      description: siteConfig.description,
-      inLanguage: ['en', 'fr', 'es', 'de', 'pt', 'it'],
-      publisher: { '@id': `${siteConfig.url}/#organization` },
-    },
-    {
-      '@type': 'Organization',
-      '@id': `${siteConfig.url}/#organization`,
-      name: siteConfig.name,
-      url: siteConfig.url,
-      logo: `${siteConfig.url}/apple-touch-icon.png`,
-      email: siteConfig.contact.email,
-      description:
-        'Free online CV and cover letter maker: no account, no subscription, PDF generated in your browser.',
-    },
-  ],
+// Site-wide identity, described in the language of the page (the schema description used to be English everywhere).
+const SITE_DESCRIPTION: Record<string, string> = {
+  en: 'Free online CV and cover letter maker: no account, no subscription, PDF generated in your browser.',
+  fr: 'Créateur de CV et de lettres de motivation gratuit : sans compte, sans abonnement, PDF généré dans votre navigateur.',
+  de: 'Kostenloser Lebenslauf- und Anschreiben-Generator: ohne Konto, ohne Abo, PDF direkt im Browser erstellt.',
+  es: 'Creador gratuito de CV y cartas de presentación: sin cuenta, sin suscripción, PDF generado en tu navegador.',
+  pt: 'Criador gratuito de CV e cartas de apresentação: sem conta, sem assinatura, PDF gerado no navegador.',
+  it: 'Creatore gratuito di CV e lettere di presentazione: senza account, senza abbonamento, PDF generato nel browser.',
 };
+
+function buildJsonLd(lang: string) {
+  const description = SITE_DESCRIPTION[lang] || SITE_DESCRIPTION.en;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': `${siteConfig.url}/#website`,
+        name: siteConfig.name,
+        alternateName: 'MargeCV CV Maker',
+        url: siteConfig.url,
+        description,
+        inLanguage: ['en', 'fr', 'es', 'de', 'pt', 'it'],
+        publisher: { '@id': `${siteConfig.url}/#organization` },
+      },
+      {
+        '@type': 'Organization',
+        '@id': `${siteConfig.url}/#organization`,
+        name: siteConfig.name,
+        url: siteConfig.url,
+        logo: `${siteConfig.url}/apple-touch-icon.png`,
+        email: siteConfig.contact.email,
+        description,
+        sameAs: [siteConfig.social.github],
+      },
+    ],
+  };
+}
 
 export default async function LocaleLayout({
   children,
@@ -96,7 +107,7 @@ export default async function LocaleLayout({
       <head>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(buildJsonLd(lang)) }}
         />
       </head>
       <body className="antialiased min-h-screen bg-slate-50 dark:bg-slate-950 font-sans selection:bg-indigo-200 selection:text-slate-900">

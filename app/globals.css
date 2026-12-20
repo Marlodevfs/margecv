@@ -67,3 +67,22 @@ html:not(.dark) body::before {
   background: #D6CEF5;
   color: #2B2152;
 }
+
+/* Light CV thumbnails for example lists (see components/CvThumb.tsx): classes instead of inline styles keep the page small. */
+.cv-thumb { display: flex; width: 100%; aspect-ratio: 595 / 842; overflow: hidden; background: #fff; }
+.cv-thumb-side-bar {
+  width: 30%;
+  background-color: var(--c);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 14px, rgba(255, 255, 255, 0.55) 14px 17px, transparent 17px 26px);
+  background-size: 70% 100%;
+  background-repeat: no-repeat;
+  background-position: 12px 0;
+}
+.cv-thumb-body { display: flex; flex: 1; flex-direction: column; gap: 5px; padding: 12px; min-width: 0; }
+.cv-thumb-name { font-size: 13px; font-weight: 700; line-height: 1.2; color: #0f172a; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cv-thumb-job { font-size: 10px; line-height: 1.2; color: var(--c); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cv-thumb-lines { flex: 1; margin-top: 8px; background-image: repeating-linear-gradient(to bottom, #e2e8f0 0 3px, transparent 3px 10px); }
+.cv-thumb-classic { flex-direction: column; }
+.cv-thumb-head { display: flex; flex-direction: column; gap: 4px; padding: 12px; background: var(--c); }
+.cv-thumb-head .cv-thumb-name { color: #fff; }
+.cv-thumb-head .cv-thumb-job { color: rgba(255, 255, 255, 0.82); }
