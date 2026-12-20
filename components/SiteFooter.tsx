@@ -105,9 +105,14 @@ export function SiteFooter({ lang, withStickyBar = false }: { lang: string; with
               </a>
             </li>
             <li>
-              <a href={`mailto:${siteConfig.contact.email}`} className="text-slate-500 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400">
+              <Link href={`/${lang}/about`} className="text-slate-500 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400">
+                {c.footer.about}
+              </Link>
+            </li>
+            <li>
+              <Link href={`/${lang}/contact`} className="text-slate-500 hover:text-indigo-600 dark:text-slate-400 dark:hover:text-indigo-400">
                 {c.footer.contact}
-              </a>
+              </Link>
             </li>
           </ul>
         </nav>
