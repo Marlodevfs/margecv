@@ -5,7 +5,7 @@ import { siteConfig } from '@/config/site';
 /**
  * IndexNow : prévient Bing, Yandex, Seznam, Naver… (et donc la recherche de
  * ChatGPT et DuckDuckGo, qui s'appuient sur Bing) que nos pages existent ou ont changé.
- * Appelé une fois par semaine par le cron Vercel (voir vercel.json).
+ * Appelé une fois par semaine par GitHub Actions (.github/workflows/indexnow.yml), avec le secret CRON_SECRET.
  * La clé publique est servie par /public/dae2a8b1d5f1ff928b0d3c7e4b4bf5ef.txt, comme l'exige le protocole.
  */
 const INDEXNOW_KEY = 'dae2a8b1d5f1ff928b0d3c7e4b4bf5ef';
@@ -14,8 +14,9 @@ export const dynamic = 'force-dynamic';
 
 function authorized(req: Request): boolean {
   const secret = process.env.CRON_SECRET;
-  if (secret) return req.headers.get('authorization') === `Bearer ${secret}`;
-  return (req.headers.get('user-agent') || '').startsWith('vercel-cron');
+  // Sans secret configuré, l'endpoint reste fermé.
+  if (!secret) return false;
+  return req.headers.get('authorization') === `Bearer ${secret}`;
 }
 
 export async function GET(req: Request) {

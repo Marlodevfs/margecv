@@ -29,9 +29,9 @@ export const siteConfig = {
     publisherAddress: '', // postal address
     publicationDirector: '', // usually the publisher's name
     host: {
-      name: 'Vercel Inc.',
-      address: '440 N Barranca Ave #4133, Covina, CA 91723, USA',
-      url: 'https://vercel.com',
+      name: 'Cloudflare, Inc.',
+      address: '101 Townsend St, San Francisco, CA 94107, USA',
+      url: 'https://www.cloudflare.com',
     },
   },
   locales: ['en', 'fr', 'es', 'de', 'pt', 'it'] as const,
