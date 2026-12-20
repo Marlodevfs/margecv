@@ -6,7 +6,7 @@
 
 ---
 
-## ✨ Features
+## ✨ Features 
 
 - **Zero Friction**: 100% free core experience. No signup, no login, no paywall to create and download unlimited PDFs.
 - **Privacy by Design**: All logo uploads, color extractions, and PDF compilations execute 100% in your browser. Nothing is ever uploaded to a server.
