@@ -12,7 +12,7 @@ import { LetterSheet } from '@/components/templates/LetterTemplate';
 import { LETTER_STUDIO_COPY } from '@/lib/i18n/letter-data';
 import type { CvCustomContent, CvLayout, InterfaceLang } from '@/types';
 
-const CV_BACKUP_KEY = 'logoloom_cv_backup';
+const CV_BACKUP_KEY = 'margecv_cv_backup';
 
 type StepId = 'you' | 'profile' | 'experience' | 'education' | 'skills' | 'design';
 

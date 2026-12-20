@@ -79,7 +79,7 @@ export const DocumentCompiler: React.FC<DocumentCompilerProps> = ({ brandKit, do
     );
   }
 
-  // A CV goes to employers: its metadata names the candidate only, never LogoLoom.
+  // A CV goes to employers: its metadata names the candidate only, never MargeCV.
   if (template === 'cv') {
     const name = brandKit.cvContent?.fullName?.trim() || 'CV';
     return (
@@ -92,9 +92,9 @@ export const DocumentCompiler: React.FC<DocumentCompilerProps> = ({ brandKit, do
   return (
     <Document
       title={`${brandKit.companyName || 'Document'} - ${template}`}
-      author={brandKit.coachName || brandKit.companyName || (isProMode ? 'Document' : 'LogoLoom')}
+      author={brandKit.coachName || brandKit.companyName || (isProMode ? 'Document' : 'MargeCV')}
       subject="Brand Document"
-      creator={isProMode ? (brandKit.companyName || 'Vector PDF') : 'LogoLoom Studio (https://logoloom.app)'}
+      creator={isProMode ? (brandKit.companyName || 'Vector PDF') : 'MargeCV Studio (https://margecv.com)'}
       keywords="pdf, brand, client, vector, print-ready"
     >
       {renderTemplatePage()}

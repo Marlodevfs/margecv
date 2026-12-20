@@ -54,11 +54,11 @@ export async function POST(req: NextRequest) {
     // 2. Verify a Paddle transaction right after checkout
     if (typeof transactionId === 'string' && transactionId) {
       if (!isProduction && transactionId === 'demo_pro_session_success') {
-        const devToken = signProToken({ email: 'demo@logoloom.app', durationDays: 30 });
+        const devToken = signProToken({ email: 'demo@margecv.com', durationDays: 30 });
         return NextResponse.json({
           verified: true,
           token: devToken,
-          email: 'demo@logoloom.app',
+          email: 'demo@margecv.com',
           simulated: true,
         });
       }

@@ -10,7 +10,7 @@ interface ProTokenPayload {
 
 // Dev-only fallback. It is public (it lives in the repo), so it must NEVER be
 // used to sign tokens in production, otherwise anyone could forge Pro tokens.
-const DEV_ONLY_FALLBACK_SECRET = 'logoloom-dev-only-insecure-secret';
+const DEV_ONLY_FALLBACK_SECRET = 'margecv-dev-only-insecure-secret';
 
 function getSecretKey(): string {
   const secret = process.env.PRO_SIGNING_SECRET || process.env.PADDLE_API_KEY;

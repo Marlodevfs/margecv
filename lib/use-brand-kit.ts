@@ -35,11 +35,11 @@ import { DEFAULT_CV } from './i18n/cv-data';
 import { getDefaultLetterContent } from './i18n/letter-data';
 import { getDefaultCardContent } from './i18n/card-data';
 
-const STORAGE_KEY = 'logoloom_brand_kit_v3';
-const TEMPLATE_KEY = 'logoloom_template_id_v3';
-const INTERFACE_LANG_KEY = 'logoloom_ui_lang_v3';
-const STYLE_KEY = 'logoloom_design_style_v2';
-const PRO_TOKEN_KEY = 'logoloom_pro_token_v1';
+const STORAGE_KEY = 'margecv_brand_kit_v3';
+const TEMPLATE_KEY = 'margecv_template_id_v3';
+const INTERFACE_LANG_KEY = 'margecv_ui_lang_v3';
+const STYLE_KEY = 'margecv_design_style_v2';
+const PRO_TOKEN_KEY = 'margecv_pro_token_v1';
 
 // Elegant default sample logo (Vector SVG Data URL base64) so new users immediately see a gorgeous branded preview
 const SAMPLE_SVG_RAW = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">

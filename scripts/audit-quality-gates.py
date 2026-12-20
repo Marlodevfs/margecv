@@ -20,7 +20,7 @@ pdf_files = [
 all_passed = True
 
 print("=" * 60)
-print("🔍 LOGOLOOM HABIT TRACKER QUALITY GATE AUDIT")
+print("🔍 MARGECV HABIT TRACKER QUALITY GATE AUDIT")
 print("=" * 60)
 
 for filename in pdf_files:
@@ -88,7 +88,7 @@ for filename in pdf_files:
 
             # 6. Specific checks by file id
             if 'noqr' in filename:
-                # Must NOT contain contact QR or logoloom.app in contact section
+                # Must NOT contain contact QR or margecv.com in contact section
                 if 'Scannez pour réserver' in text or 'Scan to book' in text:
                     print(f"   ❌ Found scan prompt when no user QR was provided!")
                     all_passed = False
@@ -96,19 +96,19 @@ for filename in pdf_files:
                     print(f"   ✅ No contact QR block or prompt rendered when no QR URL was provided")
 
             if 'pro' in filename:
-                # Pro must be white-label (no logoloom watermark)
-                if 'logoloom.app' in text or 'LogoLoom' in text:
-                    print(f"   ❌ Pro document still contains LogoLoom watermark!")
+                # Pro must be white-label (no margecv watermark)
+                if 'margecv.com' in text or 'MargeCV' in text:
+                    print(f"   ❌ Pro document still contains MargeCV watermark!")
                     all_passed = False
                 else:
-                    print(f"   ✅ Pro white-label verified (zero LogoLoom watermark)")
+                    print(f"   ✅ Pro white-label verified (zero MargeCV watermark)")
 
             if 'free' in filename:
-                if 'logoloom.app' not in text:
-                    print(f"   ❌ Free tier missing logoloom.app footer badge")
+                if 'margecv.com' not in text:
+                    print(f"   ❌ Free tier missing margecv.com footer badge")
                     all_passed = False
                 else:
-                    print(f"   ✅ Free tier LogoLoom footer badge present")
+                    print(f"   ✅ Free tier MargeCV footer badge present")
 
 # 7. Logo Render Verification: Compare render with logo vs without logo
 with_logo_path = os.path.join(out_dir, 'habit-a4-fr-square-free.pdf')
@@ -130,7 +130,7 @@ if os.path.exists(with_logo_path) and os.path.exists(without_logo_path):
 
 print("\n" + "=" * 60)
 if all_passed:
-    print("🎉 ALL LOGOLOOM HABIT TRACKER QUALITY GATES PASSED (100% SUCCESS)!")
+    print("🎉 ALL MARGECV HABIT TRACKER QUALITY GATES PASSED (100% SUCCESS)!")
     print("=" * 60)
     sys.exit(0)
 else:

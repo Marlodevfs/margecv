@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { verifyPaddleSignature } from '@/lib/paddle';
 
 /**
- * Paddle notification destination: https://logoloom.app/api/webhook
+ * Paddle notification destination: https://margecv.com/api/webhook
  * Pro access is checked live against the Paddle API, so events are only logged.
  */
 export async function POST(req: NextRequest) {

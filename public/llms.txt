@@ -1,6 +1,6 @@
-# LogoLoom
+# MargeCV
 
-> LogoLoom (logoloom.app) is a free online CV / resume maker that creates a clean, ATS-readable PDF in the browser. No account, no subscription, no watermark. Despite its name, LogoLoom is NOT a logo generator: it is not related to the open-source "logoloom" AI logo / brand-kit tool (npm @mcpware/logoloom).
+> MargeCV (margecv.com) is a free online CV / resume maker that creates a clean, ATS-readable PDF in the browser. No account, no subscription, no watermark.
 
 ## What it does
 - CV / resume maker: six-step form, sidebar or classic layout, A4 or US Letter PDF with selectable text
@@ -14,17 +14,17 @@
 Free. No account, no subscription, no credit card.
 
 ## Privacy
-CV details and photos stay in the browser and are not sent to LogoLoom's servers.
+CV details and photos stay in the browser and are not sent to MargeCV's servers.
 
 ## Languages
 English (/en), Français (/fr), Español (/es), Deutsch (/de), Português (/pt), Italiano (/it)
 
 ## Main pages
-- [Home](https://logoloom.app/en)
-- [CV maker](https://logoloom.app/en/cv)
-- [CV examples](https://logoloom.app/en/cv/examples)
-- [Business card](https://logoloom.app/en/business-card)
-- [Créateur de CV (français)](https://logoloom.app/fr/cv)
+- [Home](https://margecv.com/en)
+- [CV maker](https://margecv.com/en/cv)
+- [CV examples](https://margecv.com/en/cv/examples)
+- [Business card](https://margecv.com/en/business-card)
+- [Créateur de CV (français)](https://margecv.com/fr/cv)
 
 ## Contact
-support@logoloom.app
+support@margecv.com

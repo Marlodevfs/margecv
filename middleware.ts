@@ -1,7 +1,7 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
-const CANONICAL_HOST = 'logoloom.app';
+const CANONICAL_HOST = 'margecv.com';
 const DEFAULT_LOCALE = 'en';
 
 // Pages that only exist under a locale prefix: a bare "/checklist" or "/legal"
@@ -17,7 +17,7 @@ export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
 
   // 1. Preview Host Redirect (Redirect vercel preview to production domain)
-  if (host === 'logoloom-one.vercel.app') {
+  if (host === 'logoloom-one.vercel.app' || host === 'logoloom.app' || host === 'www.logoloom.app') {
     const canonicalUrl = new URL(`https://${CANONICAL_HOST}${pathname}${search}`);
     return NextResponse.redirect(canonicalUrl, 301);
   }

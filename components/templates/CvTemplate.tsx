@@ -132,7 +132,7 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
 
   if (sidebar) {
     return (
-      <div id={decorative ? undefined : 'logoloom-pdf-target'} className={decorative ? undefined : 'mx-auto shadow-2xl'} style={page}>
+      <div id={decorative ? undefined : 'margecv-pdf-target'} className={decorative ? undefined : 'mx-auto shadow-2xl'} style={page}>
         <aside
           style={{
             position: 'absolute',
@@ -195,7 +195,7 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
   }
 
   return (
-    <div id={decorative ? undefined : 'logoloom-pdf-target'} className={decorative ? undefined : 'mx-auto shadow-2xl'} style={page}>
+    <div id={decorative ? undefined : 'margecv-pdf-target'} className={decorative ? undefined : 'mx-auto shadow-2xl'} style={page}>
       <header
         style={{
           display: 'flex',

@@ -33,7 +33,7 @@ export const CV_GUIDES_FR: CvGuide[] = [
     slug: 'comment-faire-un-cv',
     h1: 'Comment faire un CV : la méthode simple en 7 étapes',
     label: 'Comment faire un CV',
-    metaTitle: 'Comment faire un CV en 2026 : méthode simple en 7 étapes – LogoLoom',
+    metaTitle: 'Comment faire un CV en 2026 : méthode simple en 7 étapes – MargeCV',
     metaDescription:
       'Comment faire un CV qui donne envie d’être lu : structure, rubriques, longueur, erreurs à éviter, exemples. Puis créez le vôtre gratuitement en PDF, sans compte.',
     intro:
@@ -105,7 +105,7 @@ export const CV_GUIDES_FR: CvGuide[] = [
     slug: 'accroche-cv',
     h1: 'Accroche de CV : 20 exemples de profil à adapter',
     label: 'Accroche de CV',
-    metaTitle: 'Accroche CV : 20 exemples de profil à copier et adapter – LogoLoom',
+    metaTitle: 'Accroche CV : 20 exemples de profil à copier et adapter – MargeCV',
     metaDescription:
       'Comment écrire l’accroche (le profil) de votre CV en 3 phrases, avec 20 exemples par situation : débutant, expérimenté, reconversion, alternance. Gratuit.',
     intro:
@@ -180,7 +180,7 @@ export const CV_GUIDES_FR: CvGuide[] = [
     slug: 'titre-cv',
     h1: 'Titre de CV : comment le choisir, avec exemples',
     label: 'Titre de CV',
-    metaTitle: 'Titre de CV : comment bien le choisir + 24 exemples – LogoLoom',
+    metaTitle: 'Titre de CV : comment bien le choisir + 24 exemples – MargeCV',
     metaDescription:
       'Le titre du CV est la première ligne lue par le recruteur. Comment le formuler pour un poste précis, une alternance ou une reconversion, avec 24 exemples.',
     intro:
@@ -249,7 +249,7 @@ export const CV_GUIDES_FR: CvGuide[] = [
     slug: 'competences-cv',
     h1: 'Compétences à mettre sur un CV : savoir-faire et savoir-être',
     label: 'Compétences sur un CV',
-    metaTitle: 'Compétences CV : liste de savoir-faire et savoir-être + exemples – LogoLoom',
+    metaTitle: 'Compétences CV : liste de savoir-faire et savoir-être + exemples – MargeCV',
     metaDescription:
       'Quelles compétences mettre sur un CV ? Différence entre savoir-faire et savoir-être, listes par domaine et comment les prouver. Puis créez votre CV gratuitement.',
     intro:

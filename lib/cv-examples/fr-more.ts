@@ -10,7 +10,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     slug: 'chauffeur-livreur',
     job: 'Chauffeur livreur / chauffeuse livreuse',
     short: 'Chauffeur livreur',
-    metaTitle: 'Exemple de CV chauffeur livreur gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV chauffeur livreur gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de chauffeur livreur à modifier gratuitement : permis, tournées, compétences. Téléchargez votre CV en PDF sans compte.',
     intro:
@@ -74,7 +74,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     slug: 'cuisinier',
     job: 'Cuisinier / cuisinière',
     short: 'Cuisinier',
-    metaTitle: 'Exemple de CV cuisinier / cuisinière gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV cuisinier / cuisinière gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de cuisinier à modifier gratuitement : postes tenus, type de cuisine, couverts, HACCP. Téléchargez le PDF sans compte.',
     intro:
@@ -141,7 +141,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     slug: 'infirmier',
     job: 'Infirmier / infirmière',
     short: 'Infirmier',
-    metaTitle: 'Exemple de CV infirmier / infirmière gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV infirmier / infirmière gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’infirmière diplômée d’État à modifier gratuitement : services, compétences techniques, formations. Téléchargez le PDF sans compte.',
     intro:
@@ -208,7 +208,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     slug: 'electricien',
     job: 'Électricien / électricienne',
     short: 'Électricien',
-    metaTitle: 'Exemple de CV électricien gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV électricien gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’électricien bâtiment à modifier gratuitement : habilitations, chantiers, compétences. Téléchargez le PDF sans compte.',
     intro:
@@ -274,7 +274,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     short: 'ATSEM',
     h1: 'Exemple de CV ATSEM',
     label: 'CV ATSEM',
-    metaTitle: 'Exemple de CV ATSEM gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV ATSEM gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’ATSEM (agent territorial spécialisé des écoles maternelles) à modifier gratuitement : missions, diplômes, qualités. PDF sans compte.',
     intro:
@@ -338,7 +338,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     slug: 'agent-de-securite',
     job: 'Agent / agente de sécurité',
     short: 'Agent de sécurité',
-    metaTitle: 'Exemple de CV agent de sécurité gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV agent de sécurité gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’agent de sécurité à modifier gratuitement : carte professionnelle, SSIAP, missions. Téléchargez votre CV en PDF sans compte.',
     intro:
@@ -406,7 +406,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     slug: 'secretaire-medicale',
     job: 'Secrétaire médicale',
     short: 'Secrétaire médicale',
-    metaTitle: 'Exemple de CV secrétaire médicale gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV secrétaire médicale gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de secrétaire médicale à modifier gratuitement : accueil patients, logiciels, terminologie médicale. Téléchargez le PDF sans compte.',
     intro:
@@ -473,7 +473,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     slug: 'mecanicien-automobile',
     job: 'Mécanicien / mécanicienne automobile',
     short: 'Mécanicien auto',
-    metaTitle: 'Exemple de CV mécanicien automobile gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV mécanicien automobile gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de mécanicien automobile à modifier gratuitement : diagnostic, entretien, marques, diplômes. Téléchargez le PDF sans compte.',
     intro:
@@ -537,7 +537,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     slug: 'conseiller-clientele-banque',
     job: 'Conseiller / conseillère clientèle en banque',
     short: 'Conseiller bancaire',
-    metaTitle: 'Exemple de CV conseiller clientèle bancaire gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV conseiller clientèle bancaire gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de conseiller clientèle en banque à modifier gratuitement : portefeuille, objectifs, certification AMF. Téléchargez le PDF sans compte.',
     intro:
@@ -604,7 +604,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
     slug: 'agent-d-accueil',
     job: 'Agent / agente d’accueil',
     short: 'Agent d’accueil',
-    metaTitle: 'Exemple de CV agent d’accueil gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV agent d’accueil gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’agent d’accueil à modifier gratuitement : accueil physique et téléphonique, standard, qualités. Téléchargez le PDF sans compte.',
     intro:

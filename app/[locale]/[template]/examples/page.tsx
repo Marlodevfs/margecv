@@ -19,7 +19,7 @@ export function generateStaticParams() {
   return [{ locale: 'en', template: 'cv' }];
 }
 
-const TITLE = 'CV Examples by Job – Free PDF Templates | LogoLoom';
+const TITLE = 'CV Examples by Job – Free PDF Templates | MargeCV';
 const DESCRIPTION =
   `Free CV examples for ${CV_EXAMPLES_EN.length} jobs: sales assistant, healthcare assistant, care worker, warehouse operative, web developer, student and more. Pick one, edit it and download the PDF, no account needed.`;
 

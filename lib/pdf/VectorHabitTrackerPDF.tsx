@@ -400,7 +400,7 @@ export const VectorHabitTrackerPDF: React.FC<VectorHabitTrackerPDFProps> = ({ br
   const hasUserQR = Boolean(
     brandKit.qrUrl &&
     brandKit.qrUrl.trim().length > 0 &&
-    brandKit.qrUrl !== 'https://logoloom.app'
+    brandKit.qrUrl !== 'https://margecv.com'
   );
 
   const defaultQrLabel = (MINIMAL_HABIT_LABELS[docLang] || MINIMAL_HABIT_LABELS.en).defaultQr;

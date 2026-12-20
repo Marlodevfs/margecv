@@ -16,7 +16,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'vendeur',
     job: 'Retail sales assistant',
     short: 'Sales assistant',
-    metaTitle: 'Retail Sales Assistant CV Example – Free PDF | LogoLoom',
+    metaTitle: 'Retail Sales Assistant CV Example – Free PDF | MargeCV',
     metaDescription:
       'A retail sales assistant CV example you can copy for free: profile, duties with results, the skills shops look for. Edit it and download the PDF, no account needed.',
     intro:
@@ -81,7 +81,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'caissier',
     job: 'Cashier',
     short: 'Cashier',
-    metaTitle: 'Cashier CV Example – Free PDF Template | LogoLoom',
+    metaTitle: 'Cashier CV Example – Free PDF Template | MargeCV',
     metaDescription:
       'A cashier CV example to copy for free: accuracy, speed and customer service shown in a clean one-page CV. Edit it and download the PDF, no sign-up.',
     intro:
@@ -148,7 +148,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'serveur',
     job: 'Waiter / waitress',
     short: 'Waiter',
-    metaTitle: 'Waiter / Waitress CV Example – Free PDF | LogoLoom',
+    metaTitle: 'Waiter / Waitress CV Example – Free PDF | MargeCV',
     metaDescription:
       'A waiter and waitress CV example to copy for free: service, covers, upselling and teamwork in one clear page. Edit it and download the PDF, no account.',
     intro:
@@ -216,7 +216,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'aide-soignant',
     job: 'Healthcare assistant',
     short: 'Healthcare assistant',
-    metaTitle: 'Healthcare Assistant CV Example (HCA) – Free PDF | LogoLoom',
+    metaTitle: 'Healthcare Assistant CV Example (HCA) – Free PDF | MargeCV',
     metaDescription:
       'A healthcare assistant (HCA) CV example to copy for free: patient care, observations, Care Certificate. Edit it and download the PDF, no account needed.',
     intro:
@@ -284,7 +284,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'auxiliaire-de-vie',
     job: 'Care worker',
     short: 'Care worker',
-    metaTitle: 'Care Worker CV Example – Free PDF (Domiciliary Care) | LogoLoom',
+    metaTitle: 'Care Worker CV Example – Free PDF (Domiciliary Care) | MargeCV',
     metaDescription:
       'A care worker CV example to copy for free: home visits, personal care, medication support and reliability. Edit it and download the PDF, no account.',
     intro:
@@ -349,7 +349,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'assistant-administratif',
     job: 'Administrative assistant',
     short: 'Admin assistant',
-    metaTitle: 'Administrative Assistant CV Example – Free PDF | LogoLoom',
+    metaTitle: 'Administrative Assistant CV Example – Free PDF | MargeCV',
     metaDescription:
       'An administrative assistant CV example to copy for free: organisation, software skills and results in a clean layout. Edit it and download the PDF.',
     intro:
@@ -416,7 +416,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'comptable',
     job: 'Accountant',
     short: 'Accountant',
-    metaTitle: 'Accountant CV Example – Free PDF Template | LogoLoom',
+    metaTitle: 'Accountant CV Example – Free PDF Template | MargeCV',
     metaDescription:
       'An accountant CV example to copy for free: month-end close, reporting, software and qualifications, laid out clearly. Edit it and download the PDF.',
     intro:
@@ -484,7 +484,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'commercial',
     job: 'Sales representative',
     short: 'Sales rep',
-    metaTitle: 'Sales Representative CV Example – Free PDF | LogoLoom',
+    metaTitle: 'Sales Representative CV Example – Free PDF | MargeCV',
     metaDescription:
       'A sales representative CV example to copy for free: targets, revenue, new accounts and CRM skills, laid out to impress. Edit it and download the PDF.',
     intro:
@@ -551,7 +551,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'preparateur-de-commandes',
     job: 'Warehouse operative',
     short: 'Warehouse operative',
-    metaTitle: 'Warehouse Operative CV Example – Free PDF | LogoLoom',
+    metaTitle: 'Warehouse Operative CV Example – Free PDF | MargeCV',
     metaDescription:
       'A warehouse operative CV example to copy for free: picking rates, accuracy, scanners and forklift licence. Edit it and download the PDF, no account.',
     intro:
@@ -619,7 +619,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'agent-d-entretien',
     job: 'Cleaner',
     short: 'Cleaner',
-    metaTitle: 'Cleaner CV Example – Free PDF Template | LogoLoom',
+    metaTitle: 'Cleaner CV Example – Free PDF Template | MargeCV',
     metaDescription:
       'A cleaner CV example to copy for free: commercial and domestic cleaning, COSHH, reliability and attention to detail. Edit it and download the PDF.',
     intro:
@@ -686,7 +686,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     fr: 'developpeur-web',
     job: 'Web developer',
     short: 'Web developer',
-    metaTitle: 'Web Developer CV Example – Free PDF Template | LogoLoom',
+    metaTitle: 'Web Developer CV Example – Free PDF Template | MargeCV',
     metaDescription:
       'A web developer CV example to copy for free: stack, projects, impact and links to your work. Edit it and download the PDF, no account needed.',
     intro:
@@ -755,7 +755,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
     short: 'Student',
     h1: 'Student CV example (no experience)',
     label: 'Student CV',
-    metaTitle: 'Student CV Example With No Experience – Free PDF | LogoLoom',
+    metaTitle: 'Student CV Example With No Experience – Free PDF | MargeCV',
     metaDescription:
       'A student CV example for your first job, with no work experience: education, volunteering and skills that count. Edit it and download the PDF for free.',
     intro:

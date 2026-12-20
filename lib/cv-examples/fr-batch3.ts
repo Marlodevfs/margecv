@@ -11,7 +11,7 @@ export const CV_EXAMPLES_FR_BATCH3_JOBS: CvExample[] = [
     job: 'Employé polyvalent / employée polyvalente',
     short: 'Employé polyvalent',
     h1: 'Exemple de CV employé polyvalent en restauration',
-    metaTitle: 'Exemple de CV employé polyvalent (restauration rapide) gratuit – LogoLoom',
+    metaTitle: 'Exemple de CV employé polyvalent (restauration rapide) gratuit – MargeCV',
     metaDescription:
       'Exemple de CV d’employé polyvalent en restauration rapide : caisse, cuisine, service, horaires. À modifier gratuitement et télécharger en PDF, sans compte.',
     intro:
@@ -77,7 +77,7 @@ export const CV_EXAMPLES_FR_BATCH3_JOBS: CvExample[] = [
     slug: 'manutentionnaire',
     job: 'Manutentionnaire',
     short: 'Manutentionnaire',
-    metaTitle: 'Exemple de CV manutentionnaire gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV manutentionnaire gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de manutentionnaire à modifier gratuitement : chargement, tri, préparation, sécurité. Téléchargez votre CV en PDF sans compte.',
     intro:
@@ -144,7 +144,7 @@ export const CV_EXAMPLES_FR_BATCH3_JOBS: CvExample[] = [
     slug: 'cariste',
     job: 'Cariste / magasinier cariste',
     short: 'Cariste',
-    metaTitle: 'Exemple de CV cariste / magasinier cariste gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV cariste / magasinier cariste gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de cariste : CACES R489, préparation de commandes, gestion de stock. À modifier gratuitement et télécharger en PDF, sans compte.',
     intro:
@@ -208,7 +208,7 @@ export const CV_EXAMPLES_FR_BATCH3_JOBS: CvExample[] = [
     slug: 'assistante-maternelle',
     job: 'Assistante maternelle / assistant maternel',
     short: 'Assistante maternelle',
-    metaTitle: 'Exemple de CV assistante maternelle gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV assistante maternelle gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’assistante maternelle : agrément, accueil des enfants, activités, relation avec les parents. À modifier gratuitement et télécharger en PDF.',
     intro:
@@ -273,7 +273,7 @@ export const CV_EXAMPLES_FR_BATCH3_JOBS: CvExample[] = [
     slug: 'aide-a-domicile',
     job: 'Aide à domicile',
     short: 'Aide à domicile',
-    metaTitle: 'Exemple de CV aide à domicile gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV aide à domicile gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’aide à domicile : aide aux personnes âgées, entretien, courses, repas. À modifier gratuitement et télécharger en PDF, sans compte.',
     intro:
@@ -337,7 +337,7 @@ export const CV_EXAMPLES_FR_BATCH3_JOBS: CvExample[] = [
     slug: 'coiffeur',
     job: 'Coiffeur / coiffeuse',
     short: 'Coiffeur',
-    metaTitle: 'Exemple de CV coiffeur / coiffeuse gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV coiffeur / coiffeuse gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de coiffeuse : techniques maîtrisées, CAP ou BP, vente de produits. À modifier gratuitement et télécharger en PDF, sans compte.',
     intro:
@@ -404,7 +404,7 @@ export const CV_EXAMPLES_FR_BATCH3_JOBS: CvExample[] = [
     slug: 'agent-de-production',
     job: 'Agent de production / opérateur de production',
     short: 'Agent de production',
-    metaTitle: 'Exemple de CV agent de production gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV agent de production gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’agent de production en usine : conduite de ligne, contrôle qualité, travail en équipe. À modifier gratuitement et télécharger en PDF.',
     intro:
@@ -468,7 +468,7 @@ export const CV_EXAMPLES_FR_BATCH3_JOBS: CvExample[] = [
     slug: 'technicien-de-maintenance',
     job: 'Technicien / technicienne de maintenance',
     short: 'Technicien de maintenance',
-    metaTitle: 'Exemple de CV technicien de maintenance gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV technicien de maintenance gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de technicien de maintenance industrielle : mécanique, électricité, automatismes, GMAO. À modifier gratuitement et télécharger en PDF.',
     intro:
@@ -540,7 +540,7 @@ export const CV_EXAMPLES_FR_BATCH3_SITUATIONS: CvExample[] = [
     short: 'Alternance',
     h1: 'Exemple de CV pour une alternance',
     label: 'CV alternance',
-    metaTitle: 'Exemple de CV alternance gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV alternance gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV pour trouver une alternance : formation visée, rythme, projets, motivation. À modifier gratuitement et télécharger en PDF, sans compte.',
     intro:
@@ -608,7 +608,7 @@ export const CV_EXAMPLES_FR_BATCH3_SITUATIONS: CvExample[] = [
     short: 'Reconversion',
     h1: 'Exemple de CV de reconversion professionnelle',
     label: 'CV reconversion',
-    metaTitle: 'Exemple de CV reconversion professionnelle gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV reconversion professionnelle gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV pour une reconversion : nouveau métier visé, compétences transférables, formation. À modifier gratuitement et télécharger en PDF, sans compte.',
     intro:

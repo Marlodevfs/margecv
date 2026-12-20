@@ -19,7 +19,7 @@ export function generateStaticParams() {
   return [{ locale: 'fr', template: 'cv' }];
 }
 
-const TITLE = 'Exemples de CV par métier, gratuits en PDF – LogoLoom';
+const TITLE = 'Exemples de CV par métier, gratuits en PDF – MargeCV';
 const DESCRIPTION =
   `Exemples de CV pour ${CV_EXAMPLES_FR.length} métiers et situations : vendeur, aide-soignant, infirmier, cuisinier, chauffeur livreur, frontalier en Suisse, étudiant… Choisissez-en un, modifiez-le et téléchargez le PDF gratuitement, sans compte.`;
 

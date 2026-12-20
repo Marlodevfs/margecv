@@ -50,10 +50,10 @@ export async function GET(req: NextRequest) {
                   letterSpacing: '-0.5px',
                 }}
               >
-                LogoLoom
+                MargeCV
               </span>
               <span style={{ fontSize: '16px', color: '#818CF8', fontWeight: 600 }}>
-                logoloom.app
+                margecv.com
               </span>
             </div>
           </div>

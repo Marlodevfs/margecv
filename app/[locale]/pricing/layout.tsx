@@ -15,7 +15,7 @@ export async function generateMetadata({
 
   const p = PRO_I18N[lang as InterfaceLang] || PRO_I18N.en;
 
-  const title = `${getSiteChrome(lang).footer.pricing}: ${p.freeName} & ${p.proName} | LogoLoom`;
+  const title = `${getSiteChrome(lang).footer.pricing}: ${p.freeName} & ${p.proName} | MargeCV`;
   const ogImage = `${siteConfig.url}/api/og?title=${encodeURIComponent(p.pageTitle)}`;
 
   return {

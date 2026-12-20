@@ -18,7 +18,7 @@ def audit_step_a():
         text = page.extract_text() or ""
         
         # Check no hardcoded sample brand strings
-        for bad_word in ['Apex', 'Alexandre', 'hello@apexstudio.io', 'LogoLoom Document']:
+        for bad_word in ['Apex', 'Alexandre', 'hello@apexstudio.io', 'MargeCV Document']:
             if bad_word.lower() in text.lower():
                 print(f"❌ FAIL: Found forbidden '{bad_word}' in empty PDF text!")
                 failures += 1

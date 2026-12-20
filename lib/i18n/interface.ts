@@ -102,7 +102,7 @@ export interface UIStrings {
 
 export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
   en: {
-    appTitle: 'LogoLoom',
+    appTitle: 'MargeCV',
     appTagline: 'The free CV, no subscription',
     privacyBadge: '100% Client-Side & Private',
     privacyTooltip: 'Your logo and documents never leave your browser. Zero server uploads.',
@@ -161,9 +161,9 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
 
     whiteLabelPro: 'Pro White-Label',
     proBadge: 'PRO',
-    removeFooterWatermark: 'Remove "Made with LogoLoom" watermark & footer',
+    removeFooterWatermark: 'Remove "Made with MargeCV" watermark & footer',
 
-    howItWorksTitle: 'How LogoLoom Works',
+    howItWorksTitle: 'How MargeCV Works',
     howItWorksSubtitle: 'From raw generic files to branded, high-conversion PDFs in under 120 seconds.',
     step1Title: '1. Drop your logo',
     step1Desc: 'Upload your SVG, PNG, or JPG. We instantly extract your exact brand hue using computer vision.',
@@ -195,7 +195,7 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     footerRights: 'All rights reserved. Designed for craft & speed.',
   },
   fr: {
-    appTitle: 'LogoLoom',
+    appTitle: 'MargeCV',
     appTagline: 'Le CV gratuit, sans abonnement',
     privacyBadge: '100% Local & Privé',
     privacyTooltip: 'Votre logo et vos documents ne quittent jamais votre navigateur.',
@@ -254,9 +254,9 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
 
     whiteLabelPro: 'Pro White-Label',
     proBadge: 'PRO',
-    removeFooterWatermark: 'Supprimer la mention discrète "Made with LogoLoom"',
+    removeFooterWatermark: 'Supprimer la mention discrète "Made with MargeCV"',
 
-    howItWorksTitle: 'Comment fonctionne LogoLoom',
+    howItWorksTitle: 'Comment fonctionne MargeCV',
     howItWorksSubtitle: 'Passez d\'un fichier générique à un PDF brandé de prestige en moins de 120 secondes.',
     step1Title: '1. Déposez votre logo',
     step1Desc: 'Importez votre logo. Notre moteur analyse immédiatement les pixels pour extraire votre couleur de marque.',
@@ -281,14 +281,14 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     freeTierDesc: 'Tout ce dont vous avez besoin pour envoyer des PDFs impeccables à vos clients.',
     proTierTitle: 'Pro White-Label',
     proTierPrice: '5 € / mois',
-    proTierDesc: 'Pour les coachs et agences qui exigent une marque 100% blanche sans mention LogoLoom.',
+    proTierDesc: 'Pour les coachs et agences qui exigent une marque 100% blanche sans mention MargeCV.',
 
     footerPrivacy: 'Politique de confidentialité',
     footerTerms: 'Conditions d\'utilisation',
     footerRights: 'Tous droits réservés. Conçu pour la clarté et la rapidité.',
   },
   es: {
-    appTitle: 'LogoLoom',
+    appTitle: 'MargeCV',
     appTagline: 'El CV gratis, sin suscripción',
     privacyBadge: '100% Local y Privado',
     privacyTooltip: 'Tu logotipo y documentos nunca salen de tu navegador.',
@@ -347,9 +347,9 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
 
     whiteLabelPro: 'Pro Marca Blanca',
     proBadge: 'PRO',
-    removeFooterWatermark: 'Eliminar pie de página y marca "Made with LogoLoom"',
+    removeFooterWatermark: 'Eliminar pie de página y marca "Made with MargeCV"',
 
-    howItWorksTitle: 'Cómo funciona LogoLoom',
+    howItWorksTitle: 'Cómo funciona MargeCV',
     howItWorksSubtitle: 'Convierte archivos genéricos en PDFs de alto impacto en menos de 2 minutos.',
     step1Title: '1. Sube tu logotipo',
     step1Desc: 'Sube tu logo y detectamos tu color de marca al instante con algoritmos visuales.',
@@ -381,7 +381,7 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     footerRights: 'Todos los derechos reservados. Creado para la velocidad y el diseño.',
   },
   de: {
-    appTitle: 'LogoLoom',
+    appTitle: 'MargeCV',
     appTagline: 'Der kostenlose Lebenslauf, ohne Abo',
     privacyBadge: '100% Lokal & Sicher',
     privacyTooltip: 'Ihr Logo und Ihre Dokumente verlassen niemals Ihren Browser.',
@@ -440,9 +440,9 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
 
     whiteLabelPro: 'Pro White-Label',
     proBadge: 'PRO',
-    removeFooterWatermark: 'Wasserzeichen & LogoLoom-Fußzeile entfernen',
+    removeFooterWatermark: 'Wasserzeichen & MargeCV-Fußzeile entfernen',
 
-    howItWorksTitle: 'So funktioniert LogoLoom',
+    howItWorksTitle: 'So funktioniert MargeCV',
     howItWorksSubtitle: 'Von einfachen Dokumenten zu hochwertigen Marken-PDFs in unter 120 Sekunden.',
     step1Title: '1. Logo hochladen',
     step1Desc: 'Laden Sie Ihr Logo hoch. Unser System extrahiert Ihre Markenfarbe automatisch.',
@@ -474,7 +474,7 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     footerRights: 'Alle Rechte vorbehalten. Entwickelt für Geschwindigkeit und Ästhetik.',
   },
   pt: {
-    appTitle: 'LogoLoom',
+    appTitle: 'MargeCV',
     appTagline: 'O CV grátis, sem assinatura',
     privacyBadge: '100% Local e Seguro',
     privacyTooltip: 'O seu logotipo e documentos nunca saem do seu navegador.',
@@ -533,9 +533,9 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
 
     whiteLabelPro: 'Pro Marca Branca',
     proBadge: 'PRO',
-    removeFooterWatermark: 'Remover rodapé "Made with LogoLoom"',
+    removeFooterWatermark: 'Remover rodapé "Made with MargeCV"',
 
-    howItWorksTitle: 'Como funciona o LogoLoom',
+    howItWorksTitle: 'Como funciona o MargeCV',
     howItWorksSubtitle: 'Transforme modelos comuns em PDFs de excelência em menos de 120 segundos.',
     step1Title: '1. Arraste o seu logotipo',
     step1Desc: 'Envie o seu logo e o nosso sistema deteta a sua cor de marca instantaneamente.',
@@ -567,7 +567,7 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     footerRights: 'Todos os direitos reservados. Desenhado para rapidez e elegância.',
   },
   it: {
-    appTitle: 'LogoLoom',
+    appTitle: 'MargeCV',
     appTagline: 'Il CV gratis, senza abbonamento',
     privacyBadge: '100% Locale e Privato',
     privacyTooltip: 'Il tuo logo e i tuoi file non lasciano mai il tuo browser.',
@@ -626,9 +626,9 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
 
     whiteLabelPro: 'Pro White-Label',
     proBadge: 'PRO',
-    removeFooterWatermark: 'Rimuovi watermark e dicitura "Made with LogoLoom"',
+    removeFooterWatermark: 'Rimuovi watermark e dicitura "Made with MargeCV"',
 
-    howItWorksTitle: 'Come funziona LogoLoom',
+    howItWorksTitle: 'Come funziona MargeCV',
     howItWorksSubtitle: 'Trasforma documenti generici in PDF esclusivi in meno di 120 secondi.',
     step1Title: '1. Carica il tuo logo',
     step1Desc: 'Carica il file del logo: il nostro algoritmo individua all\'istante il tuo colore di marca.',

@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 
 async function main() {
-  console.log('=== LOGOLOOM TECHNICAL SEO & PRERENDER AUDIT ===\n');
+  console.log('=== MARGECV TECHNICAL SEO & PRERENDER AUDIT ===\n');
   let failures = 0;
 
   const outDir = path.join(process.cwd(), '.next', 'server', 'app');
@@ -133,30 +133,30 @@ async function main() {
     name: 'EN Homepage',
     expectedLang: 'en',
     expectedH1: 'A clean CV in ten minutes',
-    expectedCanonical: 'https://logoloom.app/en',
+    expectedCanonical: 'https://margecv.com/en',
     expectedHreflangs: allLocales,
     mustContain: ['JavaScript is disabled in your browser', '"@type":"WebApplication"', '"@type":"FAQPage"'],
-    mustNotContain: ['Loading LogoLoom Studio...', 'Fitness & Executive Coaches', 'welcome packet'],
+    mustNotContain: ['Loading MargeCV Studio...', 'Fitness & Executive Coaches', 'welcome packet'],
   });
 
   checkPage('fr.html', {
     name: 'FR Homepage',
     expectedLang: 'fr',
     expectedH1: 'Un CV propre en dix minutes',
-    expectedCanonical: 'https://logoloom.app/fr',
+    expectedCanonical: 'https://margecv.com/fr',
     expectedHreflangs: allLocales,
-    mustContain: ['À propos de LogoLoom', 'href="/fr/cv"', '"@type":"WebApplication"', '"@type":"FAQPage"'],
-    mustNotContain: ['Loading LogoLoom Studio...', 'welcome-packet'],
+    mustContain: ['À propos de MargeCV', 'href="/fr/cv"', '"@type":"WebApplication"', '"@type":"FAQPage"'],
+    mustNotContain: ['Loading MargeCV Studio...', 'welcome-packet'],
   });
 
   checkPage('de.html', {
     name: 'DE Homepage',
     expectedLang: 'de',
     expectedH1: 'Ein sauberer Lebenslauf',
-    expectedCanonical: 'https://logoloom.app/de',
+    expectedCanonical: 'https://margecv.com/de',
     expectedHreflangs: allLocales,
-    mustContain: ['Über LogoLoom', 'href="/de/cv"', '"@type":"WebApplication"', '"@type":"FAQPage"'],
-    mustNotContain: ['Loading LogoLoom Studio...'],
+    mustContain: ['Über MargeCV', 'href="/de/cv"', '"@type":"WebApplication"', '"@type":"FAQPage"'],
+    mustNotContain: ['Loading MargeCV Studio...'],
   });
 
   // Check Template Pages
@@ -164,30 +164,30 @@ async function main() {
     name: 'DE Weekly Planner',
     expectedLang: 'de',
     expectedH1: 'Kostenloser Wochenplaner',
-    expectedCanonical: 'https://logoloom.app/de/weekly-planner',
+    expectedCanonical: 'https://margecv.com/de/weekly-planner',
     expectedHreflangs: allLocales,
     mustContain: ['"@type":"FAQPage"', 'A4 &amp; US Letter'],
-    mustNotContain: ['Loading LogoLoom Studio...'],
+    mustNotContain: ['Loading MargeCV Studio...'],
   });
 
   checkPage('fr/checklist.html', {
     name: 'FR Checklist',
     expectedLang: 'fr',
     expectedH1: 'Checklist par étapes et cases à cocher',
-    expectedCanonical: 'https://logoloom.app/fr/checklist',
+    expectedCanonical: 'https://margecv.com/fr/checklist',
     expectedHreflangs: allLocales,
     mustContain: ['"@type":"FAQPage"'],
-    mustNotContain: ['Loading LogoLoom Studio...'],
+    mustNotContain: ['Loading MargeCV Studio...'],
   });
 
   checkPage('en/habit-tracker.html', {
     name: 'EN Habit Tracker',
     expectedLang: 'en',
     expectedH1: 'Free Printable 30-Day Habit Tracker',
-    expectedCanonical: 'https://logoloom.app/en/habit-tracker',
+    expectedCanonical: 'https://margecv.com/en/habit-tracker',
     expectedHreflangs: allLocales,
     mustContain: ['30-Day portrait grid', '"@type":"FAQPage"'],
-    mustNotContain: ['Loading LogoLoom Studio...'],
+    mustNotContain: ['Loading MargeCV Studio...'],
   });
 
   console.log('\n============================================================');

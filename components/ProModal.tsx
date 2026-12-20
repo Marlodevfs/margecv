@@ -115,7 +115,7 @@ export const ProModal: React.FC<ProModalProps> = ({
 
         <div className="flex items-center space-x-2 text-amber-600 dark:text-amber-400 text-xs font-bold uppercase tracking-wider mb-1">
           <Sparkles className="w-4 h-4" />
-          <span>LogoLoom Pro</span>
+          <span>MargeCV Pro</span>
         </div>
 
         <h2 id="pro-modal-title" className="text-xl font-extrabold text-slate-900 dark:text-white tracking-tight pr-8">

@@ -4,8 +4,8 @@ import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { siteConfig } from '@/config/site';
 
-const CONSENT_KEY = 'logoloom_cookie_consent'; // 'granted' | 'denied'
-const OPEN_EVENT = 'logoloom:open-cookie-settings';
+const CONSENT_KEY = 'margecv_cookie_consent'; // 'granted' | 'denied'
+const OPEN_EVENT = 'margecv:open-cookie-settings';
 
 const T: Record<string, { text: string; accept: string; refuse: string; more: string; manage: string }> = {
   en: { text: 'We use Google cookies to measure how the site is used and improve it. Your documents never leave your browser.', accept: 'Accept', refuse: 'Refuse', more: 'Learn more', manage: 'Cookies' },

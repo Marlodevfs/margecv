@@ -70,7 +70,7 @@ async function run() {
     await desktopPage.goto('http://127.0.0.1:3000', { waitUntil: 'networkidle' });
 
     // Wait for target
-    await desktopPage.waitForSelector('#logoloom-pdf-target');
+    await desktopPage.waitForSelector('#margecv-pdf-target');
     console.log('Target found! Taking desktop habit tracker screenshot...');
 
     const desktopShot1 = path.join(publicScreenshots, 'phase1-desktop-habit.png');
@@ -106,7 +106,7 @@ async function run() {
     });
     const mobilePage = await mobileContext.newPage();
     await mobilePage.goto('http://127.0.0.1:3000', { waitUntil: 'networkidle' });
-    await mobilePage.waitForSelector('#logoloom-pdf-target');
+    await mobilePage.waitForSelector('#margecv-pdf-target');
 
     const mobileShot1 = path.join(publicScreenshots, 'phase1-mobile-preview.png');
     const artifactShotMobile = path.join(artifactDir, 'phase1-mobile-preview.png');

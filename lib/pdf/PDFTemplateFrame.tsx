@@ -295,21 +295,21 @@ export const PDFTemplateFrame: React.FC<PDFTemplateFrameProps> = ({
           <Text style={styles.footerPage}>{pageString}</Text>
         </View>
 
-        {/* Right: Free LogoLoom Watermark (12 mm vector QR) or Clean Pro */}
+        {/* Right: Free MargeCV Watermark (12 mm vector QR) or Clean Pro */}
         <View>
           {Boolean(brandKit.removeWatermark || brandKit.isPro) ? (
             <Text style={styles.proVerified}>{(t.footer.verified || 'VERIFIED PRINT DOCUMENT').toUpperCase()}</Text>
           ) : (
             <View style={styles.watermarkBadge}>
               <VectorQR
-                text="https://logoloom.app"
+                text="https://margecv.com"
                 size={35} // ~12.3 mm (at least 12 mm with quiet zone)
                 darkColor="#475569"
                 lightColor="#FFFFFF"
               />
               <View style={styles.watermarkTextCol}>
                 <Text style={styles.watermarkText}>{t.footer.madeWith}</Text>
-                <Text style={styles.watermarkDomain}>logoloom.app</Text>
+                <Text style={styles.watermarkDomain}>margecv.com</Text>
               </View>
             </View>
           )}

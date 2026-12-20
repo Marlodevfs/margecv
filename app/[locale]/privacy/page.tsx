@@ -15,11 +15,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const fr = locale === 'fr';
   return {
-    title: fr ? 'Politique de confidentialité – LogoLoom' : 'Privacy policy – LogoLoom',
+    title: fr ? 'Politique de confidentialité – MargeCV' : 'Privacy policy – MargeCV',
     alternates: { canonical: `${siteConfig.url}/${locale}/privacy` },
     description: fr
-      ? 'Politique de confidentialité de LogoLoom : aucun compte, documents traités dans votre navigateur, cookies Google uniquement avec votre accord.'
-      : 'LogoLoom privacy policy: no account, documents processed in your browser, Google cookies only with your consent.',
+      ? 'Politique de confidentialité de MargeCV : aucun compte, documents traités dans votre navigateur, cookies Google uniquement avec votre accord.'
+      : 'MargeCV privacy policy: no account, documents processed in your browser, Google cookies only with your consent.',
     // Useful for visitors, worthless in search results (and EN text is reused for es/de/it/pt)
     robots: { index: false, follow: true },
   };
@@ -38,7 +38,7 @@ export default async function PrivacyPage({ params }: Props) {
         {
           title: 'En résumé',
           body: [
-            'LogoLoom ne nécessite aucun compte. Votre logo et le contenu de vos documents sont traités uniquement dans votre navigateur : ils ne sont jamais envoyés ni stockés sur nos serveurs.',
+            'MargeCV ne nécessite aucun compte. Votre logo et le contenu de vos documents sont traités uniquement dans votre navigateur : ils ne sont jamais envoyés ni stockés sur nos serveurs.',
           ],
         },
         {
@@ -77,7 +77,7 @@ export default async function PrivacyPage({ params }: Props) {
         {
           title: 'In short',
           body: [
-            'LogoLoom requires no account. Your logo and document content are processed only in your browser: they are never sent to or stored on our servers.',
+            'MargeCV requires no account. Your logo and document content are processed only in your browser: they are never sent to or stored on our servers.',
           ],
         },
         {

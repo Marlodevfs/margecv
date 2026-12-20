@@ -378,7 +378,7 @@ export const VectorMinimalHabitTrackerPDF: React.FC<VectorMinimalHabitTrackerPDF
   const hasUserQR = Boolean(
     brandKit.qrUrl &&
     brandKit.qrUrl.trim().length > 0 &&
-    brandKit.qrUrl !== 'https://logoloom.app'
+    brandKit.qrUrl !== 'https://margecv.com'
   );
 
   const defaultQrLabel = l.defaultQr;
@@ -584,21 +584,21 @@ export const VectorMinimalHabitTrackerPDF: React.FC<VectorMinimalHabitTrackerPDF
           <Text style={styles.footerPage}>{l.footerPage}</Text>
         </View>
 
-        {/* Watermark / LogoLoom Badge (Free) or Verified (Pro) */}
+        {/* Watermark / MargeCV Badge (Free) or Verified (Pro) */}
         <View>
           {Boolean(brandKit.removeWatermark || brandKit.isPro) ? (
             <Text style={styles.proVerified}>{l.verified.toUpperCase()}</Text>
           ) : (
             <View style={styles.watermarkBadge}>
               <VectorQR
-                text="https://logoloom.app"
+                text="https://margecv.com"
                 size={34} // ~12 mm
                 darkColor="#475569"
                 lightColor="#FFFFFF"
               />
               <View style={styles.watermarkTextCol}>
                 <Text style={styles.watermarkText}>{l.madeWith}</Text>
-                <Text style={styles.watermarkDomain}>logoloom.app</Text>
+                <Text style={styles.watermarkDomain}>margecv.com</Text>
               </View>
             </View>
           )}

@@ -1,8 +1,8 @@
-# LogoLoom (logoloom.app)
+# MargeCV (margecv.com)
 
 > Turn generic documents into branded, print-ready vector PDFs in under two minutes.
 
-**LogoLoom** is a privacy-first web tool designed for independent coaches, consultants, and freelancers. Drag & drop your logo, watch your brand color auto-extract with WCAG contrast verification, preview changes live, and download a ready-to-print vector PDF with zero friction: no account, no signup, and no paywall.
+**MargeCV** is a privacy-first web tool designed for independent coaches, consultants, and freelancers. Drag & drop your logo, watch your brand color auto-extract with WCAG contrast verification, preview changes live, and download a ready-to-print vector PDF with zero friction: no account, no signup, and no paywall.
 
 ---
 
@@ -17,7 +17,7 @@
   - *Business*: Quote, Invoice, Price List, Client Tracker.
 - **Vector QR Code Engine**: Embeds custom booking links (e.g. Calendly, client portal) with high error correction and quiet zones.
 - **Multilingual Support (6 Languages)**: English, French, Spanish, German, Portuguese, and Italian with independent language selection for UI and Document content, locale-prefixed routes (`/en`, `/fr`, etc.), and complete `hreflang` tags.
-- **Pro White-Label Security**: Optional Stripe Checkout subscription ($9/mo) with server-side HMAC token verification that removes the LogoLoom watermark. Free flow remains 100% account-free.
+- **Pro White-Label Security**: Optional Stripe Checkout subscription ($9/mo) with server-side HMAC token verification that removes the MargeCV watermark. Free flow remains 100% account-free.
 
 ---
 
@@ -31,8 +31,8 @@
 
 ```bash
 # Clone the repository
-git clone https://github.com/Marlodevfs/logoloom.git
-cd logoloom
+git clone https://github.com/Marlodevfs/margecv.git
+cd margecv
 
 # Install dependencies
 npm install
@@ -69,19 +69,19 @@ npm test
 
 ## 🌐 Deployment to Vercel
 
-LogoLoom is fully optimized for deployment on **Vercel**:
+MargeCV is fully optimized for deployment on **Vercel**:
 
-1. Push your repository to GitHub (`https://github.com/Marlodevfs/logoloom`).
+1. Push your repository to GitHub (`https://github.com/Marlodevfs/margecv`).
 2. Go to [Vercel](https://vercel.com) and import your repository.
 3. Configure your custom domain in **Project Settings > Domains**:
-   - Set `logoloom.app` as the **Primary Domain**.
-   - Set `www.logoloom.app` to **Redirect to logoloom.app** (308/301).
+   - Set `margecv.com` as the **Primary Domain**.
+   - Set `www.margecv.com` to **Redirect to margecv.com** (308/301).
 4. Set optional environment variables:
    - `STRIPE_SECRET_KEY`: Your live Stripe secret key (`sk_live_...`).
    - `STRIPE_WEBHOOK_SECRET`: Your Stripe webhook signing secret (`whsec_...`).
    - `STRIPE_PRICE_ID_MONTHLY`: Price ID for Pro ($9/mo).
    - `PRO_SIGNING_SECRET`: Random secret used to sign Pro tokens (`openssl rand -base64 32`). Required in production if Stripe is not configured.
-   - `NEXT_PUBLIC_APP_URL`: `https://logoloom.app`
+   - `NEXT_PUBLIC_APP_URL`: `https://margecv.com`
 5. Click **Deploy**.
 
 ---

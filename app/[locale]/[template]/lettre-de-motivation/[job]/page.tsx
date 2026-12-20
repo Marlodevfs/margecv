@@ -65,7 +65,7 @@ export default async function LetterExamplePage({ params }: Props) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'LogoLoom', item: `${siteConfig.url}/fr` },
+        { '@type': 'ListItem', position: 1, name: 'MargeCV', item: `${siteConfig.url}/fr` },
         { '@type': 'ListItem', position: 2, name: 'Créer un CV', item: `${siteConfig.url}/fr/cv` },
         { '@type': 'ListItem', position: 3, name: 'Lettre de motivation', item: `${siteConfig.url}/fr/cv/lettre-de-motivation` },
         { '@type': 'ListItem', position: 4, name: ex.job, item: `${siteConfig.url}/fr/cv/lettre-de-motivation/${ex.slug}` },

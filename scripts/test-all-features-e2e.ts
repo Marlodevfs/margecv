@@ -25,7 +25,7 @@ const squareLogoB64 = 'data:image/svg+xml;base64,' + Buffer.from(squareSvg).toSt
 
 async function runEndToEndFeatureTests() {
   console.log('============================================================');
-  console.log('🚀 LOGOLOOM FULL END-TO-END FEATURE SUITE AUDIT');
+  console.log('🚀 MARGECV FULL END-TO-END FEATURE SUITE AUDIT');
   console.log('============================================================\n');
 
   let passed = 0;
@@ -202,8 +202,8 @@ async function runEndToEndFeatureTests() {
   );
 
   const proRaw = fs.readFileSync(proPdfPath).toString('latin1');
-  const hasLogoLoomApp = proRaw.includes('logoloom.app');
-  assert(!hasLogoLoomApp, 'Pro PDF contains ZERO "logoloom.app" watermark text');
+  const hasMargeCVApp = proRaw.includes('margecv.com');
+  assert(!hasMargeCVApp, 'Pro PDF contains ZERO "margecv.com" watermark text');
 
   console.log('\n============================================================');
   console.log(`📊 SUMMARY: ${passed} PASSED | ${failed} FAILED`);

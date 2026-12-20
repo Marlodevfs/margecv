@@ -66,7 +66,7 @@ export default async function CvExamplePageEn({ params }: Props) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'LogoLoom', item: `${siteConfig.url}/en` },
+        { '@type': 'ListItem', position: 1, name: 'MargeCV', item: `${siteConfig.url}/en` },
         { '@type': 'ListItem', position: 2, name: 'CV maker', item: `${siteConfig.url}/en/cv` },
         { '@type': 'ListItem', position: 3, name: 'CV examples', item: `${siteConfig.url}/en/cv/examples` },
         { '@type': 'ListItem', position: 4, name: ex.job, item: `${siteConfig.url}/en/cv/examples/${ex.slug}` },

@@ -31,7 +31,7 @@ export function LegalPage({
             <ArrowLeft className="w-4 h-4" />
             <span>{backLabel}</span>
           </Link>
-          <Link href={`/${lang}`} className="font-extrabold tracking-tight">LogoLoom</Link>
+          <Link href={`/${lang}`} className="font-extrabold tracking-tight">MargeCV</Link>
         </div>
       </header>
       <main className="flex-1 max-w-3xl w-full mx-auto px-4 sm:px-6 py-10 sm:py-14">

@@ -1,19 +1,18 @@
 export const siteConfig = {
-  name: 'LogoLoom',
-  shortName: 'LogoLoom',
-  domain: 'logoloom.app',
-  url: 'https://logoloom.app',
-  ogImage: 'https://logoloom.app/api/og',
+  name: 'MargeCV',
+  shortName: 'MargeCV',
+  domain: 'margecv.com',
+  url: 'https://margecv.com',
+  ogImage: 'https://margecv.com/api/og',
   description:
     'Free online CV maker with no account and no subscription: pick a layout, fill it in, download a clean PDF. Your CV never leaves your browser. Free printable planners too.',
   tagline: 'Free CV Maker – No Account, No Subscription',
-  defaultTitle: 'LogoLoom – Free CV Maker, PDF Without Subscription',
+  defaultTitle: 'MargeCV – Free CV Maker, PDF Without Subscription',
   social: {
-    github: 'https://github.com/Marlodevfs/logoloom',
-    twitter: 'https://twitter.com/logoloom',
+    github: 'https://github.com/Marlodevfs/margecv',
   },
   contact: {
-    email: 'support@logoloom.app',
+    email: 'support@margecv.com',
   },
   /** Buy Me a Coffee page (https://www.buymeacoffee.com/<slug>) */
   buyMeACoffee: 'donotkyc',

@@ -2,11 +2,11 @@
 
 import { useEffect, useState } from 'react';
 
-const PRO_TOKEN_KEY = 'logoloom_pro_token_v1';
+const PRO_TOKEN_KEY = 'margecv_pro_token_v1';
 
 const MSG: Record<string, { ok: string; ko: string }> = {
-  fr: { ok: 'Pro activé ✓ Vos PDF sont maintenant sans mention LogoLoom.', ko: 'Paiement reçu, mais l’activation a échoué. Utilisez « Restaurer l’accès » avec votre email.' },
-  en: { ok: 'Pro activated ✓ Your PDFs no longer carry the LogoLoom credit.', ko: 'Payment received, but activation failed. Use “Restore access” with your email.' },
+  fr: { ok: 'Pro activé ✓ Vos PDF sont maintenant sans mention MargeCV.', ko: 'Paiement reçu, mais l’activation a échoué. Utilisez « Restaurer l’accès » avec votre email.' },
+  en: { ok: 'Pro activated ✓ Your PDFs no longer carry the MargeCV credit.', ko: 'Payment received, but activation failed. Use “Restore access” with your email.' },
   de: { ok: 'Pro aktiviert ✓', ko: 'Zahlung erhalten, Aktivierung fehlgeschlagen. Bitte Zugang per E-Mail wiederherstellen.' },
   es: { ok: 'Pro activado ✓', ko: 'Pago recibido, pero la activación falló. Restaura el acceso con tu email.' },
   it: { ok: 'Pro attivato ✓', ko: 'Pagamento ricevuto, ma l’attivazione non è riuscita. Ripristina l’accesso con la tua email.' },

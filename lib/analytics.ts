@@ -1,5 +1,5 @@
 /**
- * LogoLoom Privacy-Friendly Event Analytics
+ * MargeCV Privacy-Friendly Event Analytics
  * The site loads GoatCounter (see app/[locale]/layout.tsx); Plausible is still
  * supported if its script is added later. Both are cookieless / GDPR-friendly.
  */

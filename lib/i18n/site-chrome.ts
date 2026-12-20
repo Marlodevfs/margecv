@@ -38,7 +38,7 @@ export interface SiteChromeStrings {
 export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
   en: {
     slogan: 'The free CV maker with no subscription and no account. Your CV never leaves your browser.',
-    aboutTitle: 'About LogoLoom and our printable documents',
+    aboutTitle: 'About MargeCV and our printable documents',
     categoryPersonal: 'Planner',
     categoryBusiness: 'Business',
     viewCustomize: 'View & customize',
@@ -82,7 +82,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
   },
   fr: {
     slogan: 'Le créateur de CV gratuit, sans abonnement et sans compte. Votre CV ne quitte jamais votre navigateur.',
-    aboutTitle: 'À propos de LogoLoom et de nos documents à imprimer',
+    aboutTitle: 'À propos de MargeCV et de nos documents à imprimer',
     categoryPersonal: 'Organisation',
     categoryBusiness: 'Pro',
     viewCustomize: 'Voir et personnaliser',
@@ -126,7 +126,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
   },
   de: {
     slogan: 'Der kostenlose Lebenslauf-Generator, ohne Abo und ohne Konto. Ihr Lebenslauf verlässt nie Ihren Browser.',
-    aboutTitle: 'Über LogoLoom und unsere druckbaren Dokumente',
+    aboutTitle: 'Über MargeCV und unsere druckbaren Dokumente',
     categoryPersonal: 'Planer',
     categoryBusiness: 'Business',
     viewCustomize: 'Ansehen & anpassen',
@@ -170,7 +170,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
   },
   es: {
     slogan: 'El creador de CV gratuito, sin suscripción y sin cuenta. Tu CV nunca sale de tu navegador.',
-    aboutTitle: 'Sobre LogoLoom y nuestros documentos imprimibles',
+    aboutTitle: 'Sobre MargeCV y nuestros documentos imprimibles',
     categoryPersonal: 'Organización',
     categoryBusiness: 'Negocio',
     viewCustomize: 'Ver y personalizar',
@@ -214,7 +214,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
   },
   it: {
     slogan: 'Il creatore di CV gratuito, senza abbonamento e senza account. Il tuo CV non lascia mai il browser.',
-    aboutTitle: 'LogoLoom e i nostri documenti stampabili',
+    aboutTitle: 'MargeCV e i nostri documenti stampabili',
     categoryPersonal: 'Planner',
     categoryBusiness: 'Lavoro',
     viewCustomize: 'Vedi e personalizza',
@@ -258,7 +258,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
   },
   pt: {
     slogan: 'O criador de CV gratuito, sem assinatura e sem conta. O seu CV nunca sai do seu navegador.',
-    aboutTitle: 'Sobre a LogoLoom e os nossos documentos para imprimir',
+    aboutTitle: 'Sobre a MargeCV e os nossos documentos para imprimir',
     categoryPersonal: 'Organização',
     categoryBusiness: 'Negócios',
     viewCustomize: 'Ver e personalizar',

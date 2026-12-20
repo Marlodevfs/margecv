@@ -25,7 +25,7 @@ const squareLogoB64 = 'data:image/svg+xml;base64,' + Buffer.from(squareSvg).toSt
 const wideLogoB64 = 'data:image/svg+xml;base64,' + Buffer.from(wideSvg).toString('base64');
 
 async function runAllMinimalGates() {
-  console.log('=== LOGOLOOM ALL MINIMAL TEMPLATES QUALITY GATES ===\n');
+  console.log('=== MARGECV ALL MINIMAL TEMPLATES QUALITY GATES ===\n');
   let failures = 0;
 
   // Gate 1: Check zero hardcoded sample brand strings in templates and pdf components

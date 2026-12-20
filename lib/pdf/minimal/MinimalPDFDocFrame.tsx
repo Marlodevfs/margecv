@@ -23,7 +23,7 @@ export const MinimalPDFDocFrame: React.FC<MinimalPDFDocFrameProps> = ({
   const docLang: DocumentLang = brandKit.documentLang || 'en';
   const l = MINIMAL_HABIT_LABELS[docLang] || MINIMAL_HABIT_LABELS.en;
   const isProMode = Boolean(brandKit.isPro || brandKit.removeWatermark);
-  const hasUserQR = Boolean(brandKit.qrUrl && brandKit.qrUrl.trim().length > 0 && brandKit.qrUrl !== 'https://logoloom.app');
+  const hasUserQR = Boolean(brandKit.qrUrl && brandKit.qrUrl.trim().length > 0 && brandKit.qrUrl !== 'https://margecv.com');
 
   const defaultQrLabel = l.defaultQr;
   const qrDisplayLabel = brandKit.qrLabel || defaultQrLabel;
@@ -208,8 +208,8 @@ export const MinimalPDFDocFrame: React.FC<MinimalPDFDocFrameProps> = ({
 
         {!isProMode ? (
           <View style={styles.footerRightGroup}>
-            <Text style={styles.footerRightText}>{l.madeWith} logoloom.app</Text>
-            <VectorQR text="https://logoloom.app" size={14} darkColor="#64748B" />
+            <Text style={styles.footerRightText}>{l.madeWith} margecv.com</Text>
+            <VectorQR text="https://margecv.com" size={14} darkColor="#64748B" />
           </View>
         ) : (
           <View />
