@@ -56,7 +56,7 @@ export const TemplateFrame: React.FC<TemplateFrameProps> = ({
   orientation = 'portrait',
 }) => {
   const [customQrDataUrl, setCustomQrDataUrl] = useState<string>('');
-  const [logoLoomQrDataUrl, setLogoLoomQrDataUrl] = useState<string>('');
+  const [qrDataUrl, setQrDataUrl] = useState<string>('');
 
   const docLang: DocumentLang = brandKit.documentLang || 'en';
   const docText = DOCUMENT_TRANSLATIONS[docLang] || DOCUMENT_TRANSLATIONS.en;
@@ -68,15 +68,15 @@ export const TemplateFrame: React.FC<TemplateFrameProps> = ({
     const fetchQRs = async () => {
       // User's custom QR: only if user provided a link and not default
       let userQr = '';
-      if (brandKit.qrUrl && brandKit.qrUrl.trim() !== '' && brandKit.qrUrl !== 'https://logoloom.app') {
+      if (brandKit.qrUrl && brandKit.qrUrl.trim() !== '' && brandKit.qrUrl !== 'https://margecv.com') {
         userQr = await generateQRCodeDataURL(brandKit.qrUrl, {
           width: 160,
           margin: 2,
           color: { dark: '#0F172A', light: '#FFFFFF' },
         });
       }
-      // LogoLoom discreet free tier QR (at least 12 mm print equivalent)
-      const loomQr = await generateQRCodeDataURL('https://logoloom.app', {
+      // MargeCV discreet free tier QR (at least 12 mm print equivalent)
+      const loomQr = await generateQRCodeDataURL('https://margecv.com', {
         width: 120,
         margin: 2,
         color: { dark: '#475569', light: '#FFFFFF' },
@@ -84,7 +84,7 @@ export const TemplateFrame: React.FC<TemplateFrameProps> = ({
 
       if (isMounted) {
         setCustomQrDataUrl(userQr);
-        setLogoLoomQrDataUrl(loomQr);
+        setQrDataUrl(loomQr);
       }
     };
 
@@ -102,7 +102,7 @@ export const TemplateFrame: React.FC<TemplateFrameProps> = ({
 
   return (
     <div
-      id="logoloom-pdf-target"
+      id="margecv-pdf-target"
       className="bg-white text-slate-900 mx-auto select-none overflow-hidden flex flex-col justify-between font-sans shadow-2xl relative"
       style={{
         width: frameWidth,
@@ -201,11 +201,11 @@ export const TemplateFrame: React.FC<TemplateFrameProps> = ({
             </span>
           ) : (
             <div className="flex items-center space-x-1.5 opacity-85 hover:opacity-100 transition-opacity">
-              {logoLoomQrDataUrl && (
+              {qrDataUrl && (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
-                  src={logoLoomQrDataUrl}
-                  alt="LogoLoom QR"
+                  src={qrDataUrl}
+                  alt="MargeCV QR"
                   className="w-6 h-6 rounded-xs border border-slate-200"
                 />
               )}
@@ -214,7 +214,7 @@ export const TemplateFrame: React.FC<TemplateFrameProps> = ({
                   {docText.footer.madeWith}
                 </span>
                 <span className="text-[7.5px] text-indigo-600 font-semibold">
-                  logoloom.app
+                  margecv.com
                 </span>
               </div>
             </div>

@@ -34,7 +34,7 @@ const BASE: CvExample[] = [
     slug: 'vendeur',
     job: 'Vendeur / vendeuse',
     short: 'Vendeur',
-    metaTitle: 'Exemple de CV vendeur / vendeuse gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV vendeur / vendeuse gratuit (PDF) – MargeCV',
     metaDescription:
       'Un exemple de CV de vendeur en boutique à reprendre gratuitement : profil, missions chiffrées, compétences attendues. Modifiez-le et téléchargez le PDF, sans compte.',
     intro:
@@ -100,7 +100,7 @@ const BASE: CvExample[] = [
     slug: 'caissier',
     job: 'Caissier / caissière',
     short: 'Caissier',
-    metaTitle: 'Exemple de CV caissier / caissière gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV caissier / caissière gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de caissière en supermarché à modifier gratuitement : missions, compétences, profil. Téléchargez votre CV en PDF sans créer de compte.',
     intro:
@@ -166,7 +166,7 @@ const BASE: CvExample[] = [
     slug: 'serveur',
     job: 'Serveur / serveuse',
     short: 'Serveur',
-    metaTitle: 'Exemple de CV serveur / serveuse gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV serveur / serveuse gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de serveur en restauration à reprendre gratuitement : service en salle, compétences, profil. Modifiez et téléchargez en PDF, sans compte.',
     intro:
@@ -232,7 +232,7 @@ const BASE: CvExample[] = [
     slug: 'aide-soignant',
     job: 'Aide-soignant / aide-soignante',
     short: 'Aide-soignant',
-    metaTitle: 'Exemple de CV aide-soignant(e) gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV aide-soignant(e) gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’aide-soignante en EHPAD ou à l’hôpital à modifier gratuitement : soins, compétences, diplôme. Téléchargez le PDF, sans compte.',
     intro:
@@ -299,7 +299,7 @@ const BASE: CvExample[] = [
     slug: 'auxiliaire-de-vie',
     job: 'Auxiliaire de vie',
     short: 'Auxiliaire de vie',
-    metaTitle: 'Exemple de CV auxiliaire de vie gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV auxiliaire de vie gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’auxiliaire de vie à domicile à modifier gratuitement : missions, qualités, diplômes. Téléchargez votre CV en PDF sans compte.',
     intro:
@@ -362,7 +362,7 @@ const BASE: CvExample[] = [
     slug: 'assistant-administratif',
     job: 'Assistant(e) administratif(ve)',
     short: 'Assistant administratif',
-    metaTitle: 'Exemple de CV assistant(e) administratif(ve) gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV assistant(e) administratif(ve) gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’assistante administrative à modifier gratuitement : missions, logiciels, compétences. Téléchargez le PDF, sans compte ni abonnement.',
     intro:
@@ -428,7 +428,7 @@ const BASE: CvExample[] = [
     slug: 'comptable',
     job: 'Comptable',
     short: 'Comptable',
-    metaTitle: 'Exemple de CV comptable gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV comptable gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de comptable à reprendre gratuitement : missions, logiciels, diplômes. Modifiez-le et téléchargez le PDF sans compte.',
     intro:
@@ -495,7 +495,7 @@ const BASE: CvExample[] = [
     slug: 'commercial',
     job: 'Commercial(e)',
     short: 'Commercial',
-    metaTitle: 'Exemple de CV commercial(e) gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV commercial(e) gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de commercial B2B à modifier gratuitement : résultats chiffrés, prospection, compétences. Téléchargez le PDF, sans compte.',
     intro:
@@ -561,7 +561,7 @@ const BASE: CvExample[] = [
     slug: 'preparateur-de-commandes',
     job: 'Préparateur / préparatrice de commandes',
     short: 'Préparateur de commandes',
-    metaTitle: 'Exemple de CV préparateur de commandes gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV préparateur de commandes gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de préparateur de commandes en entrepôt à modifier gratuitement : CACES, cadences, compétences. Téléchargez le PDF sans compte.',
     intro:
@@ -625,7 +625,7 @@ const BASE: CvExample[] = [
     slug: 'agent-d-entretien',
     job: 'Agent / agente d’entretien',
     short: 'Agent d’entretien',
-    metaTitle: 'Exemple de CV agent d’entretien gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV agent d’entretien gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV d’agent d’entretien ou de propreté à modifier gratuitement : missions, compétences, qualités. Téléchargez votre CV en PDF sans compte.',
     intro:
@@ -691,7 +691,7 @@ const BASE: CvExample[] = [
     slug: 'developpeur-web',
     job: 'Développeur / développeuse web',
     short: 'Développeur web',
-    metaTitle: 'Exemple de CV développeur web gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV développeur web gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV de développeur web à modifier gratuitement : stack technique, projets, résultats. Téléchargez un PDF lisible par les ATS, sans compte.',
     intro:
@@ -742,7 +742,7 @@ const BASE: CvExample[] = [
       { title: 'La stack dans le titre', body: '« Développeur full-stack React / Node.js » : le recruteur sait en une seconde si vous correspondez.' },
       { title: 'Mettez un lien', body: 'GitHub, portfolio ou projet en ligne : c’est la preuve la plus forte d’un CV de développeur.' },
       { title: 'Parlez d’impact', body: 'Performance, nombre d’utilisateurs, temps gagné : dites ce que votre code a changé.' },
-      { title: 'Gardez une seule colonne de texte simple', body: 'Les outils de tri (ATS) lisent mieux un PDF en vrai texte, comme celui que génère LogoLoom.' },
+      { title: 'Gardez une seule colonne de texte simple', body: 'Les outils de tri (ATS) lisent mieux un PDF en vrai texte, comme celui que génère MargeCV.' },
     ],
     keywords: ['JavaScript', 'TypeScript', 'React', 'Node.js', 'API REST', 'SQL', 'Git', 'Tests', 'CI/CD', 'Méthodes agiles'],
     summaries: [
@@ -751,7 +751,7 @@ const BASE: CvExample[] = [
     ],
     faq: [
       { q: 'Faut-il lister tous les langages connus ?', a: 'Non. Gardez ceux que vous maîtrisez vraiment et qui correspondent au poste, une dizaine maximum.' },
-      { q: 'Le PDF est-il lisible par les logiciels de recrutement ?', a: 'Oui : LogoLoom génère un PDF en vrai texte, que les ATS peuvent lire, pas une image.' },
+      { q: 'Le PDF est-il lisible par les logiciels de recrutement ?', a: 'Oui : MargeCV génère un PDF en vrai texte, que les ATS peuvent lire, pas une image.' },
     ],
   },
   {
@@ -760,7 +760,7 @@ const BASE: CvExample[] = [
     short: 'Frontalier Suisse',
     h1: 'Exemple de CV pour travailler en Suisse (frontalier)',
     label: 'CV frontalier Suisse',
-    metaTitle: 'Exemple de CV frontalier pour la Suisse, gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV frontalier pour la Suisse, gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV pour postuler en Suisse depuis la France : permis G, langues, certificats de travail, photo. Modifiez-le gratuitement et téléchargez le PDF, sans compte.',
     intro:
@@ -831,7 +831,7 @@ const BASE: CvExample[] = [
     job: 'Étudiant (sans expérience)',
     short: 'Étudiant sans expérience',
     h1: 'Exemple de CV étudiant sans expérience',
-    metaTitle: 'Exemple de CV étudiant sans expérience gratuit (PDF) – LogoLoom',
+    metaTitle: 'Exemple de CV étudiant sans expérience gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de CV étudiant pour un job, un stage ou une alternance, même sans expérience. Modifiez-le gratuitement et téléchargez le PDF, sans compte.',
     intro:

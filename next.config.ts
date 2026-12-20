@@ -35,30 +35,22 @@ const nextConfig: NextConfig = {
         destination: '/',
         permanent: true,
       },
-      // 301 Redirect www.logoloom.app -> logoloom.app
+      // margecv.fr: root goes to the French home, everything else keeps its path.
       {
-        source: '/:path*',
-        has: [
-          {
-            type: 'host',
-            value: 'www.logoloom.app',
-          },
-        ],
-        destination: 'https://logoloom.app/:path*',
+        source: '/',
+        has: [{ type: 'host', value: '(www\\.)?margecv\\.fr' }],
+        destination: 'https://margecv.com/fr',
         permanent: true,
       },
-      // 301 Redirect logoloom-one.vercel.app -> logoloom.app
-      {
-        source: '/:path*',
-        has: [
-          {
-            type: 'host',
-            value: 'logoloom-one.vercel.app',
-          },
-        ],
-        destination: 'https://logoloom.app/:path*',
-        permanent: true,
-      },
+      // Old and secondary hosts -> canonical margecv.com (single hop)
+      ...['www.margecv.com', 'margecv.fr', 'www.margecv.fr', 'logoloom.app', 'www.logoloom.app', 'logoloom-one.vercel.app'].map(
+        (host) => ({
+          source: '/:path*',
+          has: [{ type: 'host' as const, value: host }],
+          destination: 'https://margecv.com/:path*',
+          permanent: true,
+        })
+      ),
     ];
   },
 };

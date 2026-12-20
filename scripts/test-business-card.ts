@@ -1,6 +1,6 @@
 /**
  * Business card PDF: every layout, both outputs, front/back, read back with pdftotext.
- * Checks page sizes (sheet vs printer file with bleed) and that no LogoLoom text lands on a card.
+ * Checks page sizes (sheet vs printer file with bleed) and that no MargeCV text lands on a card.
  */
 import fs from 'fs';
 import path from 'path';
@@ -77,7 +77,7 @@ async function main() {
       assert(near(r.w, 210 * MM) && near(r.h, 297 * MM), `${label} A4 page`, `${r.w}x${r.h}`);
       const count = r.text.split(card.fullName).length - 1;
       assert(count === g.cols * g.rows, `${label} ${g.cols * g.rows} cards on the front sheet`, `found=${count}`);
-      assert(!/logoloom/i.test(r.text) && !/logoloom/i.test(r.info), `${label} no LogoLoom branding`);
+      assert(!/margecv/i.test(r.text) && !/(margecv|margecv)/i.test(r.info), `${label} no MargeCV branding`);
     }
   }
 

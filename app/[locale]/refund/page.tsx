@@ -15,11 +15,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const fr = locale === 'fr';
   return {
-    title: fr ? 'Politique de remboursement – LogoLoom' : 'Refund policy – LogoLoom',
+    title: fr ? 'Politique de remboursement – MargeCV' : 'Refund policy – MargeCV',
     alternates: { canonical: `${siteConfig.url}/${locale}/refund` },
     description: fr
-      ? 'Politique de remboursement de LogoLoom : remboursement intégral sous 14 jours.'
-      : 'LogoLoom refund policy: full refund within 14 days.',
+      ? 'Politique de remboursement de MargeCV : remboursement intégral sous 14 jours.'
+      : 'MargeCV refund policy: full refund within 14 days.',
     robots: { index: false, follow: true },
   };
 }

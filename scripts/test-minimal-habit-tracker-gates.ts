@@ -22,7 +22,7 @@ const squareLogoB64 = 'data:image/svg+xml;base64,' + Buffer.from(squareSvg).toSt
 const wideLogoB64 = 'data:image/svg+xml;base64,' + Buffer.from(wideSvg).toString('base64');
 
 async function runMinimalHabitTrackerGates() {
-  console.log('=== LOGOLOOM MINIMAL HABIT TRACKER QUALITY GATES ===\n');
+  console.log('=== MARGECV MINIMAL HABIT TRACKER QUALITY GATES ===\n');
   let failures = 0;
 
   // Gate 1: Check zero hardcoded sample brand strings in Minimal components

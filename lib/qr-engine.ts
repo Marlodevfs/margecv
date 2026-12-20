@@ -28,7 +28,7 @@ export async function generateQRCodeDataURL(
   };
 
   try {
-    const validUrl = text.trim() || 'https://logoloom.app';
+    const validUrl = text.trim() || 'https://margecv.com';
     return await QRCode.toDataURL(validUrl, defaultOptions);
   } catch (err) {
     console.error('Failed to generate QR code', err);

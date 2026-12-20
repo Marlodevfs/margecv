@@ -156,9 +156,9 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
     ],
     "toolsTitle": "Autres outils gratuits",
     "toolsLead": "Des documents à imprimer, avec la même règle : gratuit et sans compte.",
-    "aboutTitle": "À propos de LogoLoom",
+    "aboutTitle": "À propos de MargeCV",
     "about": [
-        "LogoLoom est un créateur de CV gratuit. Vous remplissez un formulaire, vous voyez votre CV prendre forme en direct, et vous téléchargez un PDF propre, en A4 ou en US Letter.",
+        "MargeCV est un créateur de CV gratuit. Vous remplissez un formulaire, vous voyez votre CV prendre forme en direct, et vous téléchargez un PDF propre, en A4 ou en US Letter.",
         "Tout se passe dans votre navigateur : vos informations et votre photo ne sont jamais envoyées sur nos serveurs. Le site propose aussi quelques outils d’organisation à imprimer, gratuits eux aussi."
     ],
     "faqs": [
@@ -223,9 +223,9 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
     ],
     "toolsTitle": "Other free tools",
     "toolsLead": "Printable documents, same rule: free and no account.",
-    "aboutTitle": "About LogoLoom",
+    "aboutTitle": "About MargeCV",
     "about": [
-        "LogoLoom is a free CV maker. You fill in a form, watch your CV take shape live, and download a clean PDF in A4 or US Letter.",
+        "MargeCV is a free CV maker. You fill in a form, watch your CV take shape live, and download a clean PDF in A4 or US Letter.",
         "Everything happens in your browser: your details and photo are never sent to our servers. The site also offers a few printable planning tools, free as well."
     ],
     "faqs": [
@@ -290,9 +290,9 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
     ],
     "toolsTitle": "Weitere kostenlose Tools",
     "toolsLead": "Dokumente zum Ausdrucken, gleiche Regel: kostenlos und ohne Konto.",
-    "aboutTitle": "Über LogoLoom",
+    "aboutTitle": "Über MargeCV",
     "about": [
-        "LogoLoom ist ein kostenloser Lebenslauf-Generator. Sie füllen ein Formular aus, sehen Ihren Lebenslauf live entstehen und laden ein sauberes PDF in A4 oder US Letter herunter.",
+        "MargeCV ist ein kostenloser Lebenslauf-Generator. Sie füllen ein Formular aus, sehen Ihren Lebenslauf live entstehen und laden ein sauberes PDF in A4 oder US Letter herunter.",
         "Alles passiert in Ihrem Browser: Angaben und Foto werden nie an unsere Server gesendet. Dazu gibt es einige kostenlose Planungs-Tools zum Ausdrucken."
     ],
     "faqs": [
@@ -357,9 +357,9 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
     ],
     "toolsTitle": "Otras herramientas gratis",
     "toolsLead": "Documentos para imprimir, misma regla: gratis y sin cuenta.",
-    "aboutTitle": "Sobre LogoLoom",
+    "aboutTitle": "Sobre MargeCV",
     "about": [
-        "LogoLoom es un creador de CV gratuito. Rellenas un formulario, ves tu CV tomar forma en directo y descargas un PDF limpio en A4 o Carta.",
+        "MargeCV es un creador de CV gratuito. Rellenas un formulario, ves tu CV tomar forma en directo y descargas un PDF limpio en A4 o Carta.",
         "Todo ocurre en tu navegador: tus datos y tu foto nunca se envían a nuestros servidores. También hay algunas herramientas de organización para imprimir, gratis."
     ],
     "faqs": [
@@ -424,9 +424,9 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
     ],
     "toolsTitle": "Altri strumenti gratis",
     "toolsLead": "Documenti da stampare, stessa regola: gratis e senza account.",
-    "aboutTitle": "Informazioni su LogoLoom",
+    "aboutTitle": "Informazioni su MargeCV",
     "about": [
-        "LogoLoom è un creatore di CV gratuito. Compili un modulo, vedi il CV prendere forma in tempo reale e scarichi un PDF pulito in A4 o Letter.",
+        "MargeCV è un creatore di CV gratuito. Compili un modulo, vedi il CV prendere forma in tempo reale e scarichi un PDF pulito in A4 o Letter.",
         "Tutto avviene nel tuo browser: dati e foto non vengono mai inviati ai nostri server. Ci sono anche alcuni strumenti di organizzazione da stampare, gratis."
     ],
     "faqs": [
@@ -491,9 +491,9 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
     ],
     "toolsTitle": "Outras ferramentas grátis",
     "toolsLead": "Documentos para imprimir, mesma regra: grátis e sem conta.",
-    "aboutTitle": "Sobre o LogoLoom",
+    "aboutTitle": "Sobre o MargeCV",
     "about": [
-        "O LogoLoom é um criador de CV gratuito. Preenche um formulário, vê o CV ganhar forma em direto e descarrega um PDF limpo em A4 ou Letter.",
+        "O MargeCV é um criador de CV gratuito. Preenche um formulário, vê o CV ganhar forma em direto e descarrega um PDF limpo em A4 ou Letter.",
         "Tudo acontece no seu navegador: os seus dados e a sua foto nunca são enviados para os nossos servidores. Há também algumas ferramentas de organização para imprimir, grátis."
     ],
     "faqs": [

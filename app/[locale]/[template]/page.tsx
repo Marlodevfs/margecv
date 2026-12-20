@@ -185,7 +185,7 @@ export default async function TemplateLandingPage({ params }: Props) {
         <div className="max-w-7xl mx-auto space-y-2 sm:space-y-3">
           <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-x-1.5 gap-y-1 text-xs text-slate-500 dark:text-slate-400">
             <Link href={`/${lang}`} className="hover:text-indigo-600 dark:hover:text-indigo-400 font-medium">
-              LogoLoom
+              MargeCV
             </Link>
             <ChevronRight className="w-3.5 h-3.5 text-slate-400" aria-hidden="true" />
             <span className="text-slate-700 dark:text-slate-200 font-bold" aria-current="page">

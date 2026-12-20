@@ -1,6 +1,6 @@
 /**
  * CV template: real PDF rendered in every language and both layouts, text read back
- * with pdftotext (what a recruiter's software sees). No LogoLoom branding allowed.
+ * with pdftotext (what a recruiter's software sees). No MargeCV branding allowed.
  */
 import fs from 'fs';
 import path from 'path';
@@ -77,7 +77,7 @@ async function main() {
       assert(text.includes(cv.experiences[0].company), `${label} company printed`);
       assert(text.includes(cv.skills[0]), `${label} skills printed`);
       assert(pages === 1, `${label} sample fits on one page`, `pages=${pages}`);
-      assert(!/logoloom/i.test(text) && !/logoloom/i.test(info), `${label} no LogoLoom branding in text or metadata`);
+      assert(!/margecv/i.test(text) && !/(margecv|margecv)/i.test(info), `${label} no MargeCV branding in text or metadata`);
     }
   }
 

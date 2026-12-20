@@ -18,7 +18,7 @@ const linkHref = (raw: string) => (/^https?:\/\//i.test(raw) ? raw : `https://${
 
 /**
  * CV as a real text PDF (selectable, readable by applicant tracking systems).
- * No LogoLoom credit or QR: a CV is sent to employers, it must carry nothing but the candidate.
+ * No MargeCV credit or QR: a CV is sent to employers, it must carry nothing but the candidate.
  * Long CVs flow onto extra pages; the sidebar background is repeated with `fixed`.
  */
 export const VectorCvPDF: React.FC<VectorCvPDFProps> = ({ brandKit }) => {

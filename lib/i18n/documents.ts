@@ -192,7 +192,7 @@ export const DOCUMENT_TRANSLATIONS: Record<DocumentLang, DocumentContent> = {
       qrPrompt: 'Scan to access project workspace and files',
     },
     footer: {
-      madeWith: 'Document generated with LogoLoom',
+      madeWith: 'Document generated with MargeCV',
       confidential: 'Client document',
       scanToBook: 'Scan to contact or book',
       page: 'Page 1 of 1',
@@ -301,7 +301,7 @@ export const DOCUMENT_TRANSLATIONS: Record<DocumentLang, DocumentContent> = {
       qrPrompt: 'Scannez pour accéder à l’espace de travail partagé',
     },
     footer: {
-      madeWith: 'Document créé avec LogoLoom',
+      madeWith: 'Document créé avec MargeCV',
       confidential: 'Document client',
       scanToBook: 'Scannez pour nous contacter',
       page: 'Page 1 sur 1',
@@ -410,7 +410,7 @@ export const DOCUMENT_TRANSLATIONS: Record<DocumentLang, DocumentContent> = {
       qrPrompt: 'Scannen für Zugriff auf Projektdateien',
     },
     footer: {
-      madeWith: 'Erstellt mit LogoLoom',
+      madeWith: 'Erstellt mit MargeCV',
       confidential: 'Vertraulich & Geschützt',
       scanToBook: 'Scannen für Kontakt oder Termin',
       page: 'Seite 1 von 1',
@@ -519,7 +519,7 @@ export const DOCUMENT_TRANSLATIONS: Record<DocumentLang, DocumentContent> = {
       qrPrompt: 'Escanea para acceder al espacio de trabajo compartido',
     },
     footer: {
-      madeWith: 'Documento generado con LogoLoom',
+      madeWith: 'Documento generado con MargeCV',
       confidential: 'Documento cliente',
       scanToBook: 'Escanea para contactar o reservar',
       page: 'Página 1 de 1',
@@ -628,7 +628,7 @@ export const DOCUMENT_TRANSLATIONS: Record<DocumentLang, DocumentContent> = {
       qrPrompt: 'Escaneie para acessar os arquivos do projeto',
     },
     footer: {
-      madeWith: 'Documento gerado com LogoLoom',
+      madeWith: 'Documento gerado com MargeCV',
       confidential: 'Documento Confidencial & Exclusivo',
       scanToBook: 'Escaneie para contato ou agendamento',
       page: 'Página 1 de 1',
@@ -737,7 +737,7 @@ export const DOCUMENT_TRANSLATIONS: Record<DocumentLang, DocumentContent> = {
       qrPrompt: 'Scansiona per accedere ai documenti del progetto',
     },
     footer: {
-      madeWith: 'Documento creato con LogoLoom',
+      madeWith: 'Documento creato con MargeCV',
       confidential: 'Documento Riservato & Confidenziale',
       scanToBook: 'Scansiona per contattarci o prenotare',
       page: 'Pagina 1 di 1',

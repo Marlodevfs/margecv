@@ -17,7 +17,7 @@ export function generateStaticParams() {
   return [{ locale: 'fr', template: 'cv' }];
 }
 
-const TITLE = 'Conseils pour faire un bon CV – LogoLoom';
+const TITLE = 'Conseils pour faire un bon CV – MargeCV';
 const DESCRIPTION =
   'Guides pratiques pour réussir votre CV : méthode, accroche, titre, compétences. Avec des exemples concrets, puis un créateur de CV gratuit, sans compte.';
 

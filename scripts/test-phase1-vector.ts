@@ -149,11 +149,11 @@ async function runVectorPdfCatalogTests() {
     const proPdfData = await proParser.getText();
     await proParser.destroy();
 
-    if (proPdfData.text.includes('logoloom.app')) {
-      console.error('   ❌ Pro white-label failed: found logoloom.app watermark in pro pdf');
+    if (proPdfData.text.includes('margecv.com')) {
+      console.error('   ❌ Pro white-label failed: found margecv.com watermark in pro pdf');
       allPassed = false;
     } else {
-      console.log('   ✅ Pro tier white-label verified (no logoloom.app watermark in text)');
+      console.log('   ✅ Pro tier white-label verified (no margecv.com watermark in text)');
     }
   }
 

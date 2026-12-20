@@ -36,7 +36,7 @@ export const MinimalDocFrame: React.FC<MinimalDocFrameProps> = ({
 
   useEffect(() => {
     let isMounted = true;
-    if (brandKit.qrUrl && brandKit.qrUrl.trim().length > 0 && brandKit.qrUrl !== 'https://logoloom.app') {
+    if (brandKit.qrUrl && brandKit.qrUrl.trim().length > 0 && brandKit.qrUrl !== 'https://margecv.com') {
       generateQRCodeDataURL(brandKit.qrUrl, {
         width: 160,
         margin: 2,
@@ -48,7 +48,7 @@ export const MinimalDocFrame: React.FC<MinimalDocFrameProps> = ({
       setUserQrDataUrl('');
     }
 
-    generateQRCodeDataURL('https://logoloom.app', {
+    generateQRCodeDataURL('https://margecv.com', {
       width: 120,
       margin: 2,
       color: { dark: '#475569', light: '#FFFFFF' },
@@ -79,7 +79,7 @@ export const MinimalDocFrame: React.FC<MinimalDocFrameProps> = ({
 
   return (
     <div
-      id="logoloom-pdf-target"
+      id="margecv-pdf-target"
       className="bg-white text-slate-900 mx-auto select-none overflow-hidden flex flex-col justify-between font-sans shadow-2xl relative"
       style={{
         width: frameWidth,
@@ -196,14 +196,14 @@ export const MinimalDocFrame: React.FC<MinimalDocFrameProps> = ({
             </span>
           </div>
 
-          {/* Free watermark: Made with logoloom.app + QR */}
+          {/* Free watermark: Made with margecv.com + QR */}
           {!isProMode && loomQrDataUrl && (
             <div className="flex items-center space-x-1.5">
-              <span>{l.madeWith} <strong className="font-semibold text-slate-700">logoloom.app</strong></span>
+              <span>{l.madeWith} <strong className="font-semibold text-slate-700">margecv.com</strong></span>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={loomQrDataUrl}
-                alt="LogoLoom"
+                alt="MargeCV"
                 className="w-3.5 h-3.5 object-contain"
               />
             </div>

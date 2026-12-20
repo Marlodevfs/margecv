@@ -51,7 +51,7 @@ async function run() {
     });
     const pageLaptop = await laptopContext.newPage();
     await pageLaptop.goto('http://127.0.0.1:3010/fr', { waitUntil: 'networkidle' });
-    await pageLaptop.waitForSelector('#logoloom-pdf-target', { timeout: 10000 });
+    await pageLaptop.waitForSelector('#margecv-pdf-target', { timeout: 10000 });
     await pageLaptop.waitForTimeout(1000);
 
     const laptopPath = path.join(artifactDir, 'template-a-redesign-fr.png');
@@ -59,7 +59,7 @@ async function run() {
     console.log(`📸 Saved Laptop (1280x800) screenshot to ${laptopPath}`);
 
     // Capture the document target on laptop
-    const templateElement = await pageLaptop.$('#logoloom-pdf-target');
+    const templateElement = await pageLaptop.$('#margecv-pdf-target');
     if (templateElement) {
       const targetOnlyPath = path.join(artifactDir, 'template-a-document-only.png');
       await templateElement.screenshot({ path: targetOnlyPath });
@@ -73,7 +73,7 @@ async function run() {
     });
     const pageDesktop = await desktopContext.newPage();
     await pageDesktop.goto('http://127.0.0.1:3010/fr', { waitUntil: 'networkidle' });
-    await pageDesktop.waitForSelector('#logoloom-pdf-target', { timeout: 10000 });
+    await pageDesktop.waitForSelector('#margecv-pdf-target', { timeout: 10000 });
     await pageDesktop.waitForTimeout(1000);
 
     const desktopPath = path.join(artifactDir, 'template-a-desktop-1440.png');
@@ -89,7 +89,7 @@ async function run() {
     });
     const mobilePage = await mobileContext.newPage();
     await mobilePage.goto('http://127.0.0.1:3010/fr', { waitUntil: 'networkidle' });
-    await mobilePage.waitForSelector('#logoloom-pdf-target', { timeout: 10000 });
+    await mobilePage.waitForSelector('#margecv-pdf-target', { timeout: 10000 });
     await mobilePage.waitForTimeout(1000);
 
     const mobilePath = path.join(artifactDir, 'template-a-redesign-mobile.png');

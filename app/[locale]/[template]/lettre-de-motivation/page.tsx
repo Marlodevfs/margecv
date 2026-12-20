@@ -21,7 +21,7 @@ export function generateStaticParams() {
   return [{ locale: 'fr', template: 'cv' }];
 }
 
-const TITLE = 'Lettre de motivation gratuite : modèle et exemples par métier (PDF) – LogoLoom';
+const TITLE = 'Lettre de motivation gratuite : modèle et exemples par métier (PDF) – MargeCV';
 const DESCRIPTION =
   'Écrivez votre lettre de motivation gratuitement : modèle prérempli, exemples pour vendeur, aide-soignante, alternance, job étudiant, candidature spontanée… Assortie à votre CV, en PDF, sans compte.';
 

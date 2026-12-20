@@ -171,7 +171,7 @@ const TEST_CASES: LanguageTestCase[] = [
 ];
 
 async function verifyAll6Languages() {
-  console.log('=== LOGOLOOM 6-LANGUAGE COMPREHENSIVE PDF VERIFICATION ===\n');
+  console.log('=== MARGECV 6-LANGUAGE COMPREHENSIVE PDF VERIFICATION ===\n');
   let errors = 0;
 
   for (const tc of TEST_CASES) {

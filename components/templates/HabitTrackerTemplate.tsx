@@ -36,7 +36,7 @@ export const HabitTrackerTemplate: React.FC<HabitTrackerTemplateProps> = ({
 
   useEffect(() => {
     let isMounted = true;
-    if (brandKit.qrUrl && brandKit.qrUrl.trim().length > 0 && brandKit.qrUrl !== 'https://logoloom.app') {
+    if (brandKit.qrUrl && brandKit.qrUrl.trim().length > 0 && brandKit.qrUrl !== 'https://margecv.com') {
       generateQRCodeDataURL(brandKit.qrUrl, {
         width: 160,
         margin: 2,
@@ -66,7 +66,7 @@ export const HabitTrackerTemplate: React.FC<HabitTrackerTemplateProps> = ({
   const hasUserQR = Boolean(
     brandKit.qrUrl &&
     brandKit.qrUrl.trim().length > 0 &&
-    brandKit.qrUrl !== 'https://logoloom.app' &&
+    brandKit.qrUrl !== 'https://margecv.com' &&
     userQrDataUrl
   );
 

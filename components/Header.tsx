@@ -103,7 +103,7 @@ export const Header: React.FC<HeaderProps> = ({
           <div>
             <div className="flex items-center space-x-2">
               <span className="font-display font-semibold text-lg text-slate-900 dark:text-white">
-                LogoLoom
+                MargeCV
               </span>
             </div>
             <p className="text-[11px] leading-tight text-slate-500 dark:text-slate-400 max-w-[42vw] sm:max-w-none truncate">

@@ -1,12 +1,12 @@
 import { siteConfig } from '@/config/site';
 
 const LABELS: Record<string, { button: string; hint: string }> = {
-  en: { button: 'Buy me a coffee', hint: 'LogoLoom is free. A coffee helps keep it that way.' },
-  fr: { button: 'Offrez-moi un café', hint: 'LogoLoom est gratuit. Un café aide à ce que ça le reste.' },
-  de: { button: 'Spendier mir einen Kaffee', hint: 'LogoLoom ist kostenlos. Ein Kaffee hilft, dass es so bleibt.' },
-  es: { button: 'Invítame a un café', hint: 'LogoLoom es gratis. Un café ayuda a que siga así.' },
-  it: { button: 'Offrimi un caffè', hint: 'LogoLoom è gratuito. Un caffè aiuta a mantenerlo tale.' },
-  pt: { button: 'Pague-me um café', hint: 'O LogoLoom é grátis. Um café ajuda a mantê-lo assim.' },
+  en: { button: 'Buy me a coffee', hint: 'MargeCV is free. A coffee helps keep it that way.' },
+  fr: { button: 'Offrez-moi un café', hint: 'MargeCV est gratuit. Un café aide à ce que ça le reste.' },
+  de: { button: 'Spendier mir einen Kaffee', hint: 'MargeCV ist kostenlos. Ein Kaffee hilft, dass es so bleibt.' },
+  es: { button: 'Invítame a un café', hint: 'MargeCV es gratis. Un café ayuda a que siga así.' },
+  it: { button: 'Offrimi un caffè', hint: 'MargeCV è gratuito. Un caffè aiuta a mantenerlo tale.' },
+  pt: { button: 'Pague-me um café', hint: 'O MargeCV é grátis. Um café ajuda a mantê-lo assim.' },
 };
 
 export const BMC_URL = `https://www.buymeacoffee.com/${siteConfig.buyMeACoffee}`;

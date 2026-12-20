@@ -16,11 +16,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const fr = locale === 'fr';
   return {
-    title: fr ? 'Conditions générales – LogoLoom' : 'Terms of service – LogoLoom',
+    title: fr ? 'Conditions générales – MargeCV' : 'Terms of service – MargeCV',
     alternates: { canonical: `${siteConfig.url}/${locale}/terms` },
     description: fr
-      ? 'Conditions générales d’utilisation et de vente de LogoLoom.'
-      : 'LogoLoom terms of service and sale.',
+      ? 'Conditions générales d’utilisation et de vente de MargeCV.'
+      : 'MargeCV terms of service and sale.',
     robots: { index: false, follow: true },
   };
 }
@@ -41,7 +41,7 @@ export default async function TermsPage({ params }: Props) {
         {
           title: '1. Qui sommes-nous',
           body: [
-            `Le site ${siteConfig.domain} (« LogoLoom ») est exploité par ${owner}${l.publisherStatus ? ` (${l.publisherStatus})` : ''}.`,
+            `Le site ${siteConfig.domain} (« MargeCV ») est exploité par ${owner}${l.publisherStatus ? ` (${l.publisherStatus})` : ''}.`,
             `Contact : ${email}.`,
             'En utilisant le site, vous acceptez les présentes conditions.',
           ],
@@ -49,8 +49,8 @@ export default async function TermsPage({ params }: Props) {
         {
           title: '2. Le service',
           body: [
-            'LogoLoom permet de créer gratuitement des documents PDF (CV, planners, etc.), sans compte. Les documents sont générés dans votre navigateur et ne sont pas envoyés sur nos serveurs.',
-            `L’offre Pro est un abonnement à ${monthly} par mois ou ${yearly} par an. Elle retire la mention et le QR code LogoLoom des PDF et met votre nom ou celui de votre entreprise dans les métadonnées du PDF.`,
+            'MargeCV permet de créer gratuitement des documents PDF (CV, planners, etc.), sans compte. Les documents sont générés dans votre navigateur et ne sont pas envoyés sur nos serveurs.',
+            `L’offre Pro est un abonnement à ${monthly} par mois ou ${yearly} par an. Elle retire la mention et le QR code MargeCV des PDF et met votre nom ou celui de votre entreprise dans les métadonnées du PDF.`,
           ],
         },
         {
@@ -80,14 +80,14 @@ export default async function TermsPage({ params }: Props) {
         {
           title: '7. Utilisation et propriété',
           body: [
-            'Les documents que vous créez avec vos propres contenus vous appartiennent, y compris pour un usage commercial. Les modèles, le code et le design du site restent la propriété de LogoLoom.',
+            'Les documents que vous créez avec vos propres contenus vous appartiennent, y compris pour un usage commercial. Les modèles, le code et le design du site restent la propriété de MargeCV.',
             'Vous vous engagez à ne pas utiliser le service à des fins illégales ni à tenter de contourner l’accès Pro.',
           ],
         },
         {
           title: '8. Responsabilité',
           body: [
-            'Le service est fourni « en l’état ». Les modèles sont des mises en page indicatives : vous restez responsable du contenu de vos documents. LogoLoom ne garantit aucun résultat (par exemple l’obtention d’un emploi) et ne peut être tenu responsable des dommages indirects.',
+            'Le service est fourni « en l’état ». Les modèles sont des mises en page indicatives : vous restez responsable du contenu de vos documents. MargeCV ne garantit aucun résultat (par exemple l’obtention d’un emploi) et ne peut être tenu responsable des dommages indirects.',
           ],
         },
         {
@@ -105,7 +105,7 @@ export default async function TermsPage({ params }: Props) {
         {
           title: '1. Who we are',
           body: [
-            `${siteConfig.domain} ("LogoLoom") is operated by ${owner}${l.publisherStatus ? ` (${l.publisherStatus})` : ''}.`,
+            `${siteConfig.domain} ("MargeCV") is operated by ${owner}${l.publisherStatus ? ` (${l.publisherStatus})` : ''}.`,
             `Contact: ${email}.`,
             'By using the site, you agree to these terms.',
           ],
@@ -113,8 +113,8 @@ export default async function TermsPage({ params }: Props) {
         {
           title: '2. The service',
           body: [
-            'LogoLoom lets you create PDF documents (CVs, planners, etc.) for free, with no account. Documents are generated in your browser and are not sent to our servers.',
-            `Pro is a subscription at ${monthly} per month or ${yearly} per year. It removes the LogoLoom credit and QR code from PDFs and puts your name or business name in the PDF metadata.`,
+            'MargeCV lets you create PDF documents (CVs, planners, etc.) for free, with no account. Documents are generated in your browser and are not sent to our servers.',
+            `Pro is a subscription at ${monthly} per month or ${yearly} per year. It removes the MargeCV credit and QR code from PDFs and puts your name or business name in the PDF metadata.`,
           ],
         },
         {
@@ -144,14 +144,14 @@ export default async function TermsPage({ params }: Props) {
         {
           title: '7. Use and ownership',
           body: [
-            'Documents you create with your own content belong to you, including for commercial use. The templates, code and design of the site remain the property of LogoLoom.',
+            'Documents you create with your own content belong to you, including for commercial use. The templates, code and design of the site remain the property of MargeCV.',
             'You agree not to use the service for illegal purposes or attempt to bypass Pro access.',
           ],
         },
         {
           title: '8. Liability',
           body: [
-            'The service is provided "as is". Templates are layouts provided for convenience: you remain responsible for the content of your documents. LogoLoom guarantees no outcome (such as getting a job) and is not liable for indirect damages.',
+            'The service is provided "as is". Templates are layouts provided for convenience: you remain responsible for the content of your documents. MargeCV guarantees no outcome (such as getting a job) and is not liable for indirect damages.',
           ],
         },
         {

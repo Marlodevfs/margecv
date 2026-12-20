@@ -1,5 +1,5 @@
 /**
- * LogoLoom mark: a woven "L" (cream strand crossing an ochre thread, over/under like a loom).
+ * MargeCV mark: a woven "L" (cream strand crossing an ochre thread, over/under like a loom).
  * Same drawing as app/icon.svg. The gaps use the tile colour, so they follow dark mode.
  */
 export function LogoMark({ className = 'w-9 h-9' }: { className?: string }) {

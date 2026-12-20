@@ -52,7 +52,7 @@ async function run() {
     });
     const desktopPage = await desktopContext.newPage();
     await desktopPage.goto('http://localhost:3009/en', { waitUntil: 'networkidle' });
-    await desktopPage.waitForSelector('#logoloom-pdf-target', { timeout: 10000 });
+    await desktopPage.waitForSelector('#margecv-pdf-target', { timeout: 10000 });
     const desktopEnPath = path.join(artifactDir, 'phase-final-desktop-en.png');
     await desktopPage.screenshot({ path: desktopEnPath });
     console.log(`📸 Saved desktop EN screenshot to ${desktopEnPath}`);
@@ -60,7 +60,7 @@ async function run() {
     // 2. Desktop French Route
     const desktopFrPage = await desktopContext.newPage();
     await desktopFrPage.goto('http://localhost:3009/fr', { waitUntil: 'networkidle' });
-    await desktopFrPage.waitForSelector('#logoloom-pdf-target', { timeout: 10000 });
+    await desktopFrPage.waitForSelector('#margecv-pdf-target', { timeout: 10000 });
     const desktopFrPath = path.join(artifactDir, 'phase-final-desktop-fr.png');
     await desktopFrPage.screenshot({ path: desktopFrPath });
     console.log(`📸 Saved desktop FR screenshot to ${desktopFrPath}`);
@@ -74,7 +74,7 @@ async function run() {
     });
     const mobilePage = await mobileContext.newPage();
     await mobilePage.goto('http://localhost:3009/en', { waitUntil: 'networkidle' });
-    await mobilePage.waitForSelector('#logoloom-pdf-target', { timeout: 10000 });
+    await mobilePage.waitForSelector('#margecv-pdf-target', { timeout: 10000 });
     const mobilePath = path.join(artifactDir, 'phase-final-mobile.png');
     await mobilePage.screenshot({ path: mobilePath });
     console.log(`📸 Saved mobile screenshot to ${mobilePath}`);

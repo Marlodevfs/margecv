@@ -38,7 +38,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Vendeur / vendeuse',
     short: 'Vendeur',
     h1: 'Exemple de lettre de motivation vendeur / vendeuse',
-    metaTitle: 'Lettre de motivation vendeur / vendeuse : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation vendeur / vendeuse : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Un exemple de lettre de motivation pour un poste de vendeur ou vendeuse en boutique, à modifier gratuitement et à télécharger en PDF avec le CV assorti, sans compte.',
     intro:
@@ -70,7 +70,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Caissier / caissière',
     short: 'Caissier',
     h1: 'Exemple de lettre de motivation caissier / caissière',
-    metaTitle: 'Lettre de motivation caissière / caissier : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation caissière / caissier : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation pour un poste d’hôte ou d’hôtesse de caisse en supermarché : fiabilité, disponibilités, accueil. Modifiable et gratuit en PDF.',
     intro:
@@ -100,7 +100,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Serveur / serveuse',
     short: 'Serveur',
     h1: 'Exemple de lettre de motivation serveur / serveuse',
-    metaTitle: 'Lettre de motivation serveur / serveuse : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation serveur / serveuse : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation pour un poste de serveur ou chef de rang en restaurant : rythme, couverts, disponibilités. À modifier et télécharger gratuitement.',
     intro:
@@ -132,7 +132,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Aide-soignant / aide-soignante',
     short: 'Aide-soignant',
     h1: 'Exemple de lettre de motivation aide-soignant / aide-soignante',
-    metaTitle: 'Lettre de motivation aide-soignante : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation aide-soignante : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation d’aide-soignante diplômée en EHPAD ou à l’hôpital : savoir-être, soins, travail de nuit. Gratuit, modifiable, en PDF avec le CV.',
     intro:
@@ -164,7 +164,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Auxiliaire de vie',
     short: 'Auxiliaire de vie',
     h1: 'Exemple de lettre de motivation auxiliaire de vie',
-    metaTitle: 'Lettre de motivation auxiliaire de vie : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation auxiliaire de vie : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation d’auxiliaire de vie à domicile : autonomie, accompagnement, relation avec les familles. Gratuit, modifiable et en PDF.',
     intro:
@@ -194,7 +194,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Assistant(e) administratif(ve)',
     short: 'Assistante administrative',
     h1: 'Exemple de lettre de motivation assistante administrative',
-    metaTitle: 'Lettre de motivation assistante administrative : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation assistante administrative : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation d’assistant ou assistante administrative en PME : organisation, facturation, accueil. Modifiable gratuitement et en PDF.',
     intro:
@@ -226,7 +226,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Préparateur / préparatrice de commandes',
     short: 'Préparateur de commandes',
     h1: 'Exemple de lettre de motivation préparateur de commandes',
-    metaTitle: 'Lettre de motivation préparateur de commandes : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation préparateur de commandes : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation de préparateur de commandes en entrepôt : cadence, fiabilité, CACES, horaires. À modifier et télécharger gratuitement en PDF.',
     intro:
@@ -256,7 +256,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Agent / agente d’entretien',
     short: 'Agent d’entretien',
     h1: 'Exemple de lettre de motivation agent d’entretien',
-    metaTitle: 'Lettre de motivation agent d’entretien : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation agent d’entretien : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation d’agent ou agente d’entretien : bureaux, établissements de santé, protocoles d’hygiène, horaires. Gratuit et modifiable en PDF.',
     intro:
@@ -286,7 +286,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Infirmier / infirmière',
     short: 'Infirmier',
     h1: 'Exemple de lettre de motivation infirmier / infirmière',
-    metaTitle: 'Lettre de motivation infirmière : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation infirmière : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation d’infirmière diplômée d’État pour un poste à l’hôpital ou en clinique : soins techniques, organisation, encadrement. Gratuit en PDF.',
     intro:
@@ -318,7 +318,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Chauffeur livreur / chauffeuse livreuse',
     short: 'Chauffeur livreur',
     h1: 'Exemple de lettre de motivation chauffeur livreur',
-    metaTitle: 'Lettre de motivation chauffeur livreur : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation chauffeur livreur : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation de chauffeur livreur (permis B ou C) : tournées, ponctualité, sécurité. À modifier gratuitement et à télécharger en PDF.',
     intro:
@@ -350,7 +350,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Alternance',
     short: 'Alternance',
     h1: 'Exemple de lettre de motivation pour une alternance',
-    metaTitle: 'Lettre de motivation alternance : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation alternance : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation pour une alternance en BTS : formation, rythme, motivation, premières expériences. Modifiable gratuitement et en PDF.',
     intro:
@@ -382,7 +382,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Job étudiant',
     short: 'Job étudiant',
     h1: 'Exemple de lettre de motivation pour un job étudiant',
-    metaTitle: 'Lettre de motivation job étudiant sans expérience : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation job étudiant sans expérience : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation pour un job étudiant sans expérience : disponibilités, sérieux, bénévolat. À modifier gratuitement et à télécharger en PDF.',
     intro:
@@ -414,7 +414,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
     job: 'Candidature spontanée',
     short: 'Candidature spontanée',
     h1: 'Exemple de lettre de motivation pour une candidature spontanée',
-    metaTitle: 'Lettre de motivation candidature spontanée : exemple gratuit (PDF) – LogoLoom',
+    metaTitle: 'Lettre de motivation candidature spontanée : exemple gratuit (PDF) – MargeCV',
     metaDescription:
       'Exemple de lettre de motivation pour une candidature spontanée, sans offre d’emploi : comment se présenter, cibler l’entreprise et proposer ses services. Gratuit en PDF.',
     intro:

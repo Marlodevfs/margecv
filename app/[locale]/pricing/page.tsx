@@ -45,7 +45,7 @@ export default function PricingPage() {
             <span>{p.backToStudio}</span>
           </Link>
           <Link href={`/${lang}`} className="font-extrabold text-base tracking-tight text-slate-900 dark:text-white">
-            LogoLoom
+            MargeCV
           </Link>
           <div className="w-16" />
         </div>

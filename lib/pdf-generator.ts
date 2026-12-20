@@ -60,7 +60,7 @@ export async function exportToPDF({
         ? `${CARD_FILE_PREFIX[finalKit.documentLang || 'en'] || CARD_FILE_PREFIX.en}_${slug(finalKit.cardContent?.fullName || '')}`.replace(/_$/, '') + '.pdf'
         : templateId === 'cv'
         ? `CV_${slug(finalKit.cvContent?.fullName || '') || 'CV'}.pdf`.replace('CV_CV.pdf', 'CV.pdf')
-        : `${slug(finalKit.companyName || 'LogoLoom') || 'LogoLoom'}_${templateId}.pdf`;
+        : `${slug(finalKit.companyName || 'MargeCV') || 'MargeCV'}_${templateId}.pdf`;
     const finalFileName = fileName || defaultName;
 
     // 3. Trigger direct browser download

@@ -1,4 +1,4 @@
-// LogoLoom Color & Contrast Engine
+// MargeCV Color & Contrast Engine
 
 export interface ColorAnalysisResult {
   dominantHex: string;

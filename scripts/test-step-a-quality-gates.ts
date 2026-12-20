@@ -16,7 +16,7 @@ if (!fs.existsSync(OUT_DIR)) {
 }
 
 async function runStepATests() {
-  console.log('=== LOGOLOOM STEP (A) QUALITY GATES & VERIFICATION ===\n');
+  console.log('=== MARGECV STEP (A) QUALITY GATES & VERIFICATION ===\n');
   let failures = 0;
 
   // Gate 1: Grep templates for forbidden sample brand strings ("Apex", "Alexandre")

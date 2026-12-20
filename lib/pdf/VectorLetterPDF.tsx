@@ -16,7 +16,7 @@ const lines = (text: string) => text.split('\n').map((l) => l.trim()).filter(Boo
 
 /**
  * Cover letter as a real text PDF, matching components/templates/LetterTemplate.tsx.
- * Like the CV, it carries nothing but the candidate: no LogoLoom credit, no QR.
+ * Like the CV, it carries nothing but the candidate: no MargeCV credit, no QR.
  */
 export const VectorLetterPDF: React.FC<{ brandKit: BrandKit }> = ({ brandKit }) => {
   const lang: DocumentLang = brandKit.documentLang || 'en';

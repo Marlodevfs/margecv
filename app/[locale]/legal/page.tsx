@@ -15,11 +15,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const fr = locale === 'fr';
   return {
-    title: fr ? 'Mentions légales – LogoLoom' : 'Legal notice – LogoLoom',
+    title: fr ? 'Mentions légales – MargeCV' : 'Legal notice – MargeCV',
     alternates: { canonical: `${siteConfig.url}/${locale}/legal` },
     description: fr
-      ? 'Mentions légales du site LogoLoom : éditeur, hébergement, propriété intellectuelle.'
-      : 'Legal notice for LogoLoom: publisher, hosting and intellectual property.',
+      ? 'Mentions légales du site MargeCV : éditeur, hébergement, propriété intellectuelle.'
+      : 'Legal notice for MargeCV: publisher, hosting and intellectual property.',
     // Useful for visitors, worthless in search results (and EN text is reused for es/de/it/pt)
     robots: { index: false, follow: true },
   };
@@ -51,7 +51,7 @@ export default async function LegalNoticePage({ params }: Props) {
         {
           title: 'Propriété intellectuelle',
           body: [
-            'La structure du site, les modèles de documents, les textes et les éléments graphiques de LogoLoom sont protégés. Les documents que vous générez avec vos propres contenus (logo, textes) vous appartiennent et peuvent être utilisés librement, y compris à des fins commerciales.',
+            'La structure du site, les modèles de documents, les textes et les éléments graphiques de MargeCV sont protégés. Les documents que vous générez avec vos propres contenus (logo, textes) vous appartiennent et peuvent être utilisés librement, y compris à des fins commerciales.',
           ],
         },
         {
@@ -79,7 +79,7 @@ export default async function LegalNoticePage({ params }: Props) {
         {
           title: 'Intellectual property',
           body: [
-            'The website structure, document templates, texts and graphics of LogoLoom are protected. Documents you generate with your own content (logo, texts) belong to you and may be used freely, including commercially.',
+            'The website structure, document templates, texts and graphics of MargeCV are protected. Documents you generate with your own content (logo, texts) belong to you and may be used freely, including commercially.',
           ],
         },
         {

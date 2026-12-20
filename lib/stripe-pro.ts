@@ -1,5 +1,5 @@
 /**
- * LogoLoom Pro Module
+ * MargeCV Pro Module
  * Isolated subscription management & price configuration
  */
 
@@ -19,7 +19,7 @@ export interface ProStatus {
   source?: 'paddle' | 'test_mode';
 }
 
-const PRO_STORAGE_KEY = 'logoloom_pro_status_v1';
+const PRO_STORAGE_KEY = 'margecv_pro_status_v1';
 
 export function getLocalProStatus(): ProStatus {
   if (typeof window === 'undefined') return { isPro: false };

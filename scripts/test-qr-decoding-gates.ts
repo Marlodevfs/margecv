@@ -59,12 +59,12 @@ async function run() {
     console.log(`   ✅ User QR decoded perfectly with High Error Correction: ${url}`);
   }
 
-  const badgeOk = await testQRDecoding('https://logoloom.app');
+  const badgeOk = await testQRDecoding('https://margecv.com');
   if (!badgeOk) {
-    console.error('❌ LogoLoom badge QR failed to decode');
+    console.error('❌ MargeCV badge QR failed to decode');
     process.exit(1);
   }
-  console.log('   ✅ LogoLoom Free Badge QR decoded: https://logoloom.app');
+  console.log('   ✅ MargeCV Free Badge QR decoded: https://margecv.com');
   console.log('🎉 ALL QR QUALITY GATES PASSED!');
 }
 

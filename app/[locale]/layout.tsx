@@ -62,7 +62,7 @@ const jsonLd = {
       '@type': 'WebSite',
       '@id': `${siteConfig.url}/#website`,
       name: siteConfig.name,
-      alternateName: 'LogoLoom CV Maker',
+      alternateName: 'MargeCV CV Maker',
       url: siteConfig.url,
       description: siteConfig.description,
       inLanguage: ['en', 'fr', 'es', 'de', 'pt', 'it'],
@@ -76,7 +76,7 @@ const jsonLd = {
       logo: `${siteConfig.url}/apple-touch-icon.png`,
       email: siteConfig.contact.email,
       description:
-        'Free online CV and cover letter maker. Not a logo generator, and not related to the open-source logoloom logo tool.',
+        'Free online CV and cover letter maker: no account, no subscription, PDF generated in your browser.',
     },
   ],
 };

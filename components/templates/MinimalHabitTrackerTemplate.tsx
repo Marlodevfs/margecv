@@ -37,7 +37,7 @@ export const MinimalHabitTrackerTemplate: React.FC<MinimalHabitTrackerTemplatePr
 
   useEffect(() => {
     let isMounted = true;
-    if (brandKit.qrUrl && brandKit.qrUrl.trim().length > 0 && brandKit.qrUrl !== 'https://logoloom.app') {
+    if (brandKit.qrUrl && brandKit.qrUrl.trim().length > 0 && brandKit.qrUrl !== 'https://margecv.com') {
       generateQRCodeDataURL(brandKit.qrUrl, {
         width: 160,
         margin: 2,
@@ -49,7 +49,7 @@ export const MinimalHabitTrackerTemplate: React.FC<MinimalHabitTrackerTemplatePr
       setUserQrDataUrl('');
     }
 
-    generateQRCodeDataURL('https://logoloom.app', {
+    generateQRCodeDataURL('https://margecv.com', {
       width: 120,
       margin: 2,
       color: { dark: '#475569', light: '#FFFFFF' },
@@ -88,7 +88,7 @@ export const MinimalHabitTrackerTemplate: React.FC<MinimalHabitTrackerTemplatePr
 
   return (
     <div
-      id="logoloom-pdf-target"
+      id="margecv-pdf-target"
       className="bg-white text-slate-900 mx-auto select-none overflow-hidden flex flex-col justify-between font-sans shadow-2xl relative"
       style={{
         width: frameWidth,
@@ -311,7 +311,7 @@ export const MinimalHabitTrackerTemplate: React.FC<MinimalHabitTrackerTemplatePr
           </table>
         </section>
 
-        {/* Minimal Footer: Hairline + Discreet LogoLoom Badge (Free) or Clean (Pro) */}
+        {/* Minimal Footer: Hairline + Discreet MargeCV Badge (Free) or Clean (Pro) */}
         <footer className="pt-2 border-t border-slate-200 flex items-center justify-between text-[9.5px] text-slate-500">
           <div className="flex items-center space-x-2">
             {brandKit.companyName && (
@@ -334,13 +334,13 @@ export const MinimalHabitTrackerTemplate: React.FC<MinimalHabitTrackerTemplatePr
                   // eslint-disable-next-line @next/next/no-img-element
                   <img
                     src={loomQrDataUrl}
-                    alt="LogoLoom QR"
+                    alt="MargeCV QR"
                     className="w-5 h-5 rounded-xs border border-slate-200"
                   />
                 )}
                 <span className="text-[8.5px] text-slate-500">
                   {l.madeWith}{' '}
-                  <span className="font-semibold text-indigo-600">logoloom.app</span>
+                  <span className="font-semibold text-indigo-600">margecv.com</span>
                 </span>
               </div>
             )}

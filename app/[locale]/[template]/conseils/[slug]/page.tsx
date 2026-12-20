@@ -73,7 +73,7 @@ export default async function CvGuidePage({ params }: Props) {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'LogoLoom', item: `${siteConfig.url}/fr` },
+        { '@type': 'ListItem', position: 1, name: 'MargeCV', item: `${siteConfig.url}/fr` },
         { '@type': 'ListItem', position: 2, name: 'Créer un CV', item: `${siteConfig.url}/fr/cv` },
         { '@type': 'ListItem', position: 3, name: 'Conseils CV', item: `${siteConfig.url}/fr/cv/conseils` },
         { '@type': 'ListItem', position: 4, name: g.label, item: url },
