@@ -153,7 +153,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
       'A waiter and waitress CV example to copy for free: service, covers, upselling and teamwork in one clear page. Edit it and download the PDF, no account.',
     intro:
       'Restaurants hire people who stay calm during a full service, remember orders and make guests want to come back. Numbers like covers per service do the talking.',
-    color: '#1F5C4A',
+    color: '#4A3A8B',
     cv: {
       layout: 'sidebar',
       fullName: 'Sofia Romano',
@@ -289,7 +289,7 @@ export const CV_EXAMPLES_EN: CvExampleEn[] = [
       'A care worker CV example to copy for free: home visits, personal care, medication support and reliability. Edit it and download the PDF, no account.',
     intro:
       'In home care, agencies need workers who turn up on time, respect people\'s routines and report changes. Your CV should prove you are reliable and caring.',
-    color: '#1F5C4A',
+    color: '#4A3A8B',
     cv: {
       layout: 'sidebar',
       fullName: 'Thomas Reid',

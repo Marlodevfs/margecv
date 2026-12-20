@@ -279,7 +279,7 @@ export const CV_EXAMPLES_FR_MORE: CvExample[] = [
       'Exemple de CV d’ATSEM (agent territorial spécialisé des écoles maternelles) à modifier gratuitement : missions, diplômes, qualités. PDF sans compte.',
     intro:
       'Une mairie qui recrute une ATSEM cherche quelqu’un de doux avec les enfants, fiable avec l’enseignant et rigoureux sur l’hygiène. Le CAP Accompagnant éducatif petite enfance et le concours se mettent en avant.',
-    color: '#1F5C4A',
+    color: '#4A3A8B',
     cv: {
       layout: 'sidebar',
       fullName: 'Émilie Roux',

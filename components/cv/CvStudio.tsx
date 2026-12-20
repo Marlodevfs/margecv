@@ -29,7 +29,7 @@ const STEPS: StepId[] = ['you', 'profile', 'experience', 'education', 'skills', 
 /** Accent colours chosen to print well and stay sober on a CV. */
 const SWATCHES = [
   { hex: '#2340A8', name: { fr: 'Encre', en: 'Ink', de: 'Tinte', es: 'Tinta', it: 'Inchiostro', pt: 'Tinta' } },
-  { hex: '#1F5C4A', name: { fr: 'Sapin', en: 'Pine', de: 'Tanne', es: 'Pino', it: 'Abete', pt: 'Pinho' } },
+  { hex: '#4A3A8B', name: { fr: 'Prune', en: 'Plum', de: 'Pflaume', es: 'Ciruela', it: 'Prugna', pt: 'Ameixa' } },
   { hex: '#7A2335', name: { fr: 'Bordeaux', en: 'Burgundy', de: 'Bordeaux', es: 'Burdeos', it: 'Bordeaux', pt: 'Bordô' } },
   { hex: '#155E75', name: { fr: 'Pétrole', en: 'Petrol', de: 'Petrol', es: 'Petróleo', it: 'Petrolio', pt: 'Petróleo' } },
   { hex: '#5B2A6E', name: { fr: 'Prune', en: 'Plum', de: 'Pflaume', es: 'Ciruela', it: 'Prugna', pt: 'Ameixa' } },
@@ -606,7 +606,7 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
                 href={`/${interfaceLang}/business-card?from=cv`}
                 className="mt-10 flex items-center gap-4 rounded-xl border border-slate-200 dark:border-slate-800 p-4 hover:border-ink-300 hover:bg-ink-50/40 dark:hover:bg-slate-800/50 transition-colors"
               >
-                <span className="shrink-0 w-11 h-11 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: brandKit.brandColor || '#1F5C4A' }}>
+                <span className="shrink-0 w-11 h-11 rounded-lg flex items-center justify-center text-white" style={{ backgroundColor: brandKit.brandColor || '#4A3A8B' }}>
                   <IdCard className="w-5 h-5" aria-hidden="true" />
                 </span>
                 <span className="min-w-0">

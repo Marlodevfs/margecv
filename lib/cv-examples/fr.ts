@@ -171,7 +171,7 @@ const BASE: CvExample[] = [
       'Exemple de CV de serveur en restauration à reprendre gratuitement : service en salle, compétences, profil. Modifiez et téléchargez en PDF, sans compte.',
     intro:
       'En restauration, on embauche vite. Le patron lit votre CV en quelques secondes : type d’établissement, nombre de couverts, ce que vous savez faire (bar, vin, plateau). Allez droit au but.',
-    color: '#1F5C4A',
+    color: '#4A3A8B',
     cv: {
       layout: 'sidebar',
       fullName: 'Lucas Moreau',
@@ -304,7 +304,7 @@ const BASE: CvExample[] = [
       'Exemple de CV d’auxiliaire de vie à domicile à modifier gratuitement : missions, qualités, diplômes. Téléchargez votre CV en PDF sans compte.',
     intro:
       'Une auxiliaire de vie entre chez les gens. Le recruteur, souvent une agence d’aide à domicile, cherche quelqu’un de fiable, autonome et mobile. Le permis et le véhicule sont à écrire noir sur blanc.',
-    color: '#1F5C4A',
+    color: '#4A3A8B',
     cv: {
       layout: 'sidebar',
       fullName: 'Sophie Garnier',

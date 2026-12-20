@@ -174,7 +174,7 @@ export function relocalizeContents(
 
 export const DEFAULT_BRAND_KIT: BrandKit = {
   logoUrl: DEFAULT_SAMPLE_LOGO,
-  brandColor: '#1F5C4A', // Pine (matches the site's ink)
+  brandColor: '#4A3A8B', // Plum (matches the site's ink)
   contrastText: '#FFFFFF',
   companyName: '', // Empty: preview shows placeholder suggestion; export omits cleanly
   tagline: '',
@@ -434,7 +434,7 @@ export function useBrandKit(initialLang?: InterfaceLang, initialTemplate?: Templ
   const resetLogo = useCallback(() => {
     updateBrandKit({
       logoUrl: null,
-      brandColor: '#1F5C4A',
+      brandColor: '#4A3A8B',
       contrastText: '#FFFFFF',
     });
     setExtractedColorSuggestion(null);
