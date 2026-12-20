@@ -67,22 +67,23 @@ npm test
 
 ---
 
-## 🌐 Deployment to Vercel
+## 🌐 Deployment to Cloudflare Workers
 
-MargeCV is fully optimized for deployment on **Vercel**:
+MargeCV runs on **Cloudflare Workers** through [vinext](https://github.com/cloudflare/vinext). Every push to `main` is built and deployed by Workers Builds:
 
 1. Push your repository to GitHub (`https://github.com/Marlodevfs/margecv`).
-2. Go to [Vercel](https://vercel.com) and import your repository.
-3. Configure your custom domain in **Project Settings > Domains**:
-   - Set `margecv.com` as the **Primary Domain**.
-   - Set `www.margecv.com` to **Redirect to margecv.com** (308/301).
-4. Set optional environment variables:
+2. In Cloudflare, go to **Workers & Pages > margecv > Settings > Builds** and connect the repo (branch `main`).
+   - Build command: `npm run build:vinext`
+   - Deploy command: `npm run deploy:vinext`
+3. Attach `margecv.com` as a **Custom Domain** of the Worker. `www.margecv.com`, `margecv.fr` and `logoloom.app` redirect to it (Redirect Rules).
+4. Set optional environment variables (Worker **Variables and Secrets**):
    - `STRIPE_SECRET_KEY`: Your live Stripe secret key (`sk_live_...`).
    - `STRIPE_WEBHOOK_SECRET`: Your Stripe webhook signing secret (`whsec_...`).
    - `STRIPE_PRICE_ID_MONTHLY`: Price ID for Pro ($9/mo).
    - `PRO_SIGNING_SECRET`: Random secret used to sign Pro tokens (`openssl rand -base64 32`). Required in production if Stripe is not configured.
    - `NEXT_PUBLIC_APP_URL`: `https://margecv.com`
-5. Click **Deploy**.
+   - `CRON_SECRET`: Random secret protecting `/api/indexnow`.
+5. Weekly IndexNow ping: add the same `CRON_SECRET` as a Worker secret and as a GitHub Actions secret (`.github/workflows/indexnow.yml`).
 
 ---
 
