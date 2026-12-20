@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import { LETTER_EXAMPLES_FR } from '@/lib/letter-examples/fr';
+import { letterLabel } from '@/components/LetterLinks';
 import { siteConfig } from '@/config/site';
 import { LOCALES_METADATA, getHreflangAlternates } from '@/lib/i18n/meta';
 import { DocumentLang, InterfaceLang } from '@/types';
@@ -615,6 +617,31 @@ export default async function LocalePage({ params }: Props) {
                     </Link>
                   </li>
                 </ul>
+                {lang === 'fr' && (
+                  <>
+                    <p className="mt-5 text-slate-600 dark:text-slate-300">Et pour la lettre de motivation :</p>
+                    <ul className="mt-3 flex flex-wrap gap-2">
+                      {LETTER_EXAMPLES_FR.slice(0, 6).map((l) => (
+                        <li key={l.slug}>
+                          <Link
+                            href={`/fr/cv/lettre-de-motivation/${l.slug}`}
+                            className="inline-flex items-center h-9 px-3 rounded-full border border-slate-300 dark:border-slate-700 text-sm font-semibold text-slate-700 dark:text-slate-200 hover:border-ink-600 hover:text-ink-700 dark:hover:text-ink-300 transition-colors"
+                          >
+                            {letterLabel(l.short)}
+                          </Link>
+                        </li>
+                      ))}
+                      <li>
+                        <Link
+                          href="/fr/cv/lettre-de-motivation"
+                          className="inline-flex items-center h-9 px-3 text-sm font-bold text-ink-700 dark:text-ink-300 underline underline-offset-4"
+                        >
+                          Toutes les lettres
+                        </Link>
+                      </li>
+                    </ul>
+                  </>
+                )}
               </div>
             )}
           </div>

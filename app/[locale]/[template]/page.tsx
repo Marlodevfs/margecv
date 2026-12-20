@@ -17,6 +17,7 @@ import { CardStudio } from '@/components/card/CardStudio';
 import { CV_EXAMPLES_FR, exampleLabel } from '@/lib/cv-examples/fr';
 import { CV_EXAMPLES_EN, exampleLabelEn } from '@/lib/cv-examples/en';
 import { CV_GUIDES_FR } from '@/lib/cv-guides/fr';
+import { LetterLinks } from '@/components/LetterLinks';
 import { SiteFooter } from '@/components/SiteFooter';
 import { getSiteChrome } from '@/lib/i18n/site-chrome';
 
@@ -360,6 +361,8 @@ export default async function TemplateLandingPage({ params }: Props) {
               </p>
             </section>
           )}
+
+          {isCv && lang === 'fr' && <LetterLinks />}
 
           {/* Internal Links to Other Templates */}
           <section className="space-y-6 border-t border-slate-200/80 dark:border-slate-800 pt-12">
