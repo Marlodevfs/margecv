@@ -6,8 +6,8 @@ export const runtime = 'edge';
 export async function GET(req: NextRequest) {
   try {
     const { searchParams } = new URL(req.url);
-    const title = searchParams.get('title') || 'Free Printable Planners & Business Documents';
-    const subtitle = searchParams.get('subtitle') || 'Vector PDFs | 100% Client-Side & Private | Zero Signup';
+    const title = searchParams.get('title') || 'Free CV Maker, PDF Without Subscription';
+    const subtitle = searchParams.get('subtitle') || 'Clean, ATS-readable PDF | Private, in your browser | No signup';
 
     return new ImageResponse(
       (
@@ -19,42 +19,22 @@ export async function GET(req: NextRequest) {
             flexDirection: 'column',
             justifyContent: 'space-between',
             padding: '60px 80px',
-            backgroundColor: '#101A2D',
-            backgroundImage: 'radial-gradient(circle at 25px 25px, #1B2A49 2%, transparent 0%), radial-gradient(circle at 75px 75px, #1B2A49 2%, transparent 0%)',
-            backgroundSize: '100px 100px',
+            backgroundColor: '#FBF8F1',
             fontFamily: 'sans-serif',
           }}
         >
           {/* Header */}
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: '16px',
-            }}
-          >
+          <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
             <svg width="54" height="54" viewBox="0 0 48 48">
-              <rect width="48" height="48" rx="11" fill="#2A3C69" />
-              <path d="M25 10v17" fill="none" stroke="#D09A3E" strokeWidth="5" strokeLinecap="round" />
-              <path d="M21.5 22h7" fill="none" stroke="#2A3C69" strokeWidth="9" />
-              <path d="M11 22h27" fill="none" stroke="#D09A3E" strokeWidth="5" strokeLinecap="round" />
-              <path d="M17 17.5v9" fill="none" stroke="#2A3C69" strokeWidth="9" />
-              <path d="M17 10v24h15" fill="none" stroke="#FFFFFF" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+              <rect width="48" height="48" rx="11" fill="#BCD0F0" />
+              <path d="M14 0v48" stroke="#D18B1F" strokeWidth="2.8" />
+              <path d="M20 35V14l9 11 9-11v21" fill="none" stroke="#1F3358" strokeWidth="4.2" strokeLinejoin="miter" />
             </svg>
             <div style={{ display: 'flex', flexDirection: 'column' }}>
-              <span
-                style={{
-                  fontSize: '32px',
-                  fontWeight: 900,
-                  color: '#FFFFFF',
-                  letterSpacing: '-0.5px',
-                }}
-              >
+              <span style={{ fontSize: '32px', fontWeight: 900, color: '#1F3358', letterSpacing: '-0.5px' }}>
                 MargeCV
               </span>
-              <span style={{ fontSize: '16px', color: '#818CF8', fontWeight: 600 }}>
-                margecv.com
-              </span>
+              <span style={{ fontSize: '16px', color: '#3F5FA8', fontWeight: 600 }}>margecv.com</span>
             </div>
           </div>
 
@@ -64,16 +44,14 @@ export async function GET(req: NextRequest) {
               style={{
                 display: 'flex',
                 alignItems: 'center',
-                gap: '10px',
-                backgroundColor: 'rgba(79, 70, 229, 0.15)',
-                border: '1px solid rgba(129, 140, 248, 0.3)',
+                backgroundColor: '#E2EAF8',
                 padding: '8px 18px',
                 borderRadius: '999px',
                 alignSelf: 'flex-start', // 'fit-content' is not supported by the OG renderer (crashed every preview)
               }}
             >
-              <span style={{ fontSize: '15px', color: '#A5B4FC', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px' }}>
-                Zero Account | Free Forever | Instant PDF
+              <span style={{ fontSize: '15px', color: '#34508F', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px' }}>
+                No account | Free | Instant PDF
               </span>
             </div>
 
@@ -81,7 +59,7 @@ export async function GET(req: NextRequest) {
               style={{
                 fontSize: '56px',
                 fontWeight: 900,
-                color: '#FFFFFF',
+                color: '#1F3358',
                 lineHeight: 1.15,
                 letterSpacing: '-1px',
                 maxWidth: '960px',
@@ -91,44 +69,33 @@ export async function GET(req: NextRequest) {
               {title}
             </h1>
 
-            <p
-              style={{
-                fontSize: '22px',
-                color: '#94A3B8',
-                lineHeight: 1.4,
-                maxWidth: '900px',
-                margin: 0,
-              }}
-            >
+            <p style={{ fontSize: '22px', color: '#4A5A78', lineHeight: 1.4, maxWidth: '900px', margin: 0 }}>
               {subtitle}
             </p>
           </div>
 
-          {/* Footer Features */}
+          {/* Footer */}
           <div
             style={{
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
-              borderTop: '1px solid #1B2A49',
+              borderTop: '2px solid #D18B1F',
               paddingTop: '28px',
             }}
           >
             <div style={{ display: 'flex', gap: '16px' }}>
-              <span style={{ backgroundColor: '#1B2A49', color: '#E2E8F0', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
-                Habit Tracker
+              <span style={{ backgroundColor: '#E2EAF8', color: '#1F3358', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
+                CV maker
               </span>
-              <span style={{ backgroundColor: '#1B2A49', color: '#E2E8F0', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
-                Weekly Planner
+              <span style={{ backgroundColor: '#E2EAF8', color: '#1F3358', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
+                Cover letter
               </span>
-              <span style={{ backgroundColor: '#1B2A49', color: '#E2E8F0', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
-                Monthly Calendar
+              <span style={{ backgroundColor: '#E2EAF8', color: '#1F3358', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
+                ATS-friendly PDF
               </span>
             </div>
-
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#10B981', fontSize: '16px', fontWeight: 700 }}>
-              <span>100% In-Browser Privacy</span>
-            </div>
+            <span style={{ color: '#3F5FA8', fontSize: '16px', fontWeight: 700 }}>Your CV never leaves your browser</span>
           </div>
         </div>
       ),

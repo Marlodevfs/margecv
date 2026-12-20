@@ -1,17 +1,13 @@
 /**
- * MargeCV mark: a woven "L" (cream strand crossing an ochre thread, over/under like a loom).
- * Same drawing as app/icon.svg. The gaps use the tile colour, so they follow dark mode.
+ * MargeCV mark: the notebook margin line (gold) runs edge to edge and becomes the first stem of the M.
+ * Same drawing as app/icon.svg. The soft blue tile reads on both light and dark pages.
  */
 export function LogoMark({ className = 'w-9 h-9' }: { className?: string }) {
-  const tile = 'stroke-[#1B2A49] dark:stroke-[#2A3C69]';
   return (
     <svg className={className} viewBox="0 0 48 48" aria-hidden="true" focusable="false">
-      <rect width="48" height="48" rx="11" className="fill-[#1B2A49] dark:fill-[#2A3C69]" />
-      <path d="M25 10v17" fill="none" stroke="#D09A3E" strokeWidth="5" strokeLinecap="round" />
-      <path d="M21.5 22h7" fill="none" className={tile} strokeWidth="9" />
-      <path d="M11 22h27" fill="none" stroke="#D09A3E" strokeWidth="5" strokeLinecap="round" />
-      <path d="M17 17.5v9" fill="none" className={tile} strokeWidth="9" />
-      <path d="M17 10v24h15" fill="none" stroke="#FBF8F2" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
+      <rect width="48" height="48" rx="11" fill="#BCD0F0" />
+      <path d="M14 0v48" stroke="#D18B1F" strokeWidth="2.8" />
+      <path d="M20 35V14l9 11 9-11v21" fill="none" stroke="#1F3358" strokeWidth="4.2" strokeLinejoin="miter" />
     </svg>
   );
 }

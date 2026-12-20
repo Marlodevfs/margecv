@@ -3,7 +3,7 @@
 @tailwind utilities;
 
 :root {
-  --ink: #2A3C69;
+  --ink: #3F5FA8;
   --desk: #F1EBDF;
 }
 
@@ -64,6 +64,6 @@ html:not(.dark) body::before {
 }
 
 ::selection {
-  background: #EBCF92;
-  color: #1F1B16;
+  background: #BCD0F0;
+  color: #1F3358;
 }
