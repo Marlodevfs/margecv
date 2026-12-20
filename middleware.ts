@@ -9,7 +9,7 @@ const DEFAULT_LOCALE = 'en';
 const LOCALIZED_ONLY = new Set([
   'habit-tracker', 'goal-planner', 'weekly-planner', 'monthly-calendar', 'daily-priorities',
   'meal-planner', 'budget-tracker', 'checklist', 'cv', 'business-card',
-  'legal', 'privacy', 'terms', 'refund',
+  'legal', 'privacy', 'terms', 'refund', 'about', 'contact',
 ]);
 
 export function middleware(request: NextRequest) {

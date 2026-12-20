@@ -65,6 +65,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
     });
   }
 
+  // 3b. About and contact (French and English only; other languages are not indexed).
+  for (const slug of ['about', 'contact']) {
+    for (const locale of ['fr', 'en'] as const) {
+      entries.push({
+        url: `${siteConfig.url}/${locale}/${slug}`,
+        lastModified: new Date('2026-12-20'),
+        changeFrequency: 'yearly',
+        priority: 0.4,
+        alternates: {
+          languages: {
+            fr: `${siteConfig.url}/fr/${slug}`,
+            en: `${siteConfig.url}/en/${slug}`,
+            'x-default': `${siteConfig.url}/en/${slug}`,
+          },
+        },
+      });
+    }
+  }
+
   // 4. CV examples by job: French (33) and English (12). Pairs that exist in
   // both languages get hreflang alternates; the others stand alone.
   const hubAlternates = {

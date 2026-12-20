@@ -29,6 +29,7 @@ export interface SiteChromeStrings {
     privacy: string;
     terms: string;
     refund: string;
+    about: string;
     contact: string;
     rights: string;
   };
@@ -64,6 +65,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
       privacy: 'Privacy policy',
       terms: 'Terms of service',
       refund: 'Refund policy',
+      about: 'About',
       contact: 'Contact',
       rights: 'All rights reserved.',
     },
@@ -108,6 +110,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
       privacy: 'Confidentialité',
       terms: 'Conditions générales',
       refund: 'Remboursement',
+      about: 'À propos',
       contact: 'Contact',
       rights: 'Tous droits réservés.',
     },
@@ -152,6 +155,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
       privacy: 'Datenschutz',
       terms: 'AGB',
       refund: 'Rückerstattung',
+      about: 'Über uns',
       contact: 'Kontakt',
       rights: 'Alle Rechte vorbehalten.',
     },
@@ -196,6 +200,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
       privacy: 'Privacidad',
       terms: 'Condiciones',
       refund: 'Reembolsos',
+      about: 'Acerca de',
       contact: 'Contacto',
       rights: 'Todos los derechos reservados.',
     },
@@ -240,6 +245,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
       privacy: 'Privacy',
       terms: 'Termini',
       refund: 'Rimborsi',
+      about: 'Chi siamo',
       contact: 'Contatto',
       rights: 'Tutti i diritti riservati.',
     },
@@ -284,6 +290,7 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
       privacy: 'Privacidade',
       terms: 'Termos',
       refund: 'Reembolsos',
+      about: 'Sobre',
       contact: 'Contacto',
       rights: 'Todos os direitos reservados.',
     },

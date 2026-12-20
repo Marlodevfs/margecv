@@ -15,12 +15,14 @@ export function LegalPage({
   updated,
   sections,
   backLabel,
+  action,
 }: {
   lang: string;
   title: string;
   updated: string;
   sections: LegalSection[];
   backLabel: string;
+  action?: { label: string; href: string };
 }) {
   const c = getSiteChrome(lang);
   return (
@@ -51,6 +53,14 @@ export function LegalPage({
             );
           })}
         </div>
+        {action && (
+          <a
+            href={action.href}
+            className="mt-8 inline-flex items-center rounded-lg bg-indigo-600 px-5 py-3 text-sm font-semibold text-white hover:bg-indigo-700 focus-visible:outline-offset-2"
+          >
+            {action.label}
+          </a>
+        )}
         <p className="sr-only">{c.footer.legal}</p>
       </main>
       <SiteFooter lang={lang} />
