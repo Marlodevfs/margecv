@@ -31,7 +31,7 @@ const assert = (ok: boolean, name: string, detail = '') => {
 const kit = (lang: DocumentLang, card: BusinessCardContent, extra: Partial<BrandKit> = {}): BrandKit =>
   ({
     logoUrl: null,
-    brandColor: '#1F5C4A',
+    brandColor: '#4A3A8B',
     contrastText: '#FFFFFF',
     companyName: '',
     tagline: '',

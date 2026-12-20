@@ -7,7 +7,7 @@ import { getDefaultCvContent } from '@/lib/use-brand-kit';
 import type { BrandKit, CvLayout, DocumentLang } from '@/types';
 
 /** Minimal brand kit to render a CV sheet outside the editor. */
-export function sampleCvKit(lang: DocumentLang, layout: CvLayout, fullName?: string, color = '#1F5C4A'): BrandKit {
+export function sampleCvKit(lang: DocumentLang, layout: CvLayout, fullName?: string, color = '#4A3A8B'): BrandKit {
   const base = getDefaultCvContent(lang);
   return {
     logoUrl: null,
@@ -129,7 +129,7 @@ export function LiveCvHero({ lang, copy }: { lang: DocumentLang; copy: LiveCvHer
         {/* A second sheet underneath: the CV reads as paper on a desk */}
         <div aria-hidden="true" className="absolute inset-0 rounded-sm bg-slate-200 rotate-[3deg] translate-x-3 translate-y-2 shadow-[0_20px_40px_-20px_rgba(60,45,25,0.35)] motion-reduce:rotate-0" />
         <div className="relative rounded-sm -rotate-1 motion-reduce:rotate-0 shadow-[0_2px_4px_rgba(60,45,25,0.08),0_30px_60px_-20px_rgba(60,45,25,0.45)] overflow-hidden bg-white">
-          <CvSheet kit={sampleCvKit(lang, 'sidebar', name, '#1F5C4A')} />
+          <CvSheet kit={sampleCvKit(lang, 'sidebar', name, '#4A3A8B')} />
         </div>
         </div>
         <figcaption className="mt-5 text-sm text-slate-500 dark:text-slate-400">{copy.sheetCaption}</figcaption>
@@ -149,7 +149,7 @@ export function CvLayoutsShowcase({
   return (
     <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-10">
       {([
-        ['sidebar', '#1F5C4A', captions.sidebar],
+        ['sidebar', '#4A3A8B', captions.sidebar],
         ['classic', '#7A2335', captions.classic],
       ] as const).map(([layout, color, caption]) => (
         <figure key={layout}>

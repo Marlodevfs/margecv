@@ -105,7 +105,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
       'Exemple de lettre de motivation pour un poste de serveur ou chef de rang en restaurant : rythme, couverts, disponibilités. À modifier et télécharger gratuitement.',
     intro:
       'En restauration, la lettre doit être courte et concrète : combien de couverts vous tenez, dans quel type d’établissement, et quand vous êtes disponible.',
-    color: '#1F5C4A',
+    color: '#4A3A8B',
     letter: L({
       recipient: 'Monsieur Antoine Guérin\nGérant\nLe Bistrot de l’Île\n3 quai de la Fosse\n44000 Nantes',
       subject: 'Candidature au poste de chef de rang',
@@ -169,7 +169,7 @@ export const LETTER_EXAMPLES_FR: LetterExample[] = [
       'Exemple de lettre de motivation d’auxiliaire de vie à domicile : autonomie, accompagnement, relation avec les familles. Gratuit, modifiable et en PDF.',
     intro:
       'À domicile, l’employeur doit pouvoir vous faire confiance seule chez les bénéficiaires. Votre lettre doit inspirer cette confiance : autonomie, ponctualité, discrétion.',
-    color: '#1F5C4A',
+    color: '#4A3A8B',
     letter: L({
       recipient: 'Service recrutement\nAssociation Domicile Plus\n22 rue de la Liberté\n21000 Dijon',
       subject: 'Candidature au poste d’auxiliaire de vie à domicile',

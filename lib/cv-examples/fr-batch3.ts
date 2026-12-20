@@ -213,7 +213,7 @@ export const CV_EXAMPLES_FR_BATCH3_JOBS: CvExample[] = [
       'Exemple de CV d’assistante maternelle : agrément, accueil des enfants, activités, relation avec les parents. À modifier gratuitement et télécharger en PDF.',
     intro:
       'Une assistante maternelle s’adresse surtout aux parents. Ils veulent savoir combien d’enfants vous pouvez accueillir, à partir de quel âge, où, et comment se passe une journée. Rassurez-les avec du concret.',
-    color: '#1F5C4A',
+    color: '#4A3A8B',
     cv: {
       layout: 'sidebar',
       fullName: 'Nadia Fontaine',
@@ -613,7 +613,7 @@ export const CV_EXAMPLES_FR_BATCH3_SITUATIONS: CvExample[] = [
       'Exemple de CV pour une reconversion : nouveau métier visé, compétences transférables, formation. À modifier gratuitement et télécharger en PDF, sans compte.',
     intro:
       'En reconversion, le risque est que le recruteur ne voie que votre ancien métier. Le CV doit annoncer le nouveau dès le titre, puis montrer ce qui vous y prépare : la formation, les stages et les compétences qui se transfèrent.',
-    color: '#1F5C4A',
+    color: '#4A3A8B',
     cv: {
       layout: 'classic',
       fullName: 'Céline Garnier',
