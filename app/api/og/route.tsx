@@ -26,15 +26,21 @@ export async function GET(req: NextRequest) {
           {/* Header */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '16px' }}>
             <svg width="54" height="54" viewBox="0 0 48 48">
-              <rect width="48" height="48" rx="11" fill="#BCD0F0" />
-              <path d="M14 0v48" stroke="#D18B1F" strokeWidth="2.8" />
-              <path d="M20 35V14l9 11 9-11v21" fill="none" stroke="#1F3358" strokeWidth="4.2" strokeLinejoin="miter" />
+              <defs>
+                <linearGradient id="og" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stopColor="#B7A9F7" />
+                  <stop offset="1" stopColor="#5744A4" />
+                </linearGradient>
+              </defs>
+              <rect width="48" height="48" rx="13" fill="url(#og)" />
+              <path d="M12.5 36V22M12.5 27a5.8 5.8 0 0 1 11.6 0V36M24.1 27a5.8 5.8 0 0 1 11.6 0V36" fill="none" stroke="#FFFFFF" strokeWidth="5.6" strokeLinecap="round" strokeLinejoin="round" />
+              <circle cx="37.5" cy="14" r="3.6" fill="#FFC857" />
             </svg>
             <div style={{ display: 'flex', flexDirection: 'column' }}>
-              <span style={{ fontSize: '32px', fontWeight: 900, color: '#1F3358', letterSpacing: '-0.5px' }}>
+              <span style={{ fontSize: '32px', fontWeight: 900, color: '#2B2152', letterSpacing: '-0.5px' }}>
                 MargeCV
               </span>
-              <span style={{ fontSize: '16px', color: '#3F5FA8', fontWeight: 600 }}>margecv.com</span>
+              <span style={{ fontSize: '16px', color: '#5B49A6', fontWeight: 600 }}>margecv.com</span>
             </div>
           </div>
 
@@ -44,13 +50,13 @@ export async function GET(req: NextRequest) {
               style={{
                 display: 'flex',
                 alignItems: 'center',
-                backgroundColor: '#E2EAF8',
+                backgroundColor: '#EBE7FA',
                 padding: '8px 18px',
                 borderRadius: '999px',
                 alignSelf: 'flex-start', // 'fit-content' is not supported by the OG renderer (crashed every preview)
               }}
             >
-              <span style={{ fontSize: '15px', color: '#34508F', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px' }}>
+              <span style={{ fontSize: '15px', color: '#4A3A8B', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px' }}>
                 No account | Free | Instant PDF
               </span>
             </div>
@@ -59,7 +65,7 @@ export async function GET(req: NextRequest) {
               style={{
                 fontSize: '56px',
                 fontWeight: 900,
-                color: '#1F3358',
+                color: '#2B2152',
                 lineHeight: 1.15,
                 letterSpacing: '-1px',
                 maxWidth: '960px',
@@ -69,7 +75,7 @@ export async function GET(req: NextRequest) {
               {title}
             </h1>
 
-            <p style={{ fontSize: '22px', color: '#4A5A78', lineHeight: 1.4, maxWidth: '900px', margin: 0 }}>
+            <p style={{ fontSize: '22px', color: '#5A5278', lineHeight: 1.4, maxWidth: '900px', margin: 0 }}>
               {subtitle}
             </p>
           </div>
@@ -85,17 +91,17 @@ export async function GET(req: NextRequest) {
             }}
           >
             <div style={{ display: 'flex', gap: '16px' }}>
-              <span style={{ backgroundColor: '#E2EAF8', color: '#1F3358', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
+              <span style={{ backgroundColor: '#EBE7FA', color: '#2B2152', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
                 CV maker
               </span>
-              <span style={{ backgroundColor: '#E2EAF8', color: '#1F3358', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
+              <span style={{ backgroundColor: '#EBE7FA', color: '#2B2152', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
                 Cover letter
               </span>
-              <span style={{ backgroundColor: '#E2EAF8', color: '#1F3358', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
+              <span style={{ backgroundColor: '#EBE7FA', color: '#2B2152', padding: '8px 16px', borderRadius: '8px', fontSize: '15px', fontWeight: 600 }}>
                 ATS-friendly PDF
               </span>
             </div>
-            <span style={{ color: '#3F5FA8', fontSize: '16px', fontWeight: 700 }}>Your CV never leaves your browser</span>
+            <span style={{ color: '#5B49A6', fontSize: '16px', fontWeight: 700 }}>Your CV never leaves your browser</span>
           </div>
         </div>
       ),
