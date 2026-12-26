@@ -17,7 +17,7 @@
   - *Business*: Quote, Invoice, Price List, Client Tracker.
 - **Vector QR Code Engine**: Embeds custom booking links (e.g. Calendly, client portal) with high error correction and quiet zones.
 - **Multilingual Support (6 Languages)**: English, French, Spanish, German, Portuguese, and Italian with independent language selection for UI and Document content, locale-prefixed routes (`/en`, `/fr`, etc.), and complete `hreflang` tags.
-- **Pro White-Label Security**: Optional Stripe Checkout subscription ($9/mo) with server-side HMAC token verification that removes the MargeCV watermark. Free flow remains 100% account-free.
+- **No Subscription**: The CV and cover letter carry no watermark. Printables carry a small "Made with margecv.com" credit and QR code.
 
 ---
 
@@ -77,10 +77,6 @@ MargeCV runs on **Cloudflare Workers** through [vinext](https://github.com/cloud
    - Deploy command: `npm run deploy:vinext`
 3. Attach `margecv.com` as a **Custom Domain** of the Worker. `www.margecv.com`, `margecv.fr` and `logoloom.app` redirect to it (Redirect Rules).
 4. Set optional environment variables (Worker **Variables and Secrets**):
-   - `STRIPE_SECRET_KEY`: Your live Stripe secret key (`sk_live_...`).
-   - `STRIPE_WEBHOOK_SECRET`: Your Stripe webhook signing secret (`whsec_...`).
-   - `STRIPE_PRICE_ID_MONTHLY`: Price ID for Pro ($9/mo).
-   - `PRO_SIGNING_SECRET`: Random secret used to sign Pro tokens (`openssl rand -base64 32`). Required in production if Stripe is not configured.
    - `NEXT_PUBLIC_APP_URL`: `https://margecv.com`
    - `CRON_SECRET`: Random secret protecting `/api/indexnow`.
 5. Weekly IndexNow ping: add the same `CRON_SECRET` as a Worker secret and as a GitHub Actions secret (`.github/workflows/indexnow.yml`).
@@ -92,7 +88,6 @@ MargeCV runs on **Cloudflare Workers** through [vinext](https://github.com/cloud
 - **Server-Side Rendering & SSG**: Pre-rendered landing page copy, JSON-LD (`WebApplication` and `FAQPage`), and dynamic 1200x630 OpenGraph cards.
 - **Pure Vector PDF Engine**: Client-side compiled vector documents using `@react-pdf/renderer` with embedded Roboto fonts.
 - **Zero Server Uploads**: Logos and client information never leave client memory.
-- **HMAC Cryptographic Subscription Verification**: Server-side verification for Pro status without forcing free users to create accounts.
 
 ---
 

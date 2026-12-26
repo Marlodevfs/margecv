@@ -1,10 +1,11 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { BrandKit, DocumentLang, MonthlyCalendarCustomContent } from '@/types';
 import { MinimalDocFrame } from './minimal/MinimalDocFrame';
 import { getDefaultMonthlyCalendarContent } from '@/lib/use-brand-kit';
 import { getLocalizedWeekdays } from '@/lib/i18n/intl-helpers';
+import { monthGrid, monthTitles, resolveMonth } from '@/lib/month-grid';
 import { CATALOG_LABELS } from '@/lib/i18n/catalog-labels';
 
 interface MonthlyCalendarTemplateProps {
@@ -36,8 +37,15 @@ export const MonthlyCalendarTemplate: React.FC<MonthlyCalendarTemplateProps> = (
     updateContent({ goals: newGoals });
   };
 
-  // 35 cells (5 weeks x 7 days)
-  const calendarCells = Array.from({ length: 35 }, (_, i) => i + 1);
+  // The page is prerendered: today's month is only known once in the browser.
+  const [now, setNow] = useState<Date | null>(null);
+  useEffect(() => setNow(new Date()), []);
+  const shown = now || content.month !== undefined ? resolveMonth(content, now || new Date(0)) : null;
+  const weeks = shown ? monthGrid(shown.year, shown.month, brandKit.weekStart || 'monday') : Array.from({ length: 5 }, () => Array(7).fill(0));
+  const months = monthTitles(docLang);
+  const years = shown ? Array.from({ length: 7 }, (_, i) => (now || new Date()).getFullYear() - 1 + i) : [];
+  if (shown && !years.includes(shown.year)) years.unshift(shown.year);
+  const pick = (month: number, fullYear: number) => updateContent({ month, fullYear });
 
   return (
     <MinimalDocFrame
@@ -46,18 +54,28 @@ export const MonthlyCalendarTemplate: React.FC<MonthlyCalendarTemplateProps> = (
       onUpdateTitle={(title) => updateContent({ title })}
       metadataRight={
         <div className="flex items-center space-x-3 text-[11px] text-slate-700 shrink-0">
-          <input aria-label="Month name"
-            type="text"
-            value={content.monthName}
-            onChange={(e) => updateContent({ monthName: e.target.value })}
-            className="w-28 font-bold border-b border-slate-400 pb-0.5 text-right outline-none bg-transparent"
-          />
-          <input aria-label="Year"
-            type="text"
-            value={content.year}
-            onChange={(e) => updateContent({ year: e.target.value })}
-            className="w-14 font-mono font-bold border-b border-slate-400 pb-0.5 text-center outline-none bg-transparent"
-          />
+          {shown && (
+            <>
+              <select aria-label="Month"
+                value={shown.month}
+                onChange={(e) => pick(Number(e.target.value), shown.year)}
+                className="font-bold border-b border-slate-400 pb-0.5 text-right outline-none bg-transparent cursor-pointer"
+              >
+                {months.map((m, i) => (
+                  <option key={m} value={i}>{m}</option>
+                ))}
+              </select>
+              <select aria-label="Year"
+                value={shown.year}
+                onChange={(e) => pick(shown.month, Number(e.target.value))}
+                className="font-mono font-bold border-b border-slate-400 pb-0.5 outline-none bg-transparent cursor-pointer"
+              >
+                {years.map((y) => (
+                  <option key={y} value={y}>{y}</option>
+                ))}
+              </select>
+            </>
+          )}
         </div>
       }
       footerCategoryText={labels.footerCategory}
@@ -74,13 +92,13 @@ export const MonthlyCalendarTemplate: React.FC<MonthlyCalendarTemplateProps> = (
             ))}
           </div>
 
-          {/* 35 Calendar Day Cells */}
-          <div className="grid grid-cols-7 flex-1">
-            {calendarCells.map((cellNum) => {
-              const isNumbered = cellNum <= 31;
+          {/* Day cells: exactly the weeks of this month */}
+          <div className="grid grid-cols-7 flex-1 auto-rows-fr">
+            {weeks.flat().map((cellNum, idx) => {
+              const isNumbered = cellNum > 0;
               return (
                 <div
-                  key={cellNum}
+                  key={idx}
                   className="border-r border-b border-slate-200 p-1.5 flex flex-col justify-between hover:bg-slate-50/50 transition-colors"
                 >
                   <div className="flex justify-between items-center">
@@ -90,7 +108,7 @@ export const MonthlyCalendarTemplate: React.FC<MonthlyCalendarTemplateProps> = (
                       }`}
                       style={isNumbered && cellNum === 1 ? { color: brandKit.brandColor } : {}}
                     >
-                      {cellNum <= 31 ? String(cellNum).padStart(2, '0') : ''}
+                      {isNumbered ? String(cellNum).padStart(2, '0') : ''}
                     </span>
                   </div>
                   <div className="space-y-1.5 mt-1">
@@ -118,11 +136,11 @@ export const MonthlyCalendarTemplate: React.FC<MonthlyCalendarTemplateProps> = (
               {content.goals.map((g, idx) => (
                 <div key={idx} className="flex items-start space-x-1.5">
                   <div className="w-3.5 h-3.5 border border-slate-300 rounded-xs mt-0.5 bg-white shrink-0" />
-                  <input aria-label="Goal"
-                    type="text"
+                  <textarea aria-label="Goal"
+                    rows={3}
                     value={g}
                     onChange={(e) => handleUpdateGoal(idx, e.target.value)}
-                    className="flex-1 text-[9px] text-slate-800 bg-transparent border-b border-slate-200 pb-0.5 outline-none"
+                    className="flex-1 min-w-0 text-[9px] leading-snug text-slate-800 bg-transparent border-b border-slate-200 pb-0.5 outline-none resize-none"
                   />
                 </div>
               ))}
@@ -131,7 +149,7 @@ export const MonthlyCalendarTemplate: React.FC<MonthlyCalendarTemplateProps> = (
             {/* Key Dates block */}
             <div className="mt-4 pt-2 border-t border-slate-200">
               <span className="text-[9.5px] font-bold text-slate-700 uppercase tracking-wider block mb-1.5">
-                {labels.notesTitle}
+                {labels.datesTitle}
               </span>
               <div className="space-y-2">
                 {Array.from({ length: 4 }, (_, i) => (
@@ -150,7 +168,7 @@ export const MonthlyCalendarTemplate: React.FC<MonthlyCalendarTemplateProps> = (
               {labels.notesTitle}
             </span>
             <textarea aria-label="Notes"
-              rows={3}
+              rows={6}
               value={content.notes}
               onChange={(e) => updateContent({ notes: e.target.value })}
               className="w-full text-[9px] text-slate-600 bg-transparent border border-slate-200 rounded p-1 outline-none resize-none"

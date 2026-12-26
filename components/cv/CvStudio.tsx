@@ -10,6 +10,10 @@ import { DownloadButton } from '@/components/DownloadButton';
 import { LetterEditor } from '@/components/cv/LetterEditor';
 import { LetterSheet } from '@/components/templates/LetterTemplate';
 import { LETTER_STUDIO_COPY } from '@/lib/i18n/letter-data';
+import { CV_CHECK } from '@/lib/i18n/cv-check';
+import { takePrefillName } from '@/lib/prefill-name';
+import { useCvPages } from '@/components/cv/useCvPages';
+import { datesReversed, type CvIssue } from '@/lib/cv-check';
 import type { CvCustomContent, CvLayout, InterfaceLang } from '@/types';
 
 const CV_BACKUP_KEY = 'margecv_cv_backup';
@@ -29,10 +33,10 @@ const STEPS: StepId[] = ['you', 'profile', 'experience', 'education', 'skills', 
 /** Accent colours chosen to print well and stay sober on a CV. */
 const SWATCHES = [
   { hex: '#2340A8', name: { fr: 'Encre', en: 'Ink', de: 'Tinte', es: 'Tinta', it: 'Inchiostro', pt: 'Tinta' } },
-  { hex: '#4A3A8B', name: { fr: 'Prune', en: 'Plum', de: 'Pflaume', es: 'Ciruela', it: 'Prugna', pt: 'Ameixa' } },
+  { hex: '#4A3A8B', name: { fr: 'Violet', en: 'Violet', de: 'Violett', es: 'Violeta', it: 'Viola', pt: 'Violeta' } },
   { hex: '#7A2335', name: { fr: 'Bordeaux', en: 'Burgundy', de: 'Bordeaux', es: 'Burdeos', it: 'Bordeaux', pt: 'Bordô' } },
   { hex: '#155E75', name: { fr: 'Pétrole', en: 'Petrol', de: 'Petrol', es: 'Petróleo', it: 'Petrolio', pt: 'Petróleo' } },
-  { hex: '#5B2A6E', name: { fr: 'Prune', en: 'Plum', de: 'Pflaume', es: 'Ciruela', it: 'Prugna', pt: 'Ameixa' } },
+  { hex: '#5B2A6E', name: { fr: 'Aubergine', en: 'Aubergine', de: 'Aubergine', es: 'Berenjena', it: 'Melanzana', pt: 'Beringela' } },
   { hex: '#383D39', name: { fr: 'Graphite', en: 'Graphite', de: 'Graphit', es: 'Grafito', it: 'Grafite', pt: 'Grafite' } },
 ] as const;
 
@@ -280,12 +284,12 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
   const stepHeading = useRef<HTMLHeadingElement>(null);
   const prefilled = useRef(false);
 
-  // The homepage hero sends ?name=…, the example pages send ?exemple=…
+  // The homepage hero leaves the name in this tab's storage, the example pages send ?exemple=…
   useEffect(() => {
     if (!isLoaded || prefilled.current) return;
     prefilled.current = true;
     const params = new URLSearchParams(window.location.search);
-    const name = params.get('name')?.trim().slice(0, 60);
+    const name = takePrefillName();
     const exampleSlug = params.get('exemple');
     const exampleSlugEn = params.get('example');
     const wantsLetter = params.has('lettre') || params.has('letter');
@@ -341,7 +345,7 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
         setLoadedExample(ex.short);
       });
     }
-    if (name || exampleSlug || exampleSlugEn || wantsLetter) window.history.replaceState({}, '', window.location.pathname);
+    if (exampleSlug || exampleSlugEn || wantsLetter) window.history.replaceState({}, '', window.location.pathname);
   }, [isLoaded]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const restoreBackup = () => {
@@ -387,7 +391,25 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
   const s = c.steps[id];
   const isLast = step === STEPS.length - 1;
 
-  const sheet = isLetter ? <LetterSheet kit={brandKit} /> : <CvSheet kit={brandKit} />;
+  const cvPages = useCvPages(brandKit);
+  const check = CV_CHECK[interfaceLang] || CV_CHECK.en;
+  const sheet = isLetter ? <LetterSheet kit={brandKit} grow /> : <CvSheet kit={brandKit} layout={cvPages} />;
+  const pageLabel = isLetter ? '' : ` · ${check.pages(cvPages.pages)}`;
+
+  // From the download check: open the step that holds the field to correct.
+  const fixIssue = (issue: CvIssue) => {
+    setPreviewOpen(false);
+    if (isLetter && issue === 'placeholders') return;
+    if (isLetter) setDoc('cv');
+    const cvIsSample = issue === 'sampleContent';
+    const reversed = (x: { start: string; end: string }) => datesReversed(x.start, x.end);
+    const target: StepId =
+      issue === 'dates' ? (cv.experiences.some(reversed) ? 'experience' : 'education')
+      : issue === 'sideOverflow' ? 'design'
+      : cvIsSample ? 'profile'
+      : 'you';
+    goTo(STEPS.indexOf(target));
+  };
   const docProp = isLetter ? ('letter' as const) : undefined;
 
   const switchDoc = (next: 'cv' | 'letter') => {
@@ -404,6 +426,7 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
   return (
     <div className="min-h-screen bg-slate-100 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
       <Header interfaceLang={interfaceLang} onLanguageChange={setInterfaceLang} />
+      {cvPages.measurer}
 
       <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] xl:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
         {/* Form */}
@@ -573,6 +596,17 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
               </p>
             )}
 
+            {(cvPages.pages > 1 || cvPages.sideOverflow) && (
+              <p role="status" className="mt-8 rounded-lg border border-ocre-300 bg-ocre-50 dark:bg-slate-800 dark:border-slate-700 px-4 py-3 text-sm leading-relaxed text-slate-800 dark:text-slate-100">
+                {cvPages.pages > 1 && (
+                  <>
+                    <span className="font-bold">{check.pages(cvPages.pages)}.</span> {check.shorten}
+                  </>
+                )}
+                {cvPages.sideOverflow && <span className="block">{check.issues.sideOverflow}</span>}
+              </p>
+            )}
+
             {/* Step navigation */}
             <div className="mt-10 flex items-center gap-3">
               {step > 0 && (
@@ -596,7 +630,7 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
                 </button>
               ) : (
                 <div className="w-full max-w-[260px] hidden lg:block">
-                  <DownloadButton brandKit={brandKit} activeTemplate="cv" interfaceLang={interfaceLang} compact doc={docProp} />
+                  <DownloadButton brandKit={brandKit} activeTemplate="cv" interfaceLang={interfaceLang} compact doc={docProp} sideOverflow={cvPages.sideOverflow} onFix={fixIssue} />
                 </div>
               )}
             </div>
@@ -628,14 +662,14 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
         <aside className="hidden lg:block" aria-label={c.livePreview}>
           <div className="sticky top-16 h-[calc(100vh-4rem)] flex flex-col px-10 xl:px-14 py-8">
             <div className="flex items-center justify-between gap-4 mb-5 max-w-[560px] w-full mx-auto">
-              <p className="text-sm text-slate-600 dark:text-slate-400">{c.livePreview}</p>
+              <p className="text-sm text-slate-600 dark:text-slate-400">{c.livePreview}{pageLabel}</p>
               <div className="w-[220px]">
-                <DownloadButton brandKit={brandKit} activeTemplate="cv" interfaceLang={interfaceLang} compact doc={docProp} />
+                <DownloadButton brandKit={brandKit} activeTemplate="cv" interfaceLang={interfaceLang} compact doc={docProp} sideOverflow={cvPages.sideOverflow} onFix={fixIssue} />
               </div>
             </div>
-            <div className="flex-1 min-h-0 flex justify-center">
-              {/* Width follows the available height so the whole page stays visible. */}
-              <div className="h-full aspect-[793/1123] max-w-full">
+            <div className="flex-1 min-h-0 flex justify-center overflow-y-auto" style={{ containerType: 'size' }}>
+              {/* Width follows the available height so a whole page stays visible; longer CVs scroll here. */}
+              <div className="max-w-full shrink-0 h-fit" style={{ width: 'min(100%, calc(100cqh * 793 / 1123))' }}>
                 <div className="shadow-[0_1px_2px_rgba(27,29,33,0.08),0_12px_32px_-12px_rgba(27,29,33,0.25)] bg-white">{sheet}</div>
               </div>
             </div>
@@ -654,7 +688,7 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
           {c.preview}
         </button>
         <div className="flex-1 min-w-0">
-          <DownloadButton brandKit={brandKit} activeTemplate="cv" interfaceLang={interfaceLang} compact doc={docProp} />
+          <DownloadButton brandKit={brandKit} activeTemplate="cv" interfaceLang={interfaceLang} compact doc={docProp} sideOverflow={cvPages.sideOverflow} onFix={fixIssue} />
         </div>
       </div>
 
@@ -662,7 +696,7 @@ export function CvStudio({ initialLang, title }: { initialLang: InterfaceLang; t
       {previewOpen && (
         <div role="dialog" aria-modal="true" aria-label={c.livePreview} className="lg:hidden fixed inset-0 z-50 bg-slate-100 dark:bg-slate-950 overflow-y-auto">
           <div className="sticky top-0 z-10 flex items-center justify-between px-4 h-14 bg-slate-100/95 dark:bg-slate-950/95 border-b border-slate-200 dark:border-slate-800">
-            <p className="font-bold text-sm">{c.livePreview}</p>
+            <p className="font-bold text-sm">{c.livePreview}{pageLabel}</p>
             <button
               type="button"
               autoFocus

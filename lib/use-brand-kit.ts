@@ -39,7 +39,6 @@ const STORAGE_KEY = 'margecv_brand_kit_v3';
 const TEMPLATE_KEY = 'margecv_template_id_v3';
 const INTERFACE_LANG_KEY = 'margecv_ui_lang_v3';
 const STYLE_KEY = 'margecv_design_style_v2';
-const PRO_TOKEN_KEY = 'margecv_pro_token_v1';
 
 // Elegant default sample logo (Vector SVG Data URL base64) so new users immediately see a gorgeous branded preview
 const SAMPLE_SVG_RAW = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
@@ -263,6 +262,11 @@ export function useBrandKit(initialLang?: InterfaceLang, initialTemplate?: Templ
         const savedBrand = localStorage.getItem(STORAGE_KEY);
         if (savedBrand) {
           const parsed = JSON.parse(savedBrand);
+          // Older saves held a free-text month and year ("Current Month", "2026").
+          if (parsed.monthlyCalendarContent) {
+            delete parsed.monthlyCalendarContent.monthName;
+            delete parsed.monthlyCalendarContent.year;
+          }
           const isUrlLocaleSpecified = Boolean(initialLang && supportedLangs.includes(initialLang));
           const docLang: DocumentLang = isUrlLocaleSpecified
             ? (initialLang as DocumentLang)
@@ -300,46 +304,6 @@ export function useBrandKit(initialLang?: InterfaceLang, initialTemplate?: Templ
             letterContent: getDefaultLetterContent(resolvedUiLang as DocumentLang),
             cardContent: getDefaultCardContent(resolvedUiLang as DocumentLang),
           }));
-        }
-
-        // Server-Side Pro Subscription Entitlement Verification
-        const urlParams = new URLSearchParams(window.location.search);
-        const sessionId = urlParams.get('transaction_id') || urlParams.get('session_id');
-        const storedToken = localStorage.getItem(PRO_TOKEN_KEY);
-
-        if (sessionId || storedToken) {
-          fetch('/api/subscription/verify', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ transactionId: sessionId, token: storedToken }),
-          })
-            .then(async (res) => ({ status: res.status, data: await res.json().catch(() => ({})) }))
-            .then(({ status, data }) => {
-              if (data.verified && data.token) {
-                localStorage.setItem(PRO_TOKEN_KEY, data.token);
-                setBrandKit((prev) => ({
-                  ...prev,
-                  isPro: true,
-                  removeWatermark: true,
-                }));
-                if (sessionId) {
-                  const cleanUrl = window.location.pathname;
-                  window.history.replaceState({}, '', cleanUrl);
-                }
-              } else if (status === 401) {
-                // Only drop the token when the server explicitly rejects it,
-                // not on a transient 5xx / network error.
-                localStorage.removeItem(PRO_TOKEN_KEY);
-                setBrandKit((prev) => ({
-                  ...prev,
-                  isPro: false,
-                  removeWatermark: false,
-                }));
-              }
-            })
-            .catch((err) => {
-              console.warn('Subscription verification check failed', err);
-            });
         }
       }
     } catch (e) {
@@ -493,25 +457,6 @@ export function useBrandKit(initialLang?: InterfaceLang, initialTemplate?: Templ
     [brandKit.documentLang, updateBrandKit]
   );
 
-  const restoreProSubscription = useCallback(async (email: string) => {
-    try {
-      const res = await fetch('/api/subscription/restore', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email }),
-      });
-      const data = await res.json();
-      if (data.success && data.token) {
-        localStorage.setItem(PRO_TOKEN_KEY, data.token);
-        updateBrandKit({ isPro: true, removeWatermark: true });
-        return { success: true, message: data.message };
-      }
-      return { success: false, error: data.error || 'No active subscription found.' };
-    } catch (err: any) {
-      return { success: false, error: err.message || 'Restoration request failed.' };
-    }
-  }, [updateBrandKit]);
-
   return {
     brandKit,
     updateBrandKit,
@@ -525,6 +470,5 @@ export function useBrandKit(initialLang?: InterfaceLang, initialTemplate?: Templ
     setUploadedLogo,
     resetLogo,
     resetSection,
-    restoreProSubscription,
   };
 }

@@ -12,6 +12,7 @@
 
 ## Pricing
 Free. No account, no subscription, no credit card.
+CVs and cover letters carry no watermark. Printable planners carry a small "Made with margecv.com" credit and a QR code.
 
 ## Privacy
 CV details and photos stay in the browser and are not sent to MargeCV's servers.

@@ -376,7 +376,7 @@ export default async function TemplateLandingPage({ params }: Props) {
                 </p>
               </div>
               <Link
-                href={`/${lang}`}
+                href={`/${lang}#tools`}
                 className="inline-flex items-center space-x-1 text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline"
               >
                 <span>{chrome.viewAll}</span>

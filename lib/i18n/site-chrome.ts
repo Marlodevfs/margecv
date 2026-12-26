@@ -23,7 +23,6 @@ export interface SiteChromeStrings {
   footer: {
     product: string;
     templates: string;
-    pricing: string;
     legal: string;
     legalNotice: string;
     privacy: string;
@@ -59,7 +58,6 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
     footer: {
       product: 'Product',
       templates: 'Templates',
-      pricing: 'Pricing',
       legal: 'Legal',
       legalNotice: 'Legal notice',
       privacy: 'Privacy policy',
@@ -104,7 +102,6 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
     footer: {
       product: 'Produit',
       templates: 'Modèles',
-      pricing: 'Tarifs',
       legal: 'Légal',
       legalNotice: 'Mentions légales',
       privacy: 'Confidentialité',
@@ -149,7 +146,6 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
     footer: {
       product: 'Produkt',
       templates: 'Vorlagen',
-      pricing: 'Preise',
       legal: 'Rechtliches',
       legalNotice: 'Impressum',
       privacy: 'Datenschutz',
@@ -194,7 +190,6 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
     footer: {
       product: 'Producto',
       templates: 'Plantillas',
-      pricing: 'Precios',
       legal: 'Legal',
       legalNotice: 'Aviso legal',
       privacy: 'Privacidad',
@@ -239,7 +234,6 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
     footer: {
       product: 'Prodotto',
       templates: 'Modelli',
-      pricing: 'Prezzi',
       legal: 'Note legali',
       legalNotice: 'Note legali',
       privacy: 'Privacy',
@@ -284,7 +278,6 @@ export const SITE_CHROME: Record<InterfaceLang, SiteChromeStrings> = {
     footer: {
       product: 'Produto',
       templates: 'Modelos',
-      pricing: 'Preços',
       legal: 'Legal',
       legalNotice: 'Aviso legal',
       privacy: 'Privacidade',

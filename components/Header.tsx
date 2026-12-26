@@ -11,7 +11,6 @@ import { LogoMark } from '@/components/LogoMark';
 interface HeaderProps {
   interfaceLang: InterfaceLang;
   onLanguageChange: (lang: InterfaceLang) => void;
-  onOpenProModal?: () => void;
 }
 
 const NAV: Record<InterfaceLang, { cv: string; tools: string }> = {
@@ -26,7 +25,6 @@ const NAV: Record<InterfaceLang, { cv: string; tools: string }> = {
 export const Header: React.FC<HeaderProps> = ({
   interfaceLang,
   onLanguageChange,
-  onOpenProModal,
 }) => {
   const t = UI_TRANSLATIONS[interfaceLang] || UI_TRANSLATIONS.en;
   const [isDark, setIsDark] = useState(false);
@@ -128,7 +126,7 @@ export const Header: React.FC<HeaderProps> = ({
           </Link>
         </nav>
 
-        {/* Actions Right: Language Switcher, Dark Mode, Pro Button */}
+        {/* Actions Right: Language Switcher, Dark Mode */}
         <div className="flex items-center space-x-2.5">
           {/* Crawlable Language Switcher Dropdown */}
           <div className="relative" ref={langMenuRef}>
@@ -181,18 +179,6 @@ export const Header: React.FC<HeaderProps> = ({
           >
             {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
           </button>
-
-          {/* Pro Button */}
-          {onOpenProModal && process.env.NEXT_PUBLIC_PRO_ENABLED === '1' && (
-            <button
-              type="button"
-              onClick={onOpenProModal}
-              className="flex items-center space-x-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 border border-amber-300/80 dark:border-amber-700/60 hover:bg-amber-100 dark:hover:bg-amber-900/40 transition-colors shadow-2xs"
-            >
-              <Sparkles className="w-3 h-3 text-amber-600 dark:text-amber-400" />
-              <span>{t.proBadge}</span>
-            </button>
-          )}
         </div>
       </div>
     </header>

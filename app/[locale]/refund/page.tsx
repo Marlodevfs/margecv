@@ -34,48 +34,28 @@ export default async function RefundPage({ params }: Props) {
   const sections: LegalSection[] = fr
     ? [
         {
-          title: 'Remboursement sous 14 jours',
+          title: 'Rien à rembourser aujourd’hui',
           body: [
-            'Si l’offre Pro ne vous convient pas, vous pouvez demander un remboursement intégral dans les 14 jours suivant votre premier paiement, sans avoir à vous justifier.',
-            'Cela vaut aussi pour le premier paiement d’un abonnement annuel.',
+            'MargeCV est gratuit : aucun paiement ni abonnement n’est proposé sur le site.',
+            'Si une option payante arrive un jour, ce sera un paiement unique, jamais un abonnement, et ses conditions de remboursement seront affichées ici et avant l’achat.',
           ],
         },
         {
-          title: 'Après 14 jours',
-          body: [
-            'Les périodes déjà commencées ne sont pas remboursées. Vous pouvez résilier à tout moment pour qu’aucun nouveau paiement ne soit prélevé ; votre accès Pro reste actif jusqu’à la fin de la période payée.',
-            'En cas de double paiement ou d’erreur de facturation, nous remboursons toujours, quel que soit le délai.',
-          ],
-        },
-        {
-          title: 'Comment demander un remboursement',
-          body: [
-            `Écrivez-nous à ${email} avec l’email utilisé pour payer, ou contactez directement Paddle via paddle.net (lien présent dans votre reçu).`,
-            'Les remboursements sont traités par Paddle, notre revendeur officiel, sur le moyen de paiement utilisé. Le délai d’apparition sur votre compte dépend de votre banque (généralement 5 à 10 jours ouvrés).',
-          ],
+          title: 'Une question ?',
+          body: [`Écrivez-nous à ${email}.`],
         },
       ]
     : [
         {
-          title: '14-day refund',
+          title: 'Nothing to refund today',
           body: [
-            'If Pro is not right for you, you can request a full refund within 14 days of your first payment, no questions asked.',
-            'This also applies to the first payment of a yearly subscription.',
+            'MargeCV is free: no payment and no subscription is offered on the site.',
+            'If a paid option arrives one day, it will be a one-time payment, never a subscription, and its refund terms will be shown here and before you buy.',
           ],
         },
         {
-          title: 'After 14 days',
-          body: [
-            'Periods already started are not refunded. You can cancel at any time so that no further payment is taken; Pro stays active until the end of the paid period.',
-            'Duplicate charges or billing errors are always refunded, whatever the delay.',
-          ],
-        },
-        {
-          title: 'How to request a refund',
-          body: [
-            `Email ${email} with the address you used to pay, or contact Paddle directly via paddle.net (linked in your receipt).`,
-            'Refunds are processed by Paddle, our reseller, to the original payment method. How long it takes to appear depends on your bank (usually 5 to 10 business days).',
-          ],
+          title: 'Any question?',
+          body: [`Write to us at ${email}.`],
         },
       ];
 
@@ -83,7 +63,7 @@ export default async function RefundPage({ params }: Props) {
     <LegalPage
       lang={locale}
       title={fr ? 'Politique de remboursement' : 'Refund policy'}
-      updated={fr ? 'Dernière mise à jour : novembre 2026' : 'Last updated: November 2026'}
+      updated={fr ? 'Dernière mise à jour : décembre 2026' : 'Last updated: December 2026'}
       backLabel={fr ? 'Retour à l’éditeur' : 'Back to the editor'}
       sections={sections}
     />

@@ -50,7 +50,6 @@ export const VectorCvPDF: React.FC<VectorCvPDFProps> = ({ brandKit }) => {
       fontSize: 8.8,
       fontWeight: 'bold',
       textTransform: 'uppercase',
-      letterSpacing: 1,
       marginTop: 14,
       marginBottom: 5,
       paddingBottom: 3,
@@ -68,7 +67,6 @@ export const VectorCvPDF: React.FC<VectorCvPDFProps> = ({ brandKit }) => {
       fontSize: 10.3,
       fontWeight: 'bold',
       textTransform: 'uppercase',
-      letterSpacing: 1,
       color: accent,
       marginTop: 16,
       marginBottom: 6,
@@ -97,34 +95,43 @@ export const VectorCvPDF: React.FC<VectorCvPDFProps> = ({ brandKit }) => {
   const education = cv.education.filter((e) => e.degree || e.school);
   const languages = cv.languages.filter((x) => x.name);
 
+  // Break rules, mirrored by the preview (components/templates/CvTemplate.tsx, data-atom):
+  // a job may continue on the next page, but its heading never stays alone at the bottom.
   const experienceBlock = experiences.length > 0 && (
     <View>
-      <Text style={s.sectionTitle}>{t.experience}</Text>
-      {experiences.map((e, i) => (
-        <View key={i} style={s.item} wrap={false}>
-          <View style={s.itemHead}>
-            <Text style={s.itemTitle}>{e.role}</Text>
-            <Text style={s.itemPeriod}>{cvPeriod(e.start, e.end)}</Text>
+      {experiences.map((e, i) => {
+        const [first, ...rest] = cvLines(e.details);
+        const bullet = (line: string, key?: number) => (
+          <View key={key} style={s.bulletRow} wrap={false}>
+            <Text style={s.bulletDot}>•</Text>
+            <Text style={s.bulletText}>{line}</Text>
           </View>
-          {(e.company || e.location) && (
-            <Text style={s.itemSub}>{[e.company, e.location].filter(Boolean).join(' · ')}</Text>
-          )}
-          {cvLines(e.details).map((line, j) => (
-            <View key={j} style={s.bulletRow}>
-              <Text style={s.bulletDot}>•</Text>
-              <Text style={s.bulletText}>{line}</Text>
+        );
+        return (
+          <View key={i} style={s.item}>
+            <View wrap={false}>
+              {i === 0 && <Text style={s.sectionTitle}>{t.experience}</Text>}
+              <View style={s.itemHead}>
+                <Text style={s.itemTitle}>{e.role}</Text>
+                <Text style={s.itemPeriod}>{cvPeriod(e.start, e.end)}</Text>
+              </View>
+              {(e.company || e.location) && (
+                <Text style={s.itemSub}>{[e.company, e.location].filter(Boolean).join(' · ')}</Text>
+              )}
+              {first ? bullet(first) : null}
             </View>
-          ))}
-        </View>
-      ))}
+            {rest.map((line, j) => bullet(line, j))}
+          </View>
+        );
+      })}
     </View>
   );
 
   const educationBlock = education.length > 0 && (
     <View>
-      <Text style={s.sectionTitle}>{t.education}</Text>
       {education.map((e, i) => (
         <View key={i} style={s.item} wrap={false}>
+          {i === 0 && <Text style={s.sectionTitle}>{t.education}</Text>}
           <View style={s.itemHead}>
             <Text style={s.itemTitle}>{e.degree}</Text>
             <Text style={s.itemPeriod}>{cvPeriod(e.start, e.end)}</Text>

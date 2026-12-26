@@ -79,12 +79,6 @@ async function run() {
     await mobilePage.screenshot({ path: mobilePath });
     console.log(`📸 Saved mobile screenshot to ${mobilePath}`);
 
-    // 4. Pricing Page
-    const pricingPage = await desktopContext.newPage();
-    await pricingPage.goto('http://localhost:3009/pricing', { waitUntil: 'networkidle' });
-    const pricingPath = path.join(artifactDir, 'phase-final-pricing.png');
-    await pricingPage.screenshot({ path: pricingPath });
-    console.log(`📸 Saved pricing screenshot to ${pricingPath}`);
 
     await browser.close();
     console.log('🎉 Full browser verification finished successfully!');

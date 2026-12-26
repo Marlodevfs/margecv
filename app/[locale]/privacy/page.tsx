@@ -61,12 +61,6 @@ export default async function PrivacyPage({ params }: Props) {
           ],
         },
         {
-          title: 'Abonnement Pro',
-          body: [
-            'Si vous souscrivez à l’offre Pro, le paiement est traité par Paddle (Paddle.com Market Ltd), qui agit comme revendeur officiel et gère la facturation et la TVA. Nous ne voyons jamais vos données bancaires ; nous recevons uniquement votre email de facturation et le statut de votre abonnement, afin d’activer votre accès Pro.',
-          ],
-        },
-        {
           title: 'Vos droits',
           body: [
             `Conformément au RGPD et à la loi suisse sur la protection des données, vous pouvez demander l’accès, la rectification ou la suppression des données vous concernant en écrivant à ${email}. Vous pouvez aussi déposer une réclamation auprès de la CNIL.`,
@@ -100,12 +94,6 @@ export default async function PrivacyPage({ params }: Props) {
           ],
         },
         {
-          title: 'Pro subscription',
-          body: [
-            'If you subscribe to Pro, payment is handled by Paddle (Paddle.com Market Ltd), which acts as reseller and merchant of record and handles invoicing and VAT. We never see your card details; we only receive your billing email and subscription status to activate your Pro access.',
-          ],
-        },
-        {
           title: 'Your rights',
           body: [
             `Under the GDPR and the Swiss Data Protection Act, you can request access to, correction or deletion of your data by writing to ${email}. You may also lodge a complaint with your data protection authority.`,
@@ -117,7 +105,7 @@ export default async function PrivacyPage({ params }: Props) {
     <LegalPage
       lang={locale}
       title={fr ? 'Politique de confidentialité' : 'Privacy policy'}
-      updated={fr ? 'Dernière mise à jour : novembre 2026' : 'Last updated: November 2026'}
+      updated={fr ? 'Dernière mise à jour : décembre 2026' : 'Last updated: December 2026'}
       backLabel={fr ? 'Retour à l’éditeur' : 'Back to the editor'}
       sections={sections}
     />

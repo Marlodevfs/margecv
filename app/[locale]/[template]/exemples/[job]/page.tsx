@@ -8,7 +8,6 @@ import { SiteFooter } from '@/components/SiteFooter';
 import { CvSheet } from '@/components/home/LiveCvHero';
 import { CV_EXAMPLES_FR, exampleH1, exampleLabel, getCvExample } from '@/lib/cv-examples/fr';
 import { cvKit } from '@/lib/cv-examples/kit';
-import { SwissPackTeaser } from '@/components/cv/SwissPackTeaser';
 import { CV_GUIDES_FR } from '@/lib/cv-guides/fr';
 import { enSlugForFr } from '@/lib/cv-examples/en';
 import { getLetterExample } from '@/lib/letter-examples/fr';
@@ -149,8 +148,6 @@ export default async function CvExamplePage({ params }: Props) {
               ))}
             </dl>
           </section>
-
-          {ex.slug === 'frontalier-suisse' && <SwissPackTeaser startHref={startHref} />}
 
           <section className="rounded-xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8">
             <h2 className="font-display text-2xl font-semibold text-slate-900 dark:text-white">Et la lettre de motivation ?</h2>

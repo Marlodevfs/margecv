@@ -4,6 +4,7 @@ import { BrandKit, DocumentLang, MonthlyCalendarCustomContent } from '@/types';
 import { MinimalPDFDocFrame } from './minimal/MinimalPDFDocFrame';
 import { getDefaultMonthlyCalendarContent } from '@/lib/use-brand-kit';
 import { getLocalizedWeekdays } from '@/lib/i18n/intl-helpers';
+import { monthGrid, monthTitles, resolveMonth } from '@/lib/month-grid';
 import { CATALOG_LABELS } from '@/lib/i18n/catalog-labels';
 
 interface VectorMonthlyCalendarPDFProps {
@@ -187,14 +188,8 @@ export const VectorMonthlyCalendarPDF: React.FC<VectorMonthlyCalendarPDFProps> =
     },
   });
 
-  // 5 rows of 7 days
-  const rows = [
-    [1, 2, 3, 4, 5, 6, 7],
-    [8, 9, 10, 11, 12, 13, 14],
-    [15, 16, 17, 18, 19, 20, 21],
-    [22, 23, 24, 25, 26, 27, 28],
-    [29, 30, 31, 0, 0, 0, 0],
-  ];
+  const { month, year } = resolveMonth(content);
+  const rows = monthGrid(year, month, brandKit.weekStart || 'monday');
 
   return (
     <MinimalPDFDocFrame
@@ -203,8 +198,8 @@ export const VectorMonthlyCalendarPDF: React.FC<VectorMonthlyCalendarPDFProps> =
       footerCategoryText={labels.footerCategory}
       metadataRight={
         <View style={styles.metadataRight}>
-          <Text style={styles.monthNameText}>{content.monthName}</Text>
-          <Text style={styles.yearText}>{content.year}</Text>
+          <Text style={styles.monthNameText}>{monthTitles(docLang)[month]}</Text>
+          <Text style={styles.yearText}>{year}</Text>
         </View>
       }
     >
@@ -254,7 +249,7 @@ export const VectorMonthlyCalendarPDF: React.FC<VectorMonthlyCalendarPDFProps> =
             ))}
 
             <View style={styles.datesSection}>
-              <Text style={styles.datesTitle}>{labels.notesTitle}</Text>
+              <Text style={styles.datesTitle}>{labels.datesTitle}</Text>
               {Array.from({ length: 4 }, (_, i) => (
                 <View key={i} style={styles.dateLineItem}>
                   <Text style={styles.datePrefix}>__/</Text>

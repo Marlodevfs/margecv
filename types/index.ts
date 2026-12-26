@@ -71,8 +71,10 @@ export interface WeeklyPlannerCustomContent {
 
 export interface MonthlyCalendarCustomContent {
   title: string;
-  monthName: string;
-  year: string;
+  /** 0 = January. Not set: the current month. */
+  month?: number;
+  /** Not set: the current year. */
+  fullYear?: number;
   goals: [string, string, string];
   notes: string;
 }

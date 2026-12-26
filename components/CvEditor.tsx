@@ -11,6 +11,8 @@ import {
   InterfaceLang,
 } from '@/types';
 import { getDefaultCvContent } from '@/lib/use-brand-kit';
+import { datesReversed } from '@/lib/cv-check';
+import { CV_CHECK } from '@/lib/i18n/cv-check';
 
 export type CvSection = 'layout' | 'identity' | 'summary' | 'experience' | 'education' | 'skills';
 
@@ -335,7 +337,7 @@ const STYLES = {
   },
   roomy: {
     input:
-      'mt-1.5 w-full h-11 px-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-[15px] font-normal text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:border-ink-600 focus:ring-2 focus:ring-ink-100 dark:focus:ring-ink-900',
+      'mt-1.5 w-full h-11 px-3 rounded-lg border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 text-base sm:text-[15px] font-normal text-slate-900 dark:text-slate-100 placeholder:text-slate-400 focus:outline-none focus:border-ink-600 focus:ring-2 focus:ring-ink-100 dark:focus:ring-ink-900',
     label: 'block text-sm font-bold text-slate-700 dark:text-slate-200',
     sectionTitle: 'font-display text-xl font-semibold text-slate-900 dark:text-white',
     card: 'p-4 sm:p-5 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 space-y-4',
@@ -468,6 +470,13 @@ export const CvEditor: React.FC<CvEditorProps> = ({
     </label>
   );
 
+  const dateHint = (x: { start: string; end: string }) =>
+    datesReversed(x.start, x.end) ? (
+      <p role="status" className={`${hint} font-bold text-amber-700 dark:text-amber-400`}>
+        {(CV_CHECK[interfaceLang] || CV_CHECK.en).dateHint}
+      </p>
+    ) : null;
+
   const addButton = (text: string, onClick: () => void) => (
     <button type="button" onClick={onClick} className={addBtn}>
       <Plus className={icon} />
@@ -592,6 +601,7 @@ export const CvEditor: React.FC<CvEditorProps> = ({
                   <label className={label}>{l.end}<input value={exp.end} onChange={(e) => setExp(idx, { end: e.target.value })} className={input} /></label>
                 </div>
               </div>
+              {dateHint(exp)}
               <label className={label}>
                 {l.details} <span className={roomy ? 'font-normal text-slate-500' : 'italic'}>({l.detailsHint})</span>
                 <textarea
@@ -630,6 +640,7 @@ export const CvEditor: React.FC<CvEditorProps> = ({
                 <label className={label}>{l.start}<input value={ed.start} onChange={(e) => setEdu(idx, { start: e.target.value })} className={input} /></label>
                 <label className={label}>{l.end}<input value={ed.end} onChange={(e) => setEdu(idx, { end: e.target.value })} className={input} /></label>
               </div>
+              {dateHint(ed)}
               <label className={label}>
                 {l.details}
                 <input value={ed.details} onChange={(e) => setEdu(idx, { details: e.target.value })} className={input} />

@@ -62,10 +62,6 @@ export interface UIStrings {
   mobileCloseButton: string;
   toggleTheme: string;
 
-  // Pro Banner / White-label
-  whiteLabelPro: string;
-  proBadge: string;
-  removeFooterWatermark: string;
 
   // Landing Page Sections
   howItWorksTitle: string;
@@ -85,15 +81,6 @@ export interface UIStrings {
   privacyPoint1: string;
   privacyPoint2: string;
   privacyPoint3: string;
-
-  pricingTitle: string;
-  pricingSubtitle: string;
-  freeTierTitle: string;
-  freeTierPrice: string;
-  freeTierDesc: string;
-  proTierTitle: string;
-  proTierPrice: string;
-  proTierDesc: string;
 
   footerPrivacy: string;
   footerTerms: string;
@@ -159,10 +146,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     mobileCloseButton: 'View Live Preview',
     toggleTheme: 'Toggle dark / light mode',
 
-    whiteLabelPro: 'Pro White-Label',
-    proBadge: 'PRO',
-    removeFooterWatermark: 'Remove "Made with MargeCV" watermark & footer',
-
     howItWorksTitle: 'How MargeCV Works',
     howItWorksSubtitle: 'From raw generic files to branded, high-conversion PDFs in under 120 seconds.',
     step1Title: '1. Drop your logo',
@@ -180,15 +163,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     privacyPoint1: 'Zero Server Uploads: All rendering happens locally in your browser memory.',
     privacyPoint2: 'No Tracking Cookies: We collect zero invasive telemetry or client data.',
     privacyPoint3: 'Offline Capable: Once loaded, generate documents even without an active internet connection.',
-
-    pricingTitle: 'Simple, Transparent Pricing',
-    pricingSubtitle: 'Free forever for standard use. Upgrade only if you want full white-label branding.',
-    freeTierTitle: 'Free Forever',
-    freeTierPrice: '$0',
-    freeTierDesc: 'Everything you need to send professional, branded documents to your clients.',
-    proTierTitle: 'Pro White-Label',
-    proTierPrice: '$5 / mo',
-    proTierDesc: 'For established agencies and coaches who demand 100% white-label documents.',
 
     footerPrivacy: 'Privacy Policy',
     footerTerms: 'Terms of Service',
@@ -252,10 +226,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     mobileCloseButton: 'Voir l\'aperçu',
     toggleTheme: 'Basculer le mode sombre / clair',
 
-    whiteLabelPro: 'Pro White-Label',
-    proBadge: 'PRO',
-    removeFooterWatermark: 'Supprimer la mention discrète "Made with MargeCV"',
-
     howItWorksTitle: 'Comment fonctionne MargeCV',
     howItWorksSubtitle: 'Passez d\'un fichier générique à un PDF brandé de prestige en moins de 120 secondes.',
     step1Title: '1. Déposez votre logo',
@@ -273,15 +243,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     privacyPoint1: 'Zéro transfert serveur : Tout le rendu est calculé localement dans votre navigateur.',
     privacyPoint2: 'Aucun cookie espion : Pas de traceurs intrusifs ni revente de données.',
     privacyPoint3: 'Fonctionne hors-ligne : Une fois la page chargée, vous pouvez créer vos PDFs sans réseau.',
-
-    pricingTitle: 'Tarifs simples et transparents',
-    pricingSubtitle: 'Gratuit pour l\'essentiel. Passez à Pro uniquement pour le label blanc complet.',
-    freeTierTitle: 'Gratuit à vie',
-    freeTierPrice: '0 €',
-    freeTierDesc: 'Tout ce dont vous avez besoin pour envoyer des PDFs impeccables à vos clients.',
-    proTierTitle: 'Pro White-Label',
-    proTierPrice: '5 € / mois',
-    proTierDesc: 'Pour les coachs et agences qui exigent une marque 100% blanche sans mention MargeCV.',
 
     footerPrivacy: 'Politique de confidentialité',
     footerTerms: 'Conditions d\'utilisation',
@@ -345,10 +306,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     mobileCloseButton: 'Ver vista previa',
     toggleTheme: 'Alternar modo oscuro / claro',
 
-    whiteLabelPro: 'Pro Marca Blanca',
-    proBadge: 'PRO',
-    removeFooterWatermark: 'Eliminar pie de página y marca "Made with MargeCV"',
-
     howItWorksTitle: 'Cómo funciona MargeCV',
     howItWorksSubtitle: 'Convierte archivos genéricos en PDFs de alto impacto en menos de 2 minutos.',
     step1Title: '1. Sube tu logotipo',
@@ -366,15 +323,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     privacyPoint1: 'Procesamiento local: Toda la generación de PDF ocurre en tu navegador.',
     privacyPoint2: 'Sin cookies espía: Cero recolección de telemetría invasiva.',
     privacyPoint3: 'Funciona offline: Puedes generar documentos sin conexión una vez cargada la web.',
-
-    pricingTitle: 'Precios claros y sin sorpresas',
-    pricingSubtitle: 'Gratis para uso habitual. Actualiza a Pro solo si requieres marca blanca total.',
-    freeTierTitle: 'Gratis para siempre',
-    freeTierPrice: '0 €',
-    freeTierDesc: 'Todo lo necesario para enviar documentos de prestigio a tus clientes.',
-    proTierTitle: 'Pro Marca Blanca',
-    proTierPrice: '5 € / mes',
-    proTierDesc: 'Para consultores y agencias que exigen total marca blanca sin créditos externos.',
 
     footerPrivacy: 'Política de privacidad',
     footerTerms: 'Términos de servicio',
@@ -438,10 +386,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     mobileCloseButton: 'Vorschau ansehen',
     toggleTheme: 'Dunkel- / Hellmodus umschalten',
 
-    whiteLabelPro: 'Pro White-Label',
-    proBadge: 'PRO',
-    removeFooterWatermark: 'Wasserzeichen & MargeCV-Fußzeile entfernen',
-
     howItWorksTitle: 'So funktioniert MargeCV',
     howItWorksSubtitle: 'Von einfachen Dokumenten zu hochwertigen Marken-PDFs in unter 120 Sekunden.',
     step1Title: '1. Logo hochladen',
@@ -459,15 +403,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     privacyPoint1: 'Kein Server-Upload: Das Rendern geschieht ausschließlich in Ihrem Browser.',
     privacyPoint2: 'Keine Tracking-Cookies: Wir erfassen keinerlei persönliche Telemetrie.',
     privacyPoint3: 'Offline-Fähig: Dokumente können auch ohne aktive Verbindung generiert werden.',
-
-    pricingTitle: 'Einfache & transparente Preise',
-    pricingSubtitle: 'Dauerhaft kostenlos für reguläre Nutzung. Upgrade nur für White-Label.',
-    freeTierTitle: 'Dauerhaft Kostenlos',
-    freeTierPrice: '0 €',
-    freeTierDesc: 'Alles, was Sie für professionelle Dokumente an Kunden benötigen.',
-    proTierTitle: 'Pro White-Label',
-    proTierPrice: '5 € / Monat',
-    proTierDesc: 'Für Agenturen und Berater, die 100% White-Label ohne Fremdlogos verlangen.',
 
     footerPrivacy: 'Datenschutz',
     footerTerms: 'Nutzungsbedingungen',
@@ -531,10 +466,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     mobileCloseButton: 'Ver Pré-visualização',
     toggleTheme: 'Alternar modo escuro / claro',
 
-    whiteLabelPro: 'Pro Marca Branca',
-    proBadge: 'PRO',
-    removeFooterWatermark: 'Remover rodapé "Made with MargeCV"',
-
     howItWorksTitle: 'Como funciona o MargeCV',
     howItWorksSubtitle: 'Transforme modelos comuns em PDFs de excelência em menos de 120 segundos.',
     step1Title: '1. Arraste o seu logotipo',
@@ -552,15 +483,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     privacyPoint1: 'Zero envio para servidores: O processamento ocorre 100% no seu dispositivo.',
     privacyPoint2: 'Sem cookies invasivos: Não recolhemos nem partilhamos telemetria pessoal.',
     privacyPoint3: 'Trabalho offline: Gere documentos mesmo quando estiver sem internet.',
-
-    pricingTitle: 'Preços transparentes',
-    pricingSubtitle: 'Gratuito para utilização habitual. Atualize apenas se desejar marca branca total.',
-    freeTierTitle: 'Gratuito para Sempre',
-    freeTierPrice: '0 €',
-    freeTierDesc: 'Tudo o que necessita para entregar PDFs de excelência aos seus clientes.',
-    proTierTitle: 'Pro Marca Branca',
-    proTierPrice: '5 € / mês',
-    proTierDesc: 'Para consultores e agências que exigem personalização integral sem marcas externas.',
 
     footerPrivacy: 'Política de Privacidade',
     footerTerms: 'Termos de Utilização',
@@ -624,10 +546,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     mobileCloseButton: 'Vedi Anteprima',
     toggleTheme: 'Attiva/disattiva modalità scura / chiara',
 
-    whiteLabelPro: 'Pro White-Label',
-    proBadge: 'PRO',
-    removeFooterWatermark: 'Rimuovi watermark e dicitura "Made with MargeCV"',
-
     howItWorksTitle: 'Come funziona MargeCV',
     howItWorksSubtitle: 'Trasforma documenti generici in PDF esclusivi in meno di 120 secondi.',
     step1Title: '1. Carica il tuo logo',
@@ -645,15 +563,6 @@ export const UI_TRANSLATIONS: Record<InterfaceLang, UIStrings> = {
     privacyPoint1: 'Zero caricamento su server: Il rendering avviene interamente nel tuo browser.',
     privacyPoint2: 'Nessun cookie di tracciamento: Rispettiamo la tua privacy al 100%.',
     privacyPoint3: 'Funziona anche offline: Crea e scarica documenti anche senza connessione.',
-
-    pricingTitle: 'Prezzi semplici e trasparenti',
-    pricingSubtitle: 'Gratuito per sempre per l\'uso standard. Passa a Pro solo per il white-label completo.',
-    freeTierTitle: 'Gratis per Sempre',
-    freeTierPrice: '0 €',
-    freeTierDesc: 'Tutto ciò che serve per inviare documenti professionali ai tuoi clienti.',
-    proTierTitle: 'Pro White-Label',
-    proTierPrice: '5 € / mese',
-    proTierDesc: 'Per professionisti e studi che desiderano documenti al 100% senza loghi di terze parti.',
 
     footerPrivacy: 'Informativa sulla privacy',
     footerTerms: 'Termini di servizio',

@@ -139,7 +139,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         },
         {
             "title": "Téléchargez le PDF",
-            "desc": "Un fichier A4 nommé à votre nom, prêt à joindre à une candidature."
+            "desc": "Un fichier A4 ou US Letter à votre nom, prêt à joindre à une candidature."
         }
     ],
     "layoutsTitle": "Deux mises en page, faites pour être lues",
@@ -157,7 +157,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         "Un compte à créer avant de voir le résultat"
     ],
     "toolsTitle": "Autres outils gratuits",
-    "toolsLead": "Des documents à imprimer, avec la même règle : gratuit et sans compte.",
+    "toolsLead": "Des documents à imprimer, avec la même règle : gratuit et sans compte. Ils portent une petite mention « margecv.com » et un QR code en bas de page ; votre CV, lui, n’en a aucun.",
     "aboutTitle": "À propos de MargeCV",
     "about": [
         "MargeCV est un créateur de CV gratuit. Vous remplissez un formulaire, vous voyez votre CV prendre forme en direct, et vous téléchargez un PDF propre, en A4 ou en US Letter.",
@@ -206,7 +206,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         },
         {
             "title": "Download the PDF",
-            "desc": "An A4 file named after you, ready to attach to an application."
+            "desc": "An A4 or US Letter file named after you, ready to attach to an application."
         }
     ],
     "layoutsTitle": "Two layouts, made to be read",
@@ -224,7 +224,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         "An account to create before you see the result"
     ],
     "toolsTitle": "Other free tools",
-    "toolsLead": "Printable documents, same rule: free and no account.",
+    "toolsLead": "Printable documents, same rule: free and no account. They carry a small “margecv.com” credit and QR code in the footer; your CV never does.",
     "aboutTitle": "About MargeCV",
     "about": [
         "MargeCV is a free CV maker. You fill in a form, watch your CV take shape live, and download a clean PDF in A4 or US Letter.",
@@ -273,7 +273,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         },
         {
             "title": "PDF herunterladen",
-            "desc": "Eine A4-Datei mit Ihrem Namen, bereit für die Bewerbung."
+            "desc": "Eine Datei in A4 oder US Letter mit Ihrem Namen, bereit für die Bewerbung."
         }
     ],
     "layoutsTitle": "Zwei Layouts, gemacht zum Lesen",
@@ -291,7 +291,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         "Ein Konto, bevor Sie das Ergebnis sehen"
     ],
     "toolsTitle": "Weitere kostenlose Tools",
-    "toolsLead": "Dokumente zum Ausdrucken, gleiche Regel: kostenlos und ohne Konto.",
+    "toolsLead": "Dokumente zum Ausdrucken, gleiche Regel: kostenlos und ohne Konto. Sie tragen unten einen kleinen Hinweis „margecv.com“ mit QR-Code; Ihr Lebenslauf nicht.",
     "aboutTitle": "Über MargeCV",
     "about": [
         "MargeCV ist ein kostenloser Lebenslauf-Generator. Sie füllen ein Formular aus, sehen Ihren Lebenslauf live entstehen und laden ein sauberes PDF in A4 oder US Letter herunter.",
@@ -340,7 +340,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         },
         {
             "title": "Descarga el PDF",
-            "desc": "Un archivo A4 con tu nombre, listo para adjuntar a una candidatura."
+            "desc": "Un archivo A4 o Carta con tu nombre, listo para adjuntar a una candidatura."
         }
     ],
     "layoutsTitle": "Dos diseños, pensados para leerse",
@@ -358,7 +358,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         "Una cuenta obligatoria antes de ver el resultado"
     ],
     "toolsTitle": "Otras herramientas gratis",
-    "toolsLead": "Documentos para imprimir, misma regla: gratis y sin cuenta.",
+    "toolsLead": "Documentos para imprimir, misma regla: gratis y sin cuenta. Llevan una pequeña mención «margecv.com» y un código QR al pie; tu CV, no.",
     "aboutTitle": "Sobre MargeCV",
     "about": [
         "MargeCV es un creador de CV gratuito. Rellenas un formulario, ves tu CV tomar forma en directo y descargas un PDF limpio en A4 o Carta.",
@@ -407,7 +407,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         },
         {
             "title": "Scarica il PDF",
-            "desc": "Un file A4 con il tuo nome, pronto da allegare a una candidatura."
+            "desc": "Un file A4 o US Letter con il tuo nome, pronto da allegare a una candidatura."
         }
     ],
     "layoutsTitle": "Due layout, fatti per essere letti",
@@ -425,7 +425,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         "Un account obbligatorio prima di vedere il risultato"
     ],
     "toolsTitle": "Altri strumenti gratis",
-    "toolsLead": "Documenti da stampare, stessa regola: gratis e senza account.",
+    "toolsLead": "Documenti da stampare, stessa regola: gratis e senza account. Portano una piccola dicitura «margecv.com» e un QR code a piè di pagina; il tuo CV no.",
     "aboutTitle": "Informazioni su MargeCV",
     "about": [
         "MargeCV è un creatore di CV gratuito. Compili un modulo, vedi il CV prendere forma in tempo reale e scarichi un PDF pulito in A4 o Letter.",
@@ -474,7 +474,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         },
         {
             "title": "Descarregue o PDF",
-            "desc": "Um ficheiro A4 com o seu nome, pronto a anexar a uma candidatura."
+            "desc": "Um ficheiro A4 ou US Letter com o seu nome, pronto a anexar a uma candidatura."
         }
     ],
     "layoutsTitle": "Dois layouts, feitos para serem lidos",
@@ -492,7 +492,7 @@ const HOME_I18N: Record<InterfaceLang, HomeCopy> = {
         "Uma conta obrigatória antes de ver o resultado"
     ],
     "toolsTitle": "Outras ferramentas grátis",
-    "toolsLead": "Documentos para imprimir, mesma regra: grátis e sem conta.",
+    "toolsLead": "Documentos para imprimir, mesma regra: grátis e sem conta. Têm uma pequena menção «margecv.com» e um código QR no rodapé; o seu CV não.",
     "aboutTitle": "Sobre o MargeCV",
     "about": [
         "O MargeCV é um criador de CV gratuito. Preenche um formulário, vê o CV ganhar forma em direto e descarrega um PDF limpo em A4 ou Letter.",

@@ -9,6 +9,12 @@ interface CvTemplateProps {
   brandKit: BrandKit;
   /** Illustration only (homepage): no PDF-target id, no drop shadow. */
   decorative?: boolean;
+  /** Extra space (px) before each block that moves to the next page, by block index. */
+  pushes?: Record<number, number>;
+  /** Total sheet height in px when the CV runs over several pages. */
+  sheetHeight?: number;
+  /** Uses the PDF's own font files, so lines wrap exactly like in the download. */
+  exact?: boolean;
 }
 
 const INK = '#0F172A';
@@ -19,7 +25,7 @@ const SOFT = '#64748B';
  * Live preview of the CV. Sizes are in pt so it matches lib/pdf/VectorCvPDF.tsx 1:1.
  * Editing happens in the side form (CvEditor), not inline.
  */
-export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = false }) => {
+export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = false, pushes, sheetHeight, exact = false }) => {
   const lang: DocumentLang = brandKit.documentLang || 'en';
   const cv: CvCustomContent = brandKit.cvContent || getDefaultCvContent(lang);
   const t = CV_SECTION_LABELS[lang] || CV_SECTION_LABELS.en;
@@ -43,7 +49,6 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
     fontSize: '10.3pt',
     fontWeight: 700,
     textTransform: 'uppercase',
-    letterSpacing: '1pt',
     color: accent,
     marginTop: '16pt',
     marginBottom: '6pt',
@@ -54,11 +59,17 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
     fontSize: '8.8pt',
     fontWeight: 700,
     textTransform: 'uppercase',
-    letterSpacing: '1pt',
     marginTop: '14pt',
     marginBottom: '5pt',
     paddingBottom: '3pt',
     borderBottom: `0.6pt solid ${onAccent}`,
+  };
+
+  // An "atom" is a block the PDF never cuts. flow-root keeps its margins inside, as the PDF engine does.
+  let atomIndex = 0;
+  const atom = (): { 'data-atom': true; style: React.CSSProperties } => {
+    const push = pushes?.[atomIndex++];
+    return { 'data-atom': true, style: { display: 'flow-root', ...(push ? { paddingTop: `${push}px` } : {}) } };
   };
 
   const itemHead = (title: string, period: string) => (
@@ -68,45 +79,59 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
     </div>
   );
 
-  const summaryBlock = cv.summary?.trim() ? (
+  const summaryBlock = () => cv.summary?.trim() ? (
     <Section>
-      <div style={sectionTitle}>{t.profile}</div>
-      <p style={{ fontSize: '9.8pt', color: MUTED, margin: 0 }}>{cv.summary.trim()}</p>
+      <div {...atom()}>
+        <div style={sectionTitle}>{t.profile}</div>
+        <p style={{ fontSize: '9.8pt', color: MUTED, margin: 0 }}>{cv.summary.trim()}</p>
+      </div>
     </Section>
   ) : null;
 
-  const experienceBlock =
+  const bullet = (line: string) => (
+    <div style={{ display: 'flex', marginTop: '2pt', paddingLeft: '2pt' }}>
+      <span style={{ width: '8pt', fontSize: '9pt', color: accent }}>•</span>
+      <span style={{ flex: 1, minWidth: 0, overflowWrap: 'anywhere', fontSize: '9.6pt', color: INK }}>{line}</span>
+    </div>
+  );
+
+  const experienceBlock = () =>
     experiences.length > 0 ? (
       <Section>
-        <div style={sectionTitle}>{t.experience}</div>
-        {experiences.map((e, i) => (
-          <div key={i} style={{ marginBottom: '9pt' }}>
-            {itemHead(e.role, cvPeriod(e.start, e.end))}
-            {(e.company || e.location) && (
-              <div style={{ fontSize: '9.2pt', color: MUTED, marginTop: '1pt' }}>
-                {[e.company, e.location].filter(Boolean).join(' · ')}
+        {experiences.map((e, i) => {
+          const [first, ...rest] = cvLines(e.details);
+          return (
+            <div key={i} style={{ paddingBottom: '9pt' }}>
+              <div {...atom()}>
+                {i === 0 && <div style={sectionTitle}>{t.experience}</div>}
+                {itemHead(e.role, cvPeriod(e.start, e.end))}
+                {(e.company || e.location) && (
+                  <div style={{ fontSize: '9.2pt', color: MUTED, marginTop: '1pt' }}>
+                    {[e.company, e.location].filter(Boolean).join(' · ')}
+                  </div>
+                )}
+                {first && bullet(first)}
               </div>
-            )}
-            {cvLines(e.details).map((line, j) => (
-              <div key={j} style={{ display: 'flex', marginTop: '2pt', paddingLeft: '2pt' }}>
-                <span style={{ width: '8pt', color: accent }}>•</span>
-                <span style={{ flex: 1, fontSize: '9.6pt', color: INK }}>{line}</span>
-              </div>
-            ))}
-          </div>
-        ))}
+              {rest.map((line, j) => (
+                <div key={j} {...atom()}>{bullet(line)}</div>
+              ))}
+            </div>
+          );
+        })}
       </Section>
     ) : null;
 
-  const educationBlock =
+  const educationBlock = () =>
     education.length > 0 ? (
       <Section>
-        <div style={sectionTitle}>{t.education}</div>
         {education.map((e, i) => (
-          <div key={i} style={{ marginBottom: '9pt' }}>
-            {itemHead(e.degree, cvPeriod(e.start, e.end))}
-            {e.school && <div style={{ fontSize: '9.2pt', color: MUTED, marginTop: '1pt' }}>{e.school}</div>}
-            {e.details && <div style={{ fontSize: '9.2pt', color: INK, marginTop: '1pt' }}>{e.details}</div>}
+          <div key={i} style={{ paddingBottom: '9pt' }}>
+            <div {...atom()}>
+              {i === 0 && <div style={sectionTitle}>{t.education}</div>}
+              {itemHead(e.degree, cvPeriod(e.start, e.end))}
+              {e.school && <div style={{ fontSize: '9.2pt', color: MUTED, marginTop: '1pt' }}>{e.school}</div>}
+              {e.details && <div style={{ fontSize: '9.2pt', color: INK, marginTop: '1pt' }}>{e.details}</div>}
+            </div>
           </div>
         ))}
       </Section>
@@ -115,12 +140,12 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
   const page: React.CSSProperties = {
     position: 'relative',
     width: isA4 ? '595pt' : '612pt',
-    minHeight: isA4 ? '842pt' : '792pt',
+    minHeight: sheetHeight ? `${sheetHeight}px` : isA4 ? '842pt' : '792pt',
     padding: sidebar ? `36pt 32pt 36pt ${SIDEBAR_W + 26}pt` : '36pt 44pt',
     boxSizing: 'border-box',
     background: '#FFFFFF',
     color: INK,
-    fontFamily: 'Roboto, Inter, system-ui, sans-serif',
+    fontFamily: exact ? '"MargeCV Roboto", Roboto, sans-serif' : 'Roboto, Inter, system-ui, sans-serif',
     fontSize: '9.8pt',
     lineHeight: 1.35,
   };
@@ -152,6 +177,7 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
             fontSize: '9.2pt',
           }}
         >
+          <div data-side>
           {cv.photoUrl && <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '14pt' }}>{photo(92)}</div>}
           {contactParts.length > 0 && (
             <div>
@@ -165,7 +191,7 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
             <div>
               <div style={sideTitle}>{t.skills}</div>
               {cv.skills.map((sk, i) => (
-                <div key={i} style={{ marginBottom: '3pt' }}>• {sk}</div>
+                <div key={i} style={{ marginBottom: '3pt', wordBreak: 'break-word' }}>• {sk}</div>
               ))}
             </div>
           )}
@@ -186,14 +212,15 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
               <div>{cv.interests.trim()}</div>
             </div>
           )}
+          </div>
         </Aside>
 
         <Main>
           <div style={{ fontSize: '24pt', fontWeight: 700, lineHeight: 1.1 }}>{cv.fullName}</div>
           {cv.jobTitle && <div style={{ fontSize: '12.5pt', color: accent, marginTop: '4pt', fontWeight: 500 }}>{cv.jobTitle}</div>}
-          {summaryBlock}
-          {experienceBlock}
-          {educationBlock}
+          {summaryBlock()}
+          {experienceBlock()}
+          {educationBlock()}
         </Main>
       </div>
     );
@@ -219,11 +246,11 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
         </div>
         {photo(72)}
       </Header>
-      {summaryBlock}
-      {experienceBlock}
-      {educationBlock}
+      {summaryBlock()}
+      {experienceBlock()}
+      {educationBlock()}
       {(cv.skills.length > 0 || languages.length > 0) && (
-        <div style={{ display: 'flex', gap: '24pt' }}>
+        <div {...atom()}><div style={{ display: 'flex', gap: '24pt' }}>
           {cv.skills.length > 0 && (
             <Section style={{ flex: 1 }}>
               <div style={sectionTitle}>{t.skills}</div>
@@ -247,12 +274,14 @@ export const CvTemplate: React.FC<CvTemplateProps> = ({ brandKit, decorative = f
               ))}
             </Section>
           )}
-        </div>
+        </div></div>
       )}
       {cv.interests?.trim() && (
         <Section>
-          <div style={sectionTitle}>{t.interests}</div>
-          <div>{cv.interests.trim()}</div>
+          <div {...atom()}>
+            <div style={sectionTitle}>{t.interests}</div>
+            <div>{cv.interests.trim()}</div>
+          </div>
         </Section>
       )}
     </div>

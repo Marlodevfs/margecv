@@ -3,7 +3,9 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { CvTemplate } from '@/components/templates/CvTemplate';
+import { PAGE_GAP, cvSheetSize, type CvPages } from '@/components/cv/useCvPages';
 import { getDefaultCvContent } from '@/lib/use-brand-kit';
+import { savePrefillName } from '@/lib/prefill-name';
 import type { BrandKit, CvLayout, DocumentLang } from '@/types';
 
 /** Minimal brand kit to render a CV sheet outside the editor. */
@@ -31,13 +33,13 @@ export function sampleCvKit(lang: DocumentLang, layout: CvLayout, fullName?: str
 
 /**
  * A real A4 CV sheet (the same component as the editor), scaled to its box.
- * The sheet is 595pt wide; we measure the box and scale to fit.
+ * Shows the first page only, or every page when `layout` (from useCvPages) is given.
  */
-export function CvSheet({ kit, className = '' }: { kit: BrandKit; className?: string }) {
+export function CvSheet({ kit, className = '', layout }: { kit: BrandKit; className?: string; layout?: CvPages }) {
   const boxRef = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(0.5);
-  const SHEET_W = 793; // 595pt in CSS px
-  const SHEET_H = 1123; // 842pt
+  const { w: SHEET_W, h: PAGE_H } = cvSheetSize(kit);
+  const SHEET_H = layout?.sheetHeight ?? PAGE_H;
 
   useEffect(() => {
     const el = boxRef.current;
@@ -47,16 +49,23 @@ export function CvSheet({ kit, className = '' }: { kit: BrandKit; className?: st
     const ro = new ResizeObserver(update);
     ro.observe(el);
     return () => ro.disconnect();
-  }, []);
+  }, [SHEET_W]);
 
   return (
-    <div ref={boxRef} className={`relative w-full ${className}`} style={{ height: SHEET_H * scale }}>
+    <div ref={boxRef} className={`relative w-full overflow-hidden ${className}`} style={{ height: SHEET_H * scale }}>
       <div
         aria-hidden="true"
         className="absolute top-0 left-0 origin-top-left pointer-events-none select-none"
         style={{ transform: `scale(${scale})`, width: SHEET_W }}
       >
-        <CvTemplate brandKit={kit} decorative />
+        <CvTemplate brandKit={kit} decorative exact={Boolean(layout)} pushes={layout?.pushes} sheetHeight={layout?.sheetHeight} />
+        {Array.from({ length: (layout?.pages ?? 1) - 1 }, (_, i) => (
+          <div
+            key={i}
+            className="absolute inset-x-0 bg-slate-100 dark:bg-slate-950"
+            style={{ top: (i + 1) * PAGE_H + i * PAGE_GAP, height: PAGE_GAP }}
+          />
+        ))}
       </div>
     </div>
   );
@@ -74,7 +83,10 @@ export interface LiveCvHeroCopy {
 
 export function LiveCvHero({ lang, copy }: { lang: DocumentLang; copy: LiveCvHeroCopy }) {
   const [name, setName] = useState('');
-  const href = `/${lang}/cv${name.trim() ? `?name=${encodeURIComponent(name.trim())}` : ''}`;
+  const href = `/${lang}/cv`;
+  // The name is handed to the editor through the tab's own storage. Never put it
+  // in the URL: links are prefetched while typing, which would send it to the server.
+  const keepName = () => savePrefillName(name);
 
   return (
     <section className="max-w-6xl mx-auto px-5 sm:px-8 pt-10 sm:pt-16 pb-14 grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-10 lg:gap-16 items-start">
@@ -88,6 +100,7 @@ export function LiveCvHero({ lang, copy }: { lang: DocumentLang; copy: LiveCvHer
           className="mt-8 max-w-md"
           onSubmit={(e) => {
             e.preventDefault();
+            keepName();
             window.location.href = href;
           }}
         >
@@ -106,6 +119,7 @@ export function LiveCvHero({ lang, copy }: { lang: DocumentLang; copy: LiveCvHer
             />
             <Link
               href={href}
+              onClick={keepName}
               className="h-12 px-6 inline-flex items-center justify-center rounded-lg bg-ink-600 hover:bg-ink-700 text-white font-bold text-base transition-colors shadow-[0_10px_24px_-12px_rgba(31,68,54,0.7)]"
             >
               {copy.cta}

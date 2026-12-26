@@ -33,11 +33,6 @@ export function middleware(request: NextRequest) {
     return NextResponse.rewrite(new URL(`/${DEFAULT_LOCALE}${search}`, request.url));
   }
 
-  // 3. /pricing rewrite to /en/pricing for localized routing
-  if (pathname === '/pricing') {
-    return NextResponse.rewrite(new URL(`/${DEFAULT_LOCALE}/pricing${search}`, request.url));
-  }
-
   const bare = pathname.replace(/^\/+|\/+$/g, '');
   if (LOCALIZED_ONLY.has(bare)) {
     return NextResponse.redirect(new URL(`/${DEFAULT_LOCALE}/${bare}${search}`, request.url), 308);

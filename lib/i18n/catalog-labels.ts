@@ -23,12 +23,15 @@ export interface CatalogLabels {
   weeklyPlanner: {
     weekOfLabel: string;
     prioritiesTitle: string;
+    prioritiesHint: string;
+    hydrationLabel: string;
     dayNotesLabel: string;
     reviewNotesLabel: string;
     footerCategory: string;
   };
   monthlyCalendar: {
     goalsTitle: string;
+    datesTitle: string;
     notesTitle: string;
     footerCategory: string;
   };
@@ -94,12 +97,15 @@ export const CATALOG_LABELS: Record<DocumentLang, CatalogLabels> = {
     weeklyPlanner: {
       weekOfLabel: 'Semaine du :',
       prioritiesTitle: 'Priorités de la semaine (Top 3)',
+      prioritiesHint: 'Ce qui rendra cette semaine réussie',
+      hydrationLabel: 'Hydratation :',
       dayNotesLabel: 'Notes',
       reviewNotesLabel: 'Bilan & Notes :',
       footerCategory: 'Organisation personnelle • Semainier',
     },
     monthlyCalendar: {
       goalsTitle: 'Objectifs du mois',
+      datesTitle: 'Dates clés',
       notesTitle: 'Notes & Échéances',
       footerCategory: 'Organisation personnelle • Calendrier mensuel',
     },
@@ -163,12 +169,15 @@ export const CATALOG_LABELS: Record<DocumentLang, CatalogLabels> = {
     weeklyPlanner: {
       weekOfLabel: 'Week of:',
       prioritiesTitle: 'Top 3 Priorities of the Week',
+      prioritiesHint: 'What will make this week a success',
+      hydrationLabel: 'Water:',
       dayNotesLabel: 'Notes',
       reviewNotesLabel: 'Weekly Review & Notes:',
       footerCategory: 'Personal Organization • Weekly Planner',
     },
     monthlyCalendar: {
       goalsTitle: 'Monthly Focus & Goals',
+      datesTitle: 'Key dates',
       notesTitle: 'Key Notes & Reminders',
       footerCategory: 'Personal Organization • Monthly Calendar',
     },
@@ -232,12 +241,15 @@ export const CATALOG_LABELS: Record<DocumentLang, CatalogLabels> = {
     weeklyPlanner: {
       weekOfLabel: 'Woche vom:',
       prioritiesTitle: 'Wochenprioritäten (Top 3)',
+      prioritiesHint: 'Was diese Woche gelingen lässt',
+      hydrationLabel: 'Wasser:',
       dayNotesLabel: 'Notizen',
       reviewNotesLabel: 'Wochenrückblick & Notizen:',
       footerCategory: 'Persönliche Organisation • Wochenplaner',
     },
     monthlyCalendar: {
       goalsTitle: 'Monatsfokus & Ziele',
+      datesTitle: 'Wichtige Termine',
       notesTitle: 'Wichtige Notizen & Termine',
       footerCategory: 'Persönliche Organisation • Monatskalender',
     },
@@ -301,12 +313,15 @@ export const CATALOG_LABELS: Record<DocumentLang, CatalogLabels> = {
     weeklyPlanner: {
       weekOfLabel: 'Semana del:',
       prioritiesTitle: 'Prioridades de la semana (Top 3)',
+      prioritiesHint: 'Lo que hará que esta semana salga bien',
+      hydrationLabel: 'Agua:',
       dayNotesLabel: 'Notas',
       reviewNotesLabel: 'Balance y notas:',
       footerCategory: 'Organización personal • Planificador semanal',
     },
     monthlyCalendar: {
       goalsTitle: 'Objetivos del mes',
+      datesTitle: 'Fechas clave',
       notesTitle: 'Notas y recordatorios',
       footerCategory: 'Organización personal • Calendario mensual',
     },
@@ -370,12 +385,15 @@ export const CATALOG_LABELS: Record<DocumentLang, CatalogLabels> = {
     weeklyPlanner: {
       weekOfLabel: 'Settimana del:',
       prioritiesTitle: 'Priorità della settimana (Top 3)',
+      prioritiesHint: 'Ciò che renderà riuscita la settimana',
+      hydrationLabel: 'Acqua:',
       dayNotesLabel: 'Note',
       reviewNotesLabel: 'Bilancio e note:',
       footerCategory: 'Organizzazione personale • Planner settimanale',
     },
     monthlyCalendar: {
       goalsTitle: 'Obiettivi del mese',
+      datesTitle: 'Date chiave',
       notesTitle: 'Note e scadenze',
       footerCategory: 'Organizzazione personale • Calendario mensile',
     },
@@ -439,12 +457,15 @@ export const CATALOG_LABELS: Record<DocumentLang, CatalogLabels> = {
     weeklyPlanner: {
       weekOfLabel: 'Semana de:',
       prioritiesTitle: 'Prioridades da semana (Top 3)',
+      prioritiesHint: 'O que fará desta semana um sucesso',
+      hydrationLabel: 'Água:',
       dayNotesLabel: 'Notas',
       reviewNotesLabel: 'Balanço e notas:',
       footerCategory: 'Organização pessoal • Planejador semanal',
     },
     monthlyCalendar: {
       goalsTitle: 'Metas do mês',
+      datesTitle: 'Datas importantes',
       notesTitle: 'Notas e prazos',
       footerCategory: 'Organização pessoal • Calendário mensal',
     },

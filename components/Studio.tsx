@@ -15,7 +15,6 @@ import { YourDetailsStep } from './YourDetailsStep';
 import { ContentEditorStep } from './ContentEditorStep';
 import { LivePreview } from './LivePreview';
 import { DownloadButton } from './DownloadButton';
-import { ProModal } from './ProModal';
 
 interface StudioProps {
   initialLang?: InterfaceLang;
@@ -100,13 +99,7 @@ export const Studio: React.FC<StudioProps> = ({
     setUploadedLogo,
     resetLogo,
     resetSection,
-    restoreProSubscription,
   } = useBrandKit(initialLang, initialTemplate);
-
-  const handleOpenProModal = () => {
-    trackEvent('pro_modal_open');
-    setIsProModalOpen(true);
-  };
 
   const handleTemplateSelect = (id: TemplateId) => {
     trackEvent('template_select', { template: id });
@@ -119,7 +112,6 @@ export const Studio: React.FC<StudioProps> = ({
   };
 
   const [mobileTab, setMobileTab] = useState<'editor' | 'preview'>('editor');
-  const [isProModalOpen, setIsProModalOpen] = useState(false);
 
   const t = UI_TRANSLATIONS[interfaceLang] || UI_TRANSLATIONS.en;
   const sI18n = STUDIO_I18N[interfaceLang] || STUDIO_I18N.en;
@@ -199,7 +191,6 @@ export const Studio: React.FC<StudioProps> = ({
       <Header
         interfaceLang={interfaceLang}
         onLanguageChange={handleLanguageChange}
-        onOpenProModal={handleOpenProModal}
       />
 
       {intro}
@@ -294,14 +285,6 @@ export const Studio: React.FC<StudioProps> = ({
       </div>
 
       </main>
-
-      {/* Pro Modal */}
-      <ProModal
-        isOpen={isProModalOpen}
-        onClose={() => setIsProModalOpen(false)}
-        onRestoreSubscription={restoreProSubscription}
-        interfaceLang={interfaceLang}
-      />
     </div>
   );
 };

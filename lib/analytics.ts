@@ -19,10 +19,7 @@ export type AnalyticsEvent =
   | 'template_select'
   | 'qr_added'
   | 'pdf_download'
-  | 'pro_modal_open'
-  | 'pro_upgrade_click'
-  | 'bmc_click'
-  | 'swiss_pack_interest';
+  | 'bmc_click';
 
 export function trackEvent(event: AnalyticsEvent, props?: Record<string, any>) {
   if (typeof window !== 'undefined') {

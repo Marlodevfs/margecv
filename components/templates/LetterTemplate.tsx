@@ -125,12 +125,19 @@ export const LetterTemplate: React.FC<{ brandKit: BrandKit }> = ({ brandKit }) =
 };
 
 /** Scaled sheet for the studio preview (same behaviour as CvSheet). */
-export function LetterSheet({ kit }: { kit: BrandKit }) {
+export function LetterSheet({ kit, grow = false }: { kit: BrandKit; grow?: boolean }) {
   const boxRef = useRef<HTMLDivElement>(null);
   const [scale, setScale] = useState(0.5);
   const isA4 = kit.paperSize !== 'letter';
   const W = isA4 ? 793 : 816;
-  const H = isA4 ? 1123 : 1056;
+  const minH = isA4 ? 1123 : 1056;
+  const [H, setH] = useState(minH);
+  const sheetRef = useRef<HTMLDivElement>(null);
+
+  // In the editor a long letter is shown in full instead of being cut.
+  useEffect(() => {
+    setH(grow ? Math.max(minH, sheetRef.current?.offsetHeight || 0) : minH);
+  }, [grow, minH, kit]);
 
   useEffect(() => {
     const el = boxRef.current;
@@ -145,6 +152,7 @@ export function LetterSheet({ kit }: { kit: BrandKit }) {
   return (
     <div ref={boxRef} className="relative w-full overflow-hidden" style={{ height: H * scale }}>
       <div
+        ref={sheetRef}
         aria-hidden="true"
         className="absolute top-0 left-0 origin-top-left pointer-events-none select-none"
         style={{ transform: `scale(${scale})`, width: W }}

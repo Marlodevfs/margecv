@@ -5,7 +5,6 @@ import { CV_EXAMPLES_FR } from '@/lib/cv-examples/fr';
 import { LETTER_EXAMPLES_FR } from '@/lib/letter-examples/fr';
 import { CV_GUIDES_FR } from '@/lib/cv-guides/fr';
 import { CV_EXAMPLES_EN, enSlugForFr } from '@/lib/cv-examples/en';
-import { PRO_ENABLED } from '@/lib/i18n/pro';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Fixed date of the last real content update: a date that changes on every
@@ -53,19 +52,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
 
-  // 3. Localized pricing pages (each one is its own canonical).
-  // Only listed once Pro sales are open.
-  for (const locale of PRO_ENABLED ? locales : []) {
-    entries.push({
-      url: `${siteConfig.url}/${locale}/pricing`,
-      lastModified: now,
-      changeFrequency: 'monthly',
-      priority: 0.7,
-      alternates: buildAlternates('pricing'),
-    });
-  }
-
-  // 3b. About and contact (French and English only; other languages are not indexed).
+  // 3. About and contact (French and English only; other languages are not indexed).
   for (const slug of ['about', 'contact']) {
     for (const locale of ['fr', 'en'] as const) {
       entries.push({

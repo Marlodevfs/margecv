@@ -1,20 +1,7 @@
 import type { NextConfig } from "next";
 
-// The Pro plan is only purchasable when Paddle is configured (or in local dev,
-// where checkout is simulated). Exposed to the browser as a build-time flag.
-const proEnabled =
-  process.env.NODE_ENV !== 'production' ||
-  Boolean(
-    process.env.PADDLE_API_KEY &&
-      process.env.NEXT_PUBLIC_PADDLE_CLIENT_TOKEN &&
-      process.env.NEXT_PUBLIC_PADDLE_PRICE_PRO_MONTHLY
-  );
-
 const nextConfig: NextConfig = {
   reactStrictMode: true,
-  env: {
-    NEXT_PUBLIC_PRO_ENABLED: proEnabled ? '1' : '0',
-  },
   eslint: {
     ignoreDuringBuilds: true,
   },
@@ -23,6 +10,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // The old subscription page is gone. Temporary: /pricing may be used again.
+      { source: '/:locale(en|fr|de|es|it|pt)/pricing', destination: '/:locale', permanent: false },
+      // Typed or shared by hand: the tools are listed on the home page.
+      { source: '/:locale(en|fr|de|es|it|pt)/tools', destination: '/:locale#tools', permanent: false },
+      { source: '/tools', destination: '/en#tools', permanent: false },
+      { source: '/pricing', destination: '/en', permanent: false },
       // Invoice, quote, price list and client tracker templates were removed (Nov 2026): send old links and
       // indexed pages to the locale home instead of a 404.
       {

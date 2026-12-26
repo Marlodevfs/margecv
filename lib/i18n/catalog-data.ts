@@ -363,8 +363,6 @@ export const DEFAULT_WEEKLY_PLANNER: Record<DocumentLang, WeeklyPlannerCustomCon
 export const DEFAULT_MONTHLY_CALENDAR: Record<DocumentLang, MonthlyCalendarCustomContent> = {
   fr: {
     title: 'Calendrier mensuel',
-    monthName: 'Mois en cours',
-    year: '2026',
     goals: [
       'Maintenir la régularité sur le projet phare',
       'Équilibrer temps de travail et récupération',
@@ -374,8 +372,6 @@ export const DEFAULT_MONTHLY_CALENDAR: Record<DocumentLang, MonthlyCalendarCusto
   },
   en: {
     title: 'Monthly Calendar',
-    monthName: 'Current Month',
-    year: '2026',
     goals: [
       'Maintain strong execution on primary milestone',
       'Balance focused work with intentional recovery',
@@ -385,8 +381,6 @@ export const DEFAULT_MONTHLY_CALENDAR: Record<DocumentLang, MonthlyCalendarCusto
   },
   de: {
     title: 'Monatskalender',
-    monthName: 'Aktueller Monat',
-    year: '2026',
     goals: [
       'Konsequente Umsetzung der Hauptziele',
       'Gesunde Balance zwischen Fokus und Erholung',
@@ -396,8 +390,6 @@ export const DEFAULT_MONTHLY_CALENDAR: Record<DocumentLang, MonthlyCalendarCusto
   },
   es: {
     title: 'Calendario Mensual',
-    monthName: 'Mes actual',
-    year: '2026',
     goals: [
       'Mantener la constancia en el proyecto principal',
       'Equilibrar trabajo enfocado y descanso',
@@ -407,8 +399,6 @@ export const DEFAULT_MONTHLY_CALENDAR: Record<DocumentLang, MonthlyCalendarCusto
   },
   it: {
     title: 'Calendario Mensile',
-    monthName: 'Mese corrente',
-    year: '2026',
     goals: [
       'Mantenere costanza sul progetto principale',
       'Bilanciare lavoro profondo e recupero fisico',
@@ -418,8 +408,6 @@ export const DEFAULT_MONTHLY_CALENDAR: Record<DocumentLang, MonthlyCalendarCusto
   },
   pt: {
     title: 'Calendário Mensal',
-    monthName: 'Mês corrente',
-    year: '2026',
     goals: [
       'Manter ritmo constante no projeto principal',
       'Equilibrar trabalho focado com descanso de qualidade',

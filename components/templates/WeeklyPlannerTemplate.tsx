@@ -60,7 +60,7 @@ export const WeeklyPlannerTemplate: React.FC<WeeklyPlannerTemplateProps> = ({
             <span className="text-[10px] font-bold uppercase tracking-wider text-slate-700">
               {labels.prioritiesTitle}
             </span>
-            <span className="text-[9px] text-slate-500 italic">Ce qui rendra cette semaine réussie</span>
+            <span className="text-[9px] text-slate-500 italic">{labels.prioritiesHint}</span>
           </div>
           <div className="grid grid-cols-3 gap-3">
             {content.priorities.map((p, idx) => (
@@ -126,7 +126,7 @@ export const WeeklyPlannerTemplate: React.FC<WeeklyPlannerTemplateProps> = ({
             />
           </div>
           <div className="flex items-center space-x-1.5 text-[8.5px] text-slate-500 shrink-0">
-            <span>Hydratation :</span>
+            <span>{labels.hydrationLabel}</span>
             {Array.from({ length: 7 }, (_, i) => (
               <div key={i} className="w-3 h-3 rounded-full border border-slate-300 flex items-center justify-center text-[6px]">
                 💧
